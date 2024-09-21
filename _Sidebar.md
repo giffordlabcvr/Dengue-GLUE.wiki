@@ -11,7 +11,7 @@
 2. **[[Genome-Features]]**
 3. **[[Sequence-Data]]**
 4. **[[Reference-Sequences]]**
-5. **[[Constrained-Alignment-Tree]]**
+5. **[[Constrained Alignment Tree]]**
 6. **[[Phylogenetic-Trees]]**
 
 ## NCBI Extension Project
