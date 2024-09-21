@@ -26,6 +26,7 @@ The  *isolate_data* table is linked to the main 'sequence' table via the sequenc
 | _host_sci_name_     | VARCHAR   | Species (Latin binomial) virus was isolated from |
 | _host_name_         | VARCHAR   | Species (common name) virus was isolated from          |
 | _country_           | VARCHAR   | Country where virus was isolated             |
+| _country_iso_       | VARCHAR   | Country where virus was isolated (M49 standard) |
 | _collection_year_   | INTEGER   | Year virus was isolated                      |
 | _collection_month_  | VARCHAR   | Month virus was isolated                     |
 | _collection_month_day_ | INTEGER| Day of month virus was isolated              |
