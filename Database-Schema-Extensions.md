@@ -1,0 +1,1 @@
+Schame extensions are defined [here](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/glue/dengueSchemaExtensions.glue).
