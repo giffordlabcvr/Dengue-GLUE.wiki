@@ -12,7 +12,7 @@
 3. **[[Sequence-Data]]**
 4. **[[Reference-Sequences]]**
 5. **[[Constrained Alignment Tree]]**
-6. **[[Phylogenetic-Trees]]**
+6. **[[Phylogenetic Trees]]**
 
 ## NCBI Extension Project
 
