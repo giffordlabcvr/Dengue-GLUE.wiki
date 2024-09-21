@@ -1,10 +1,7 @@
-Schema extensions are defined [here](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/glue/dengueSchemaExtensions.glue).
 
-**Hepadnavirus-GLUE** extends GLUE's [**core schema**](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) through the incorporation of additional fields in the sequence table, and a custom table: 'isolate_data'.
+**Dengue-GLUE** extends GLUE's [**core schema**](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) through the incorporation of additional fields in the sequence table, and several custom tables.
 
-These schema extensions are defined [**here**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/glue/build/hepadnaSchemaExtensions.glue). 
-
-The  'isolate_data' table is linked to the main 'sequence' table via the sequence ID field. It contains information pertaining to viral isolates, e.g., species sampled, date, and location of sample.
+These schema extensions are defined in this [project build file](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/glue/dengueSchemaExtensions.glue).
 
 ## Fields added to 'sequence' table
 
@@ -20,6 +17,8 @@ The  'isolate_data' table is linked to the main 'sequence' table via the sequenc
 | _clade_             | VARCHAR   | Taxonomy - virus clade                       |
 
 ## Fields included in 'isolate_data' table
+
+The  *isolate_data* table is linked to the main 'sequence' table via the sequence ID field. It contains information pertaining to viral isolates, e.g., species sampled, date, and location of sample.
 
 | Parameter          | Type      | Definition                                   |
 |--------------------|-----------|----------------------------------------------|
