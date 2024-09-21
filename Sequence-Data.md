@@ -1,13 +1,15 @@
-Sequence contained within the project are contained in the 'sources' directory:
+## Sequences contained within the project repository 
 
-* ncbi-master-refseqs
+The 'sources' directory contains the following sequence sets:
 
-* fasta-refseqs-yale-denv1
-* fasta-refseqs-yale-denv2
-* fasta-refseqs-yale-denv3
-* fasta-refseqs-yale-denv4
+* **ncbi-master-refseqs**: The 'master' references for each DENV serotype, in GenBank XML format
 
-* fasta-testseqs-denv1
-* fasta-testseqs-denv2
-* fasta-testseqs-denv3
-* fasta-testseqs-denv4
+* **fasta-refseqs-yale-denv1**: Reference sequences for DENV1 lineages, in FASTA format.
+* **fasta-refseqs-yale-denv2**: Reference sequences for DENV2 lineages, in FASTA format.
+* **fasta-refseqs-yale-denv3**: Reference sequences for DENV3 lineages, in FASTA format.
+* **fasta-refseqs-yale-denv4**: Reference sequences for DENV4 lineages, in FASTA format.
+
+* **fasta-testseqs-denv1**: Test sequences for DENV1 lineages, in FASTA format.
+* **fasta-testseqs-denv2**: Test sequences for DENV2 lineages, in FASTA format.
+* **fasta-testseqs-denv3**: Test sequences for DENV3 lineages, in FASTA format.
+* **asta-testseqs-denv4**: Test sequences for DENV4 lineages, in FASTA format.
