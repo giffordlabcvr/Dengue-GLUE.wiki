@@ -28,6 +28,7 @@ Navigating within the GLUE command line interface involves moving through differ
 **Entering a Data Object:** You can move into a specific data object by referring to it on the command line - for example:
 
 ```
+Mode path: /
 GLUE> project dengue module denv1MaxLikelihoodGenotyper
 OK
 Mode path: /project/dengue/module/denv1MaxLikelihoodGenotyper
