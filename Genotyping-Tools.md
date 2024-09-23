@@ -3,10 +3,27 @@
 Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serotypes, using BLAST, via the `dengueSerotypeRecogniser` module.
 
 
-```
+
 GLUE> module dengueSerotypeRecogniser recognise 
+```
+
+Use tab complete to see options:
+
+```
 fasta-document    file              sequence
 ```
+
+Example of a complete command and the result:
+
+```
+GLUE> module dengueSerotypeRecogniser recognise sequence -w "sequenceID = 'FJ639811.1_2005'"
++======================================+============+===========+
+|           querySequenceId            | categoryId | direction |
++======================================+============+===========+
+| fasta-testseqs-denv1/FJ639811.1_2005 | 1          | FORWARD   |
++======================================+============+===========+
+```
+
 
 ### Phylogeny-Based Genotyping in Dengue-GLUE
 
