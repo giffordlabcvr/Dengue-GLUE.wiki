@@ -109,6 +109,28 @@ GLUE> list sequence sequenceID source.name genotype isolate_data.country isolate
 
 In this example, the output is saved in tab-delimited format to denv-genotypes-fragment-seqs.tsv.
 
-3. Understanding the Output Format
+3\. Understanding the Output Format
+-----------------------------------
+
+The output format can be set for both the console and export files. For console output, the `text` format generates a human-readable table, as shown below:
 
 The output format can be set for both the console and export files. For console output, the text format generates a human-readable table, as shown below:
+
+```
++============+====================+==========+==========+===============+
+| sequenceID |    source.name     | genotype | country  | collection_year |
++============+====================+==========+==========+===============+
+| A91810     | ncbi-nuccore-short | 2        | -        | 2005          |
+| AB003090   | ncbi-nuccore-short | 1I       | Japan    | 1998          |
++============+====================+==========+==========+===============+
+```
+When exporting to a file, the format (e.g., `csv`, `tab`) will affect how fields are separated, enabling easier downstream use in other tools.
+
+* * * * *
+
+Summary
+===========================================
+
+-   Use the `list` command to query both core and custom tables, applying filters with the `where` clause.
+-   Set up console output for readable display or exporting results in formats like `csv` or `tab`.
+-   Leverage custom tables and period notation to link data across the database schema.
