@@ -78,3 +78,37 @@ GLUE allows you to export query results in various formats. You can set the outp
 ### Configuring Console Output
 
 Use the `console set` commands to adjust how output is handled. For example, you can set the output format for commands:
+
+```
+console set cmd-output-file-format tab
+```
+
+This specifies that the next command's output will be tab-delimited. Other options include `csv`, `json`, `text`, and `xml`.
+
+
+```
+console set cmd-result-format text
+```
+
+To output results directly to a file, use:
+
+```
+console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
+
+```
+
+Now, the next executed command will save its results to the file specified.
+
+### Example Interaction
+
+```
+GLUE> console set cmd-output-file-format tab
+GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
+GLUE> list sequence sequenceID source.name genotype isolate_data.country isolate_data.collection_year  -w "source.name = 'ncbi-nuccore-short'"
+```
+
+In this example, the output is saved in tab-delimited format to denv-genotypes-fragment-seqs.tsv.
+
+3. Understanding the Output Format
+
+The output format can be set for both the console and export files. For console output, the text format generates a human-readable table, as shown below:
