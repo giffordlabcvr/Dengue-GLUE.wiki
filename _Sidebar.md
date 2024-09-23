@@ -24,7 +24,7 @@
 
 1. **[Introduction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Introduction)**
 2. **[Database Queries](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Queries)**
-3. **[[Exporting Sequences]]**
+3. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
 4. **[[Alignment Tree]]**
 5. **[[Exporting Alignments]]**
 6. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
