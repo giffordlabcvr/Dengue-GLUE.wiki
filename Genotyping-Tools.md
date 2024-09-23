@@ -9,7 +9,7 @@ Mode path: /project/dengue
 GLUE> module dengueSerotypeRecogniser recognise 
 ```
 
-Remember you can use tab complete to see options for the next command element: for example, options for input to the `recognise` command will be shown when tab complete is used as shown below:
+Remember you can use [tab completion](https://en.wikipedia.org/wiki/Command-line_completion) to see options for the next command element: for example, options for input to the `recognise` command will be shown when tab complete is used as shown below:
 
 ```
 Mode path: /project/dengue
