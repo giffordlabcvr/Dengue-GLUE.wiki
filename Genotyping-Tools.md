@@ -44,9 +44,9 @@ The MLCA protocol works by optimally positioning query sequences within a refere
 
 MLCA requires the following inputs:
 
-1.  **Query Sequence**: The nucleotide sequence for which the clade assignment is being determined.
-2.  **Reference Phylogeny**: A previously generated phylogenetic tree that contains at least one representative sequence for each clade category.
-3.  **Multiple Sequence Alignment**: The alignment used to construct the reference phylogeny.
+1.  **Query Sequence**: The nucleotide sequence for which the clade assignment is being determined (supplied by user).
+2.  **Reference Phylogeny**: A previously generated phylogenetic tree that contains at least one representative sequence for each clade category (supplied by Dengue-GLUE).
+3.  **Multiple Sequence Alignment**: The alignment used to construct the reference phylogeny (supplied by Dengue-GLUE).
 
 #### How MLCA Works
 
