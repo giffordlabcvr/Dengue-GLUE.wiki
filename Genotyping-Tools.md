@@ -19,7 +19,7 @@ GLUE> module dengueSerotypeRecogniser recognise
 fasta-document    file              sequence
 ```
 
-Below is an example of a complete command, in which the `dengueSerotypeRecogniser` module is used to perform recognition on aspecific sequence contained within the Dengue-GLUE project database. The sequence is referenced via a where clause and its unique `sequenceID` field:
+Below is an example of a complete command, in which the `dengueSerotypeRecogniser` module is used to perform recognition on aspecific sequence contained within the Dengue-GLUE project database. The sequence is referenced via a where clause and its unique `sequenceID`:
 
 ```
 GLUE> module dengueSerotypeRecogniser recognise sequence -w "sequenceID = 'FJ639811.1_2005'"
