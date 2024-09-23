@@ -1,4 +1,5 @@
-### Native Installation
+Native Installation
+===================
 
 1. **Install GLUE Software Framework**  If you haven't installed GLUE yet, follow the [GLUE native installation instructions](http://glue-tools.cvr.gla.ac.uk/#/installation) on the GLUE website.
 
@@ -27,7 +28,7 @@ Mode path: /
 GLUE> 
 ```
 
-If you prefer to build the project locally from scratch, follow these steps:
+Alternatively, if you prefer to build the project locally from scratch, follow these steps:
 
 1. **Navigate to the Dengue-GLUE Directory** 
 
