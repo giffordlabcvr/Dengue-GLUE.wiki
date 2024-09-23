@@ -7,7 +7,9 @@ The GLUE engine is a powerful software package that supports diverse virus seque
 
 Interaction with the engine is achieved through the **command layer**, which serves as the public interface. This command layer enables users to manipulate data, extend the project's data schema, and execute bioinformatics functions without directly depending on the internal Java implementation of the GLUE engine.
 
-The **data schema** is central to how the GLUE system functions. Projects store virus sequences, metadata, genome annotations, phylogenetic trees, and other essential resources in the relational database, using relational links to integrate this data.
+GLUE integrates with widely used bioinformatics software, including BLAST, RAXML, and MAFFT, enabling seamless interaction with established tools for sequence alignment, phylogenetic analysis, and more. These integrations provide users with fine-grained control over both standard and custom bioinformatics workflows.
+
+GLUE's **data schema** is central to how it functions. Projects store virus sequences, metadata, genome annotations, phylogenetic trees, and other essential resources in the relational database, using relational links to integrate this data.
 
 #### 2\. **Understanding Mode Path and Project Navigation**
 
