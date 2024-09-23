@@ -20,6 +20,7 @@ Example of a complete command and the result:
 
 ```
 GLUE> module dengueSerotypeRecogniser recognise sequence -w "sequenceID = 'FJ639811.1_2005'"
+
 +======================================+============+===========+
 |           querySequenceId            | categoryId | direction |
 +======================================+============+===========+
