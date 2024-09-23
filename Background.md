@@ -1,6 +1,6 @@
 ### Dengue Virus
 
-**Dengue virus (DENV)** is a mosquito-borne virus that belongs to the Flavivirus genus within the *Flaviviridae* family. It is the causative agent of dengue fever, a disease that is endemic in tropical and subtropical regions around the world. Dengue fever can range from a mild illness to severe, life-threatening conditions such as dengue hemorrhagic fever (DHF) or dengue shock syndrome (DSS).
+**Dengue virus (DENV)** is a mosquito-borne virus that belongs to the *Flavivirus* genus of the *Flaviviridae* family. It is the causative agent of dengue fever, a disease that is endemic in tropical and subtropical regions around the world. Dengue fever can range from a mild illness to severe, life-threatening conditions such as dengue hemorrhagic fever (DHF) or dengue shock syndrome (DSS).
 
 DENV represents the most significant mosquito-borne viral threat to global public health, causing over 100 million infections annually. Dengue's incidence continues to rise, with large outbreaks recorded across endemic tropical regions in 2023, alongside sustained local transmission in traditionally non-endemic areas such as Florida, USA, and Italy. As DENV continues to spread, it is critical to monitor its genetic evolution to better understand its transmission patterns on local, regional, and global scales.
 
