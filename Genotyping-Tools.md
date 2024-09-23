@@ -4,6 +4,7 @@ Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serot
 
 
 ```
+Mode path: /project/dengue
 GLUE> module dengueSerotypeRecogniser recognise 
 ```
 
