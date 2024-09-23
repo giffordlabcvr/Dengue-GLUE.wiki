@@ -26,7 +26,7 @@
 2. **[Database Queries](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Queries)**
 3. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
 4. **[[Alignment Tree]]**
-5. **[[Exporting Alignments]]**
+5. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Working-With-Alignments-in-GLUE)**
 6. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
 7. **[Motif Scanning](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Motif-Scanning)**
 
