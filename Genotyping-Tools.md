@@ -2,12 +2,14 @@
 
 Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serotypes, using BLAST, via the `dengueSerotypeRecogniser` module.
 
+Start by referencing the module and the [module-specific command](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/blastSequenceRecogniser) you wish to execute:
+
 ```
 Mode path: /project/dengue
 GLUE> module dengueSerotypeRecogniser recognise 
 ```
 
-Use tab complete to see options:
+Use tab complete to see options for input:
 
 ```
 Mode path: /project/dengue
@@ -15,7 +17,7 @@ GLUE> module dengueSerotypeRecogniser recognise
 fasta-document    file              sequence
 ```
 
-Example of a complete command and the result:
+Example of a complete command, using the `dengueSerotypeRecogniser` to perform recognition on a sequence contained within the Dengue-GLUE project database, and the result:
 
 ```
 GLUE> module dengueSerotypeRecogniser recognise sequence -w "sequenceID = 'FJ639811.1_2005'"
