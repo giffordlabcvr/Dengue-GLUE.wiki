@@ -1,0 +1,27 @@
+Here is a restructured version suitable for a User Guide page on genotyping in Dengue-GLUE:
+Phylogeny-Based Genotyping in Dengue-GLUE
+
+Dengue-GLUE supports a rapid and accurate method for phylogeny-based genotyping called Maximum Likelihood Clade Assignment (MLCA). This approach allows users to assign genotypes to query sequences based on their evolutionary placement within a predefined reference phylogeny. The MLCA method can be applied to individual sequences or in batch mode for multiple query sequences.
+Overview of the MLCA Protocol
+
+The MLCA protocol works by optimally positioning query sequences within a reference phylogeny using maximum likelihood (ML) techniques. It compares the query sequence with reference sequences that represent known clade categories, allowing for accurate classification based on phylogenetic placement.
+
+MLCA requires the following inputs:
+
+    Query Sequence: The nucleotide sequence for which the clade assignment is being determined.
+    Reference Phylogeny: A previously generated phylogenetic tree that contains at least one representative sequence for each clade category.
+    Multiple Sequence Alignment: The alignment used to construct the reference phylogeny.
+
+How MLCA Works
+
+    Alignment: The query sequence is first aligned to the existing multiple sequence alignment using the MAFFT program. This ensures that the query sequence is aligned in the same way as the reference sequences.
+
+    Placement in Phylogeny: The extended alignment, including the newly aligned query sequence, is then passed along with the reference phylogeny to RAxML’s Evolutionary Placement Algorithm (EPA). This algorithm calculates the most likely placement of the query sequence within the fixed reference tree.
+
+    Clade Assignment: The output phylogeny from RAxML is then processed by the GLUE engine. Based on the query sequence’s position within the phylogeny and its evolutionary distance from reference sequences, GLUE assigns the sequence to a clade.
+
+Batch Processing
+
+While MLCA can be used for a single query sequence, it is also capable of handling batches of sequences simultaneously. This makes it highly scalable for genotyping multiple sequences in a single run.
+
+By integrating with tools such as MAFFT and RAxML, MLCA in Dengue-GLUE provides a robust and automated solution for genotyping dengue virus sequences, ensuring accurate and consistent clade assignment.
