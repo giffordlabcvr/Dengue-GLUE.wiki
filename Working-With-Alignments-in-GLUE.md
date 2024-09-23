@@ -1,4 +1,4 @@
-Alignments can be exprted using GLUE modules:
+Alignments can be exported using GLUE modules:
 
 * FastaAlignmentExporter
 * FastaProteinAlignmentExporter
