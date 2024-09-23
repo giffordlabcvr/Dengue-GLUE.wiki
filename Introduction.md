@@ -9,7 +9,7 @@ Interaction with the engine is achieved through the **command layer**, which ser
 
 GLUE integrates with widely used bioinformatics software, including BLAST, RAXML, and MAFFT, enabling seamless interaction with established tools for sequence alignment and phylogenetic analysis. These integrations provide users with fine-grained control over both standard and custom bioinformatics workflows.
 
-GLUE's **data schema** is central to how it functions. Projects store virus sequences, metadata, genome annotations, phylogenetic trees, and other essential resources in the relational database, using relational links to integrate this data.
+A GLUE project is essentially a virus-specific or analysis-specific dataset structured according to the GLUE data schema. Users develop these projects by collating and curating heterogeneous data, such as sequences, metadata, genome annotations, and phylogenetic trees, and then use command scripts to load and integrate this data within the GLUE database. Custom functionality can also be implemented, including methods for clade assignment, schema extensions, and user-defined analyses.
 
 #### 2\. **Understanding Mode Path and Project Navigation**
 
