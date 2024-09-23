@@ -1,12 +1,13 @@
-### Navigating GLUE Projects on the Console
+Introduction to Using GLUE
+==========================
 
-#### 1\. **Introduction to the GLUE Engine and Command Layer**
+### 1\. **The GLUE Engine and Command Layer**
 
 The GLUE engine is a powerful software package that supports diverse virus sequence data resources.
 
 Interaction with the engine is achieved through the **command layer**, which serves as the public interface. This command layer enables users to manipulate data, extend the project's data schema, and execute bioinformatics functions without directly depending on the internal Java implementation of the GLUE engine.
 
--   **Data-centric model:** The data schema is central to how the GLUE system functions. Projects store virus sequences, metadata, genome annotations, phylogenetic trees, and other essential resources in the relational database, using relational links to integrate this data.
+The **data schema** is central to how the GLUE system functions. Projects store virus sequences, metadata, genome annotations, phylogenetic trees, and other essential resources in the relational database, using relational links to integrate this data.
 
 #### 2\. **Understanding Mode Path and Project Navigation**
 
