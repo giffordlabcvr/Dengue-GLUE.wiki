@@ -10,7 +10,7 @@
 1. **[[Database Schema Extensions]]**
 2. **[[Genome Features]]**
 3. **[[Sequence Data]]**
-4. **[[Alignment Tree]]**
+4. **[Alignment Tree](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Alignment-Tree-in-Dengue-GLUE)**
 5. **[[Phylogenetic Trees]]**
 6. **[[Genotyping Tools]]**
 
