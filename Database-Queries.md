@@ -46,7 +46,6 @@ You can use command completion in the GLUE console to see the fields that can be
 
 
 ```
-Mode path: /project/dengue
 GLUE> list sequence 
 ```
 
