@@ -2,7 +2,6 @@
 
 Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serotypes, using BLAST, via the `dengueSerotypeRecogniser` module.
 
-
 ```
 Mode path: /project/dengue
 GLUE> module dengueSerotypeRecogniser recognise 
@@ -28,6 +27,9 @@ GLUE> module dengueSerotypeRecogniser recognise sequence -w "sequenceID = 'FJ639
 +======================================+============+===========+
 ```
 
+The 'categoryId' field gives the serotype.
+
+The config file for the `dengueSerotypeRecogniser` module can be found [here](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/modules/assignment/dengueSerotypeRecogniser.xml).
 
 ### Phylogeny-Based Genotyping in Dengue-GLUE
 
