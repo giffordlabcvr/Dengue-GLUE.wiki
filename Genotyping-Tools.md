@@ -1,17 +1,27 @@
-Here's a brief overview of the biological functions and properties of the genome features defined in your GLUE file for the Dengue virus:
+### Phylogeny-Based Genotyping in Dengue-GLUE
 
-1.  **5' UTR (5' Untranslated Region)**: This region is crucial for the initiation of translation and plays a role in the stability and regulation of the viral RNA. It often contains elements that interact with host translation machinery.
+Dengue-GLUE supports a rapid and accurate method for phylogeny-based genotyping called **Maximum Likelihood Clade Assignment (MLCA)**. This approach allows users to assign genotypes to query sequences based on their evolutionary placement within a predefined reference phylogeny. The MLCA method can be applied to individual sequences or in batch mode for multiple query sequences.
 
-2.  **Precursor Polyprotein**: The Dengue virus genome is translated into a single polyprotein, which is subsequently cleaved into individual proteins. This polyprotein is essential for producing both structural and non-structural proteins required for viral assembly and replication.
+#### Overview of the MLCA Protocol
 
-3.  **Structural Proteins**: These proteins, including the capsid, premembrane, membrane, and envelope proteins, are vital for forming the virus's protective shell. They facilitate viral entry into host cells and play roles in immune evasion.
+The MLCA protocol works by optimally positioning query sequences within a reference phylogeny using maximum likelihood (ML) techniques. It compares the query sequence with reference sequences that represent known clade categories, allowing for accurate classification based on phylogenetic placement.
 
-    -   **Capsid Protein C**: Encapsulates the viral RNA, protecting it and aiding in the delivery of the genome into host cells.
-    -   **Envelope Protein**: Interacts with host cell receptors, enabling the virus to enter host cells.
-    -   **Premembrane Protein (prM)**: Protects the envelope protein during virus assembly and is involved in the maturation process.
-4.  **Non-structural Proteins**: These proteins, such as NS1, NS3, and NS5, are involved in viral replication and pathogenesis. They have roles in RNA replication, immune evasion, and manipulating host cell processes.
+MLCA requires the following inputs:
 
-    -   **NS1**: Involved in viral replication and is a target for the immune response; it also helps in the pathogenesis of dengue.
-    -   **NS3**: Functions as a protease and helicase, crucial for processing the polyprotein and replicating the viral RNA.
-    -   **NS5**: The RNA-dependent RNA polymerase responsible for replicating the viral genome.
-5.  **3' UTR (3' Untranslated Region)**: Similar to the 5' UTR, the 3' UTR plays a significant role in RNA stability, translation efficiency, and the regulation of viral replication. It often contains elements that interact with host factors to enhance viral propagation.
+1.  **Query Sequence**: The nucleotide sequence for which the clade assignment is being determined.
+2.  **Reference Phylogeny**: A previously generated phylogenetic tree that contains at least one representative sequence for each clade category.
+3.  **Multiple Sequence Alignment**: The alignment used to construct the reference phylogeny.
+
+#### How MLCA Works
+
+1.  **Alignment**: The query sequence is first aligned to the existing multiple sequence alignment using the **MAFFT** program. This ensures that the query sequence is aligned in the same way as the reference sequences.
+
+2.  **Placement in Phylogeny**: The extended alignment, including the newly aligned query sequence, is then passed along with the reference phylogeny to **RAxML**'s **Evolutionary Placement Algorithm (EPA)**. This algorithm calculates the most likely placement of the query sequence within the fixed reference tree.
+
+3.  **Clade Assignment**: The output phylogeny from RAxML is then processed by the GLUE engine. Based on the query sequence's position within the phylogeny and its evolutionary distance from reference sequences, GLUE assigns the sequence to a clade.
+
+#### Batch Processing
+
+While MLCA can be used for a single query sequence, it is also capable of handling batches of sequences simultaneously. This makes it highly scalable for genotyping multiple sequences in a single run.
+
+By integrating with tools such as **MAFFT** and **RAxML**, MLCA in Dengue-GLUE provides a robust and automated solution for genotyping dengue virus sequences, ensuring accurate and consistent clade assignment.
