@@ -33,3 +33,30 @@ GLUE> list sequence
 
 **Listing custom table rows:** Custom tables, such as `isolate_data`, extend the core schema and can be queried similarly:
 
+
+```
+GLUE> list custom-table-row isolate_data
+```
+
+**Linking core and custom tables:** Custom tables are often linked to core tables, and you can list fields from custom tables when querying core tables. For example:
+
+
+```
+GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
+```
+
+#### 4\. **Command Structure and Usage**
+
+Commands depend on the data model's position and offer structured interactions. You can use **command completion** to see available fields and options.
+
+For example, when listing sequences, you may see:
+
+```
+GLUE> list sequence
+-l                   -o                   -p                   -s                   -w
+```
+
+This shows options for limiting, offsetting, sorting, or filtering the data. Filters can be specified using the `--whereClause` option:
+
+
+
