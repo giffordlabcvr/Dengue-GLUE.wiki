@@ -11,6 +11,8 @@ GLUE> module dengueSerotypeRecogniser recognise
 Use tab complete to see options:
 
 ```
+Mode path: /project/dengue
+GLUE> module dengueSerotypeRecogniser recognise 
 fasta-document    file              sequence
 ```
 
