@@ -18,7 +18,6 @@
 
 1. **[[Sequence Data]]**
 2. **[[Lineage assignment]]**
-3. **[[Alignments]]**
 
 ## Usage
 
