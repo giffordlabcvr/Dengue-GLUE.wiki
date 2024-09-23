@@ -1,3 +1,13 @@
+### BLAST-Based Serotype Recognition in Dengue-GLUE
+
+Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serotypes, using BLAST, via the `dengueSerotypeRecogniser` module.
+
+
+```
+GLUE> module dengueSerotypeRecogniser recognise 
+fasta-document    file              sequence
+```
+
 ### Phylogeny-Based Genotyping in Dengue-GLUE
 
 Dengue-GLUE supports a rapid and accurate method for phylogeny-based genotyping called **Maximum Likelihood Clade Assignment (MLCA)**. This approach allows users to assign genotypes to query sequences based on their evolutionary placement within a predefined reference phylogeny. The MLCA method can be applied to individual sequences or in batch mode for multiple query sequences.
