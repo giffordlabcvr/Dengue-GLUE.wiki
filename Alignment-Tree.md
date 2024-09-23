@@ -29,23 +29,13 @@ A core rule called the *alignment tree invariant* ensures the tree remains logic
 
 ### Structure of the Tree
 
--   **Tip Alignments**:
-
-    -   Most virus sequences are found at the tips of the tree. These represent modern sequences that are assigned to specific clades.
--   **Internal Alignments**:
-
-    -   Internal nodes in the tree represent ancestral clades. They only contain key sequences that act as representatives for their descendant clades.
--   **Insertions and New Alignments**:
-
-    -   If a virus sequence contains an *insertion* (extra DNA) that doesn't match its reference sequence, this may trigger the creation of a new child Alignment to account for this unique feature.
+-   **Tip Alignments**: Most virus sequences are found at the tips of the tree. These represent modern sequences that are assigned to specific clades.
+-   **Internal Alignments**: Internal nodes in the tree represent ancestral clades. They only contain key sequences that act as representatives for their descendant clades.
+-   **Insertions and New Alignments**: If a virus sequence contains an *insertion* (extra DNA) that doesn't match its reference sequence, this may trigger the creation of a new child Alignment to account for this unique feature.
 
 ### Advantages of an Alignment Tree
 
--   **Preserving Evolutionary Relationships**:
-    -   The alignment tree "fixes" known evolutionary relationships, so they don't need to be recalculated every time we analyze the sequences. This saves time and effort in later analyses.
--   **Combining Different Alignment Methods**:
-    -   GLUE supports the integration of different alignment techniques. For example, closely related sequences can be quickly aligned using simpler methods (e.g., BLAST+), while more distant sequences may require more complex alignments at the protein level. Regardless of the method, GLUE stores the resulting nucleotide homologies as *AlignedSegments*.
--   **Handling Divergent Sequences**:
-    -  Sometimes virus sequences are so different that it's impossible to align their entire genomes. However, specific regions of the genome may still show strong similarity, and the alignment tree captures these similarities at internal nodes. The closer a node is to the tips, the larger the fraction of the genome that can be aligned because the sequences are more closely related.
--   **Homology via Transitivity**:
-    -  GLUE can also infer homology between sequences using a concept called *transitivity*. If Sequence A matches part of Sequence B, and Sequence B matches part of Sequence C, GLUE can figure out how Sequence A relates to Sequence C by combining these homologies. This feature is used to find connections between sequences in different parts of the tree.
+-   **Preserving Evolutionary Relationships**: The alignment tree "fixes" known evolutionary relationships, so they don't need to be recalculated every time we analyze the sequences. This saves time and effort in later analyses.
+-   **Combining Different Alignment Methods**: GLUE supports the integration of different alignment techniques. For example, closely related sequences can be quickly aligned using simpler methods (e.g., BLAST+), while more distant sequences may require more complex alignments at the protein level. Regardless of the method, GLUE stores the resulting nucleotide homologies as *AlignedSegments*.
+-   **Handling Divergent Sequences**: Sometimes virus sequences are so different that it's impossible to align their entire genomes. However, specific regions of the genome may still show strong similarity, and the alignment tree captures these similarities at internal nodes. The closer a node is to the tips, the larger the fraction of the genome that can be aligned because the sequences are more closely related.
+-   **Homology via Transitivity**: GLUE can also infer homology between sequences using a concept called *transitivity*. If Sequence A matches part of Sequence B, and Sequence B matches part of Sequence C, GLUE can figure out how Sequence A relates to Sequence C by combining these homologies. This feature is used to find connections between sequences in different parts of the tree.
