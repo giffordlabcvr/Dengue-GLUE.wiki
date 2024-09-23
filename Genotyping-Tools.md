@@ -31,7 +31,7 @@ GLUE> module dengueSerotypeRecogniser recognise sequence -w "sequenceID = 'FJ639
 +======================================+============+===========+
 ```
 
-Results are shown. The 'categoryId' field gives the serotype.
+Results are shown in tabular text format. The `categoryId` field gives the serotype.
 
 
 ### Phylogeny-Based Genotyping in Dengue-GLUE
