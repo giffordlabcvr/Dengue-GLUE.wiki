@@ -22,7 +22,7 @@
 
 ## Usage
 
-1. **[Introduction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigation)**
+1. **[Introduction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Introduction)**
 2. **[Database Query & Export](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Queries)**
 3. **[[Exporting Sequences]]**
 4. **[[Exporting Alignments]]**
