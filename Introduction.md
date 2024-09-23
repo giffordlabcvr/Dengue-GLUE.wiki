@@ -21,9 +21,43 @@ Mode path: /project/dengue
 
 In this case, you're within the dengue virus project. Different commands will become available as you move through different sections of the data model.
 
--   Use the `mode path` to check your current position in the project.
+#### 3\. Basic Navigation in GLUE
 
-#### 3\. **Working with Core and Custom Tables**
+Navigating within the GLUE command line interface involves moving through different data objects and levels in the data model. Here are some basic commands to help you navigate effectively:
+
+**Entering a Data Object:** You can move into a specific data object by referring to it on the command line - for example:
+
+```
+GLUE> project dengue module denv1MaxLikelihoodGenotyper
+OK
+Mode path: /project/dengue/module/denv1MaxLikelihoodGenotyper
+```
+
+**Exiting to Move Up a Level:** To return to the previous level in the data model, type:
+
+```
+GLUE> exit
+OK
+Mode path: /project/dengue
+```
+
+**Short-cutting to Project Level:** If you want to quickly return to the project level, use:
+
+```
+GLUE> project-mode
+OK
+Mode path: /project/dengue/
+```
+
+**Short-cutting to Root Level:** To return to the root mode from any point, simply type:
+
+```
+GLUE> root-mode
+OK
+Mode path: /
+```
+
+#### 4\. **Working with Core and Custom Tables**
 
 The core schema of GLUE provides a set of object types and relationships that are relevant to virus sequence data. However, you can also extend the schema with **custom tables** that are project-specific.
 
@@ -48,7 +82,7 @@ GLUE> list custom-table-row isolate_data
 GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
 ```
 
-#### 4\. **Command Structure and Usage**
+#### 5\. **Command Structure and Usage**
 
 Commands depend on the data model's position and offer structured interactions. You can use **command completion** to see available fields and options.
 
@@ -67,7 +101,7 @@ GLUE> list sequence -w "genotype = '1'"
 
 Custom table rows can be linked to core tables using **period notation**, like `isolate_data.country`.
 
-#### 5\. **Conclusion**
+#### 6\. **Conclusion**
 
 The command layer of the GLUE engine provides a flexible interface for navigating projects, working with both core and custom tables, and running bioinformatics analyses. By understanding the mode path and command structure, you can efficiently manage your project and extend its capabilities.
 
