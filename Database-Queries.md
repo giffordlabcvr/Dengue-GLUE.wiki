@@ -48,8 +48,6 @@ You can use command completion in the GLUE console to see the fields that can be
 ```
 Mode path: /project/dengue
 GLUE> list sequence 
--l                   -o                   -p                   -s                   -w                   format               gb_create_date       gb_serotype          gb_update_date       genotype             isolate_data         length               
-m49_country          major_lineage        minor_lineage        minor_sublineage     pubmed_id            sequenceID           serotype             source.name          variation_present    
 ```
 
 ### Listing Custom Table Rows
