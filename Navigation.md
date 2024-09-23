@@ -58,5 +58,14 @@ GLUE> list sequence
 
 This shows options for limiting, offsetting, sorting, or filtering the data. Filters can be specified using the `--whereClause` option:
 
+```
+GLUE> list sequence -w "genotype = '1'"
+```
+
+Custom table rows can be linked to core tables using **period notation**, like `isolate_data.country`.
+
+#### 5\. **Conclusion**
+
+The command layer of the GLUE engine provides a flexible interface for navigating projects, working with both core and custom tables, and running bioinformatics analyses. By understanding the mode path and command structure, you can efficiently manage your project and extend its capabilities.
 
 
