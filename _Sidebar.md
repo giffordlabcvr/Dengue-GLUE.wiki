@@ -12,6 +12,7 @@
 3. **[[Sequence Data]]**
 4. **[[Constrained Alignment Tree]]**
 5. **[[Phylogenetic Trees]]**
+6. **[[Genotyping Tools]]**
 
 ## NCBI Extension Project
 
