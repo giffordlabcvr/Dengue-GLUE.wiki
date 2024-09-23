@@ -59,5 +59,3 @@ MLCA requires the following inputs:
 #### Batch Processing
 
 While MLCA can be used for a single query sequence, it is also capable of handling batches of sequences simultaneously. This makes it highly scalable for genotyping multiple sequences in a single run.
-
-By integrating with tools such as **MAFFT** and **RAxML**, MLCA in Dengue-GLUE provides a robust and automated solution for genotyping dengue virus sequences, ensuring accurate and consistent clade assignment.
