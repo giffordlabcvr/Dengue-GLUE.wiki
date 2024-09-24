@@ -1,10 +1,10 @@
-GLUE provides a command-line interface (CLI) for interacting with the Dengue-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export the data for further analysis.
+GLUE provides a *command-line interface* for interacting with the Dengue-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export the data for further analysis.
 
 ### 1\. The GLUE Engine and Command Layer
 
-The GLUE engine is a powerful tool for managing virus sequence data resources. Its command layer serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows. Projects within GLUE are structured according to a data model, and users interact with data objects using the command-line interface.
+The **GLUE engine** is a powerful tool for managing virus sequence data resources. Its command layer serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows. Projects within GLUE are structured according to a data model, and users interact with data objects using the command-line interface.
 
-A significant amount of functionality in the command layer is provided via the "module" mechanism. The current release of the GLUE engine includes more than 40 module types, all documented online. When a module is created, the associated commands for that module type become available.
+A significant amount of functionality in the command layer is provided via the "**module**" mechanism. The current release of the GLUE engine includes more than [40 module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference), all documented online. When a module is created, the associated commands for that module type become available.
 
 Modules are stored as data objects, each containing a configuration document that modulates the operation of its commands. This flexibility allows module functionality to be customized for each project. For example, module commands can:
 
