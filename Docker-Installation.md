@@ -18,7 +18,7 @@ Pull the `cvrbioinformatics/gluetools-mysql` image from Docker Hub:
 docker pull cvrbioinformatics/gluetools-mysql:latest
 ```
 
-### 4. Start a container ` 
+### 4. Start a `gluetools-mysql` container
 
 Start a container called `gluetools-mysql` based on this image:
 																
@@ -35,7 +35,6 @@ docker pull cvrbioinformatics/gluetools:latest
 ```
 
 ### 7. Start a gluetools container
-
 
 Start a container called gluetools based on this image, linking it to the gluetools-mysql container
 
