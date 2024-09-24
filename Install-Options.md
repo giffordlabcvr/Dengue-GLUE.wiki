@@ -3,9 +3,9 @@ Native Installation
 
 1. **Install GLUE Software Framework**  If you haven't installed GLUE yet, follow the [GLUE native installation instructions](http://glue-tools.cvr.gla.ac.uk/#/installation) on the GLUE website.
 
-2. **Download the Dengue-GLUE Repository** Clone or download the Dengue-GLUE repository.
+2. **Download the NCBI-Dengue-GLUE Repository** Clone or download the Dengue-GLUE repository.
 
-3. **Load the Prebuilt Database** A prebuilt version of the Dengue-GLUE database is available in the repository, so you don’t need to build it locally. To load this database into your local MySQL system, use the following commands, adjusting to match your MySQL installation:
+3. **Load the Prebuilt Database** A prebuilt version of the NCBI-Dengue-GLUE database is available in the repository, so you don’t need to build it locally. To load this database into your local MySQL system, use the following commands, adjusting to match your MySQL installation:
 
 ```
    gunzip ncbi-dengue-glue.sql.gz
