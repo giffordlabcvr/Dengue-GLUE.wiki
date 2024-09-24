@@ -20,13 +20,13 @@ GLUE is packaged into two Docker images:
 
 ### 3. Pull the `cvrbioinformatics/gluetools-mysql` image from Docker Hub:
 
-   ```bash
+```
    docker pull cvrbioinformatics/gluetools-mysql:latest
+```
 
 ### 4. Start a container called `gluetools-mysql` based on this image:
 																
-   ```bash
-   docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
+   ```docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
 
 ### 5. Set Up a `gluetools` Container
 
