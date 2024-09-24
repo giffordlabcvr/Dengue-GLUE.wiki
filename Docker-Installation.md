@@ -4,8 +4,6 @@
 
 Make sure you have Docker installed on your machine. Instructions for installing Docker can be found [here](https://docs.docker.com/get-docker/).
 
----
-
 ### How Docker-Based GLUE Works
 
 GLUE is packaged into two Docker images:
