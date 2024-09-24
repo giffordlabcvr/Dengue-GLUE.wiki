@@ -129,7 +129,7 @@ GLUE> list sequence -w "genotype = '1'"
 ```
 -   **Sorting:** Add the `-sort` option to organize results by one or more columns.
 
-    -   **Joining Core and Custom Tables:** Custom tables extend the core schema, and their fields can be queried alongside core tables. For example, linking custom `isolate_data` with core sequence data:
+-   **Joining Core and Custom Tables:** Custom tables extend the core schema, and their fields can be queried alongside core tables. For example, linking custom `isolate_data` with core sequence data:
 
 ```
 GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
