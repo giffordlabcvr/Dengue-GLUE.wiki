@@ -18,7 +18,7 @@ Pull the `cvrbioinformatics/gluetools-mysql` image from Docker Hub:
 docker pull cvrbioinformatics/gluetools-mysql:latest
 ```
 
-### 4. Start a `gluetools-mysql` container
+### 4. Start a `gluetools-mysql` Container
 
 Start a container called `gluetools-mysql` based on this image:
 																
@@ -57,7 +57,7 @@ GLUE>
 ...
 ```
 
-### 8. Install a pre-built GLUE dataset
+### 8. Install a Pre-built GLUE Dataset
 
 You can now install a pre-built GLUE dataset in the gluetools-mysql container. While the gluetools-mysql container is running, you can install various pre-built GLUE projects. For example, the latest NCBI-HCV-GLUE project build can be installed using this command: 
 
@@ -73,7 +73,7 @@ Optionally, you can add local files to be used in the glue tools container by se
 --workdir /opt/gluetools/projects/my_glue_project
 ```
 
-### 10. Other uses of host file system
+### 10. Other Uses of Host File System
 
 You may wish to use .gluerc and .glue_history files from the host file system. These files store your GLUE console preferences and command history. You may want to use .gluerc and .glue_history files from the host file system rather than the container file system. To do this, map your home directory using a --volume option in the docker run command:
 
