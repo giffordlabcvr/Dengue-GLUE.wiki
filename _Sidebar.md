@@ -22,8 +22,8 @@
 
 ## NCBI Extension Project
 
-1. **[[Sequence Data]]**
-2. **[[Lineage assignment]]**
+1. **[[Install Options]]**
+2. **[[Sequence Data]]**
 
 ## Usage
 
