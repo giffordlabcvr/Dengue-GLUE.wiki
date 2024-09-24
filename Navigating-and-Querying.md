@@ -1,8 +1,6 @@
-### Navigating and Querying
+GLUE provides a command-line interface (CLI) for interacting with the Dengue-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export the data for further analysis.
 
-GLUE provides a robust command-line interface (CLI) for interacting with the Dengue-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export the data for further analysis.
-
-#### 1\. The GLUE Engine and Command Layer
+### 1\. The GLUE Engine and Command Layer
 
 The GLUE engine is a powerful tool for managing virus sequence data resources. Its command layer serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows. Projects within GLUE are structured according to a data model, and users interact with data objects using the command-line interface.
 
@@ -17,7 +15,7 @@ Modules are stored as data objects, each containing a configuration document tha
 Modules help adapt built-in functionality on a per-project basis, facilitating a wide range of operations.
 
 
-#### 2\. Navigating GLUE Projects
+### 2\. Navigating GLUE Projects
 
 The GLUE console operates based on the mode path, which reflects the current position within the data model. Depending on your position in the data model, different commands become available.
 
@@ -55,7 +53,7 @@ GLUE> root-mode
 Mode path: /
 ```
 
-#### 3\. Executing Database Queries
+### 3\. Executing Database Queries
 
 Perform a query to list attributes of sequences, filtered by specific conditions.
 
@@ -76,7 +74,7 @@ Example output:
 +============+====================+==========+==========+===============+===============+==================+
 ```
 
-#### 4\. Exporting Results
+### 4\. Exporting Results
 
 GLUE allows you to export query results in various formats such as TSV, CSV, and JSON:
 
@@ -94,7 +92,7 @@ GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
 
 -   **Exporting Results:** After running the query, the results will be saved in the specified file (`denv-genotypes-fragment-seqs.tsv`), ready for analysis in spreadsheet software or scripting environments.
 
-#### 5\. Advanced Querying and Data Model Navigation
+### 5\. Advanced Querying and Data Model Navigation
 
 GLUE offers flexibility in querying core and custom tables. You can filter, sort, and join data from various tables to retrieve meaningful insights:
 
@@ -111,7 +109,7 @@ GLUE> list sequence -w "genotype = '1'"
 GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
 ```
 
-#### 6\. Working with Core and Custom Tables
+### 6\. Working with Core and Custom Tables
 
 GLUE's core schema provides predefined object types relevant to virus sequence data. You can list data rows using:
 
@@ -127,7 +125,7 @@ GLUE> list sequence
 GLUE> list custom-table-row isolate_data
 ```
 
-#### 7\. Command Structure and Usage
+### 7\. Command Structure and Usage
 
 The structure of commands in GLUE is tied to the data model. You can use command completion to view available fields and options, such as limiting or filtering data output. For example:
 
