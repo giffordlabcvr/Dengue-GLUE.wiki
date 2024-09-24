@@ -1,4 +1,4 @@
-Welcome to the **Dengue-GLUE** User Guide!
+###  Welcome to the **Dengue-GLUE** User Guide!
 
 Dengue-GLUE is a sequence-oriented resource for comparative genomic analysis of dengue virus (DENV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
 
