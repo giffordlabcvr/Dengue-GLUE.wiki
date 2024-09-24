@@ -117,7 +117,7 @@ GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
 
 -   **Exporting Results:** After running the query, the results will be saved in the specified file (`denv-genotypes-fragment-seqs.tsv`), ready for analysis in spreadsheet software or scripting environments.
 
-### 5\. Advanced Querying and Data Model Navigation
+### 5\. Advanced Querying
 
 GLUE offers flexibility in querying core and custom tables. You can filter, sort, and join data from various tables to retrieve meaningful insights:
 
