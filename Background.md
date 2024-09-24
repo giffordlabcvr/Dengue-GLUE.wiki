@@ -6,6 +6,7 @@ DENV represents the most significant mosquito-borne viral threat to global publi
 
 ![Projected Urbanisation](./images/urbanisation-header.png)
 
+> Projected urbanisation in 2027 (from [The Economist](https://www.economist.com/node/21642053) magazine). Urbanisation is often associated with the emergence and spread of mosquito-borne diseases by creating favourable conditions for the survival of mosquito vector species. Genome data can directly inform efforts to control diseases caused by mosquito-borne flaviviruses.
 
 ### Tools for Tracking Dengue Diversity
 
