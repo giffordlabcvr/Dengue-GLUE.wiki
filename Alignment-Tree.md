@@ -1,5 +1,5 @@
-Alignment Tree in GLUE
-----------------------
+The 'Constrained Alignment Tree' in GLUE
+----------------------------------------
 
 ### Overview
 
