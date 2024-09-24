@@ -23,6 +23,8 @@ The alignment tree reflects our current understanding of how viruses are related
 
 The evolutionary hypothesis can range from minimal knowledge (all sequences are in one group) to a fully detailed phylogenetic tree where the relationship between every sequence is clear.
 
+In the case of Dengue-GLUE, the alignment hierarchy reflects proposed lineage nomenclature for DENV. 
+
 ### Alignment Tree Invariant
 
 A core rule called the *alignment tree invariant* ensures the tree remains logically consistent. This rule states that if an Alignment object (representing a clade) is a descendant of another, the *ReferenceSequence* (which constrains the Alignment) must also belong to the parent clade. In this way, every parent clade contains at least one representative sequence from its descendant clades.
