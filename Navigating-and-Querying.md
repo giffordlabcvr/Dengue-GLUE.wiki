@@ -81,6 +81,19 @@ GLUE> list alignment --where "name like 'AL_DENV_4%'"
 Alignments found: 17
 ```
 
+#### **Components of the Command:**
+
+1.  **`list alignment`**:
+    -   This part of the command is used to list all entries in the **alignment** table of the current **GLUE project**.
+    -   **`alignment`** refers to a table or entity that holds information about multiple sequence alignments of DENV sequences. In GLUE, alignments can represent viral genetic sequences arranged for comparison.
+2.  **`--where` clause**:
+    -   This clause is used to filter the results by applying a condition. It limits the entries returned to only those that meet the specified condition.
+    -   The condition in this case is based on the **name** field of the alignment entries.
+3.  **`"name like 'AL_DENV_4%'"`**:
+    -   This is the condition applied within the `--where` clause.
+    -   **`name like 'AL_DENV_4%'`** specifies that only entries where the **name** field starts with the prefix `AL_DENV_4` should be listed.
+    -   The **`%`** symbol is a wildcard in SQL-like queries, meaning that any characters (or no characters) can follow the prefix `AL_DENV_4`.
+
 
 -   **Exiting a Level:** To move up one level in the data model:
 
