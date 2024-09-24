@@ -7,7 +7,7 @@
 
 ## GLUE Engine
 
-1. **[Interaction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Interacting-with-the-Dengue%E2%80%90GLUE-Project)**
+1. **[Interaction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**
 2. **[[Core Schema]]**
 2. **[Database Queries](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Queries)**
 4. **[[Alignment Tree]]**
