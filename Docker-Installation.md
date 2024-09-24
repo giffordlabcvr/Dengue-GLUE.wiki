@@ -92,9 +92,6 @@ Mode path: /
 Option load-save-path: /opt/dengue
 ```
 
-
-### 10. Other Uses of Host File System
-
 You may wish to use .gluerc and .glue_history files from the host file system. These files store your GLUE console preferences and command history. You may want to use .gluerc and .glue_history files from the host file system rather than the container file system. To do this, map your home directory using a --volume option in the docker run command:
 
 ```
