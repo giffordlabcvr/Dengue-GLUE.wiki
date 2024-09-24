@@ -4,6 +4,9 @@
 
 DENV represents the most significant mosquito-borne viral threat to global public health, causing over 100 million infections annually. Dengue's incidence continues to rise, with large outbreaks recorded across endemic tropical regions in 2023, alongside sustained local transmission in traditionally non-endemic areas such as Florida, USA, and Italy. As DENV continues to spread, it is critical to monitor its genetic evolution to better understand its transmission patterns on local, regional, and global scales.
 
+![Projected Urbanisation](./images/urbanisation-header.jpg)
+
+
 ### Tools for Tracking Dengue Diversity
 
 DENV circulates in humans via four serotypes (DENV-1 to DENV-4), believed to have emerged from at least four distinct spillover events from a sylvatic (non-human primate) cycle centuries ago. These serotypes and genotypes have long formed the foundation of studies into DENV’s natural history, phenotypic diversity, and transmission dynamics.
