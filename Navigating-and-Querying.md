@@ -21,6 +21,8 @@ GLUE> list project
 Projects found: 1
 ```
 
+You can use tab completion to view available fields and options, such as limiting or filtering data output.
+
 To display a help page on any command, use the `help` command. For example to get information on the `list` command, type:
 
 ```
@@ -28,27 +30,7 @@ GLUE> help list
 ```
 
 
-You can use command completion to view available fields and options, such as limiting or filtering data output. For example:
-
-```
-GLUE> list sequence
--l                   -o                   -p                   -s                   -w
-```
-
-### 2\. GLUE Modules
-
-A significant amount of functionality in the command layer is provided via the "**module**" mechanism. The current release of the GLUE engine includes more than [40 module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference), all documented online. When a module is created, the associated commands for that module type become available.
-
-Modules are stored as data objects, each containing a configuration document that modulates the operation of its commands. This flexibility allows module functionality to be customized for each project. For example, module commands can:
-
--   Work with or update the project dataset.
--   Operate on data obtained from the local file system or attached to incoming web requests.
--   Interface with external bioinformatics programs such as BLAST+.
-
-Modules help adapt built-in functionality on a per-project basis, facilitating a wide range of operations.
-
-
-### 3\. Navigating GLUE Projects
+### 2\. Navigating GLUE Projects
 
 The GLUE console operates based on the mode path, which reflects the current position within the data model. Depending on your position in the data model, different commands become available.
 
@@ -85,6 +67,19 @@ Mode path: /project/dengue/
 GLUE> root-mode
 Mode path: /
 ```
+
+### 3\. GLUE Modules
+
+A significant amount of functionality in the command layer is provided via the "**module**" mechanism. The current release of the GLUE engine includes more than [40 module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference), all documented online. When a module is created, the associated commands for that module type become available.
+
+Modules are stored as data objects, each containing a configuration document that modulates the operation of its commands. This flexibility allows module functionality to be customized for each project. For example, module commands can:
+
+-   Work with or update the project dataset.
+-   Operate on data obtained from the local file system or attached to incoming web requests.
+-   Interface with external bioinformatics programs such as BLAST+.
+
+Modules help adapt built-in functionality on a per-project basis, facilitating a wide range of operations.
+
 
 ### 4\. Executing Database Queries
 
