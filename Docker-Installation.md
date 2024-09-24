@@ -87,10 +87,7 @@ Here we are creating a dengue folder in the opt/gluetools directory that will be
 
 ```
 docker run --rm -it --name gluetools --volume /path/to/file/:/opt/dengue --workdir /opt/dengue --link gluetools-mysql cvrbioinformatics/gluetools:latest 
-```
 
-
-```
 GLUE Version 1.1.113
 Copyright (C) 2015-2020 The University of Glasgow
 This program comes with ABSOLUTELY NO WARRANTY. This is free software, and you
