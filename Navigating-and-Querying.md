@@ -48,8 +48,10 @@ Under this mode path, tab command completion reveals new options for the list co
 
 ```
 GLUE> list 
-alignment           almt-member         custom-table-row    feature             feature-location    format              member-floc-note    module              reference           sequence            source              var-almt-note       
-variation 
+alignment           almt-member         custom-table-row    feature             
+feature-location    format              member-floc-note    module              
+reference           sequence            source              var-almt-note       
+variation  
 ```
 
 For example we can list alignments:
