@@ -19,5 +19,5 @@ However, with advancements in global sequencing and its integration into public 
 
 Recently, a **[new dengue virus lineage system](https://dengue-lineages.org/)** was developed that splits up the current genotypes into major and minor lineages to provide additional spatiotemporal resolution and a common language to discuss important genomic diversity. **Dengue-GLUE** implments a **[likelihood-based genotyping protocol](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Genotyping-Tools#phylogeny-based-genotyping-in-dengue-glue)** that can be used to assign DENV sequences, ranging from full genomes to sub-genomic fragments - to the lineages defined in the newly established nomenclature system. 
 
-Sequences in the **[NCBI-Dengue-GLUE]** extension project, which incorporates all published DENV sequences, have been classified using this approach.
+Sequences in the **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)** extension project, which incorporates all published DENV sequences, have been classified using this approach.
 
