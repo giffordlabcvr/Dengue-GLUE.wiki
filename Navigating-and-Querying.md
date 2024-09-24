@@ -52,47 +52,47 @@ alignment           almt-member         custom-table-row    feature             
 variation 
 ```
 
-Here is an example of a list command directed against the alignment table object, and its output.
+For example we can list alignments:
+
+```
+GLUE> list alignment 
++===================+=================+======================================+
+|       name        |   parent.name   |           refSequence.name           |
++===================+=================+======================================+
+| AL_DENV_1         | -               | REF_MASTER_DENV1                     |
+| AL_DENV_1I        | AL_DENV_1       | REF_DENV_1I_KU509258                 |
+| AL_DENV_1III      | AL_DENV_1       | REF_DENV_1III_EU179860               |
+| AL_DENV_1III_A    | AL_DENV_1III    | REF_DENV_1III_A_EU179860             |
+```
+
+We can also navigate into alignments, making new command options available:
 
 ```
 Mode path: /project/dengue
-GLUE> list alignment --where "name like 'AL_DENV_4%'"
-+=================+===============+============================+
-|      name       |  parent.name  |      refSequence.name      |
-+=================+===============+============================+
-| AL_DENV_4       | -             | REF_MASTER_DENV4           |
-| AL_DENV_4I      | AL_DENV_4     | REF_DENV_4I_MN018398       |
-| AL_DENV_4II     | AL_DENV_4     | REF_DENV_4II_KX812530      |
-| AL_DENV_4III    | AL_DENV_4     | REF_DENV_4III_MW945621     |
-| AL_DENV_4II_A   | AL_DENV_4II   | REF_DENV_4II_A_MN018396    |
-| AL_DENV_4II_A1  | AL_DENV_4II_A | REF_DENV_4II_A.1_OL314744  |
-| AL_DENV_4II_A2  | AL_DENV_4II_A | REF_DENV_4II_A.2_KC762696  |
-| AL_DENV_4II_B   | AL_DENV_4II   | REF_DENV_4II_B_KT276273    |
-| AL_DENV_4I_A    | AL_DENV_4I    | REF_DENV_4I_A_MN018395     |
-| AL_DENV_4I_A1   | AL_DENV_4I_A  | REF_DENV_4I_A.1_OQ427041   |
-| AL_DENV_4I_A1.1 | AL_DENV_4I_A1 | REF_DENV_4I_A.1.1_MZ976860 |
-| AL_DENV_4I_A1.2 | AL_DENV_4I_A1 | REF_DENV_4I_A.1.2_OQ427041 |
-| AL_DENV_4I_A2   | AL_DENV_4I_A  | REF_DENV_4I_A.2_MN018395   |
-| AL_DENV_4I_A3   | AL_DENV_4I_A  | REF_DENV_4I_A.3_MN449006   |
-| AL_DENV_4I_B    | AL_DENV_4I    | REF_DENV_4I_B_MN018398     |
-| AL_DENV_4I_B1   | AL_DENV_4I_B  | REF_DENV_4I_B.1_OP984198   |
-| AL_DENV_4I_B2   | AL_DENV_4I_B  | REF_DENV_4I_B.2_KU509287   |
-+=================+===============+============================+
-Alignments found: 17
+GLUE> alignment AL_DENV_1I
+OK
+Mode path: /project/dengue/alignment/AL_DENV_1I
+GLUE>
+add                amino-acid         clear              commit             config             console            
+count              data-util          demote             derive             descendent-tree    exit               
+export             extract            file-util          glue-engine        help               list               
+member             new-context        project-mode       quit               remove             render-object      
+root-mode          run                score              set                show               unset              
+variation          web-list  
 ```
 
-#### **Components of the Command:**
 
-1.  **`list alignment`**:
-    -   This part of the command is used to list all entries in the **alignment** table of the current **GLUE project**.
-    -   **`alignment`** refers to a table or entity that holds information about multiple sequence alignments of DENV sequences. In GLUE, alignments can represent viral genetic sequences arranged for comparison.
-2.  **`--where` clause**:
-    -   This clause is used to filter the results by applying a condition. It limits the entries returned to only those that meet the specified condition.
-    -   The condition in this case is based on the **name** field of the alignment entries.
-3.  **`"name like 'AL_DENV_4%'"`**:
-    -   This is the condition applied within the `--where` clause.
-    -   **`name like 'AL_DENV_4%'`** specifies that only entries where the **name** field starts with the prefix `AL_DENV_4` should be listed.
-    -   The **`%`** symbol is a wildcard in SQL-like queries, meaning that any characters (or no characters) can follow the prefix `AL_DENV_4`.
+```
+GLUE> list alignment 
++===================+=================+======================================+
+|       name        |   parent.name   |           refSequence.name           |
++===================+=================+======================================+
+| AL_DENV_1         | -               | REF_MASTER_DENV1                     |
+| AL_DENV_1I        | AL_DENV_1       | REF_DENV_1I_KU509258                 |
+| AL_DENV_1III      | AL_DENV_1       | REF_DENV_1III_EU179860               |
+| AL_DENV_1III_A    | AL_DENV_1III    | REF_DENV_1III_A_EU179860             |
+```
+
 
 
 -   **Exiting a Level:** To move up one level in the data model:
@@ -199,5 +199,48 @@ GLUE> list sequence -w "genotype = '1'"
 ```
 GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
 ```
+
+Here is an example of a list command directed against the alignment table object, and its output.
+
+```
+Mode path: /project/dengue
+GLUE> list alignment --where "name like 'AL_DENV_4%'"
++=================+===============+============================+
+|      name       |  parent.name  |      refSequence.name      |
++=================+===============+============================+
+| AL_DENV_4       | -             | REF_MASTER_DENV4           |
+| AL_DENV_4I      | AL_DENV_4     | REF_DENV_4I_MN018398       |
+| AL_DENV_4II     | AL_DENV_4     | REF_DENV_4II_KX812530      |
+| AL_DENV_4III    | AL_DENV_4     | REF_DENV_4III_MW945621     |
+| AL_DENV_4II_A   | AL_DENV_4II   | REF_DENV_4II_A_MN018396    |
+| AL_DENV_4II_A1  | AL_DENV_4II_A | REF_DENV_4II_A.1_OL314744  |
+| AL_DENV_4II_A2  | AL_DENV_4II_A | REF_DENV_4II_A.2_KC762696  |
+| AL_DENV_4II_B   | AL_DENV_4II   | REF_DENV_4II_B_KT276273    |
+| AL_DENV_4I_A    | AL_DENV_4I    | REF_DENV_4I_A_MN018395     |
+| AL_DENV_4I_A1   | AL_DENV_4I_A  | REF_DENV_4I_A.1_OQ427041   |
+| AL_DENV_4I_A1.1 | AL_DENV_4I_A1 | REF_DENV_4I_A.1.1_MZ976860 |
+| AL_DENV_4I_A1.2 | AL_DENV_4I_A1 | REF_DENV_4I_A.1.2_OQ427041 |
+| AL_DENV_4I_A2   | AL_DENV_4I_A  | REF_DENV_4I_A.2_MN018395   |
+| AL_DENV_4I_A3   | AL_DENV_4I_A  | REF_DENV_4I_A.3_MN449006   |
+| AL_DENV_4I_B    | AL_DENV_4I    | REF_DENV_4I_B_MN018398     |
+| AL_DENV_4I_B1   | AL_DENV_4I_B  | REF_DENV_4I_B.1_OP984198   |
+| AL_DENV_4I_B2   | AL_DENV_4I_B  | REF_DENV_4I_B.2_KU509287   |
++=================+===============+============================+
+Alignments found: 17
+```
+
+#### **Components of the Command:**
+
+1.  **`list alignment`**:
+    -   This part of the command is used to list all entries in the **alignment** table of the current **GLUE project**.
+    -   **`alignment`** refers to a table or entity that holds information about multiple sequence alignments of DENV sequences. In GLUE, alignments can represent viral genetic sequences arranged for comparison.
+2.  **`--where` clause**:
+    -   This clause is used to filter the results by applying a condition. It limits the entries returned to only those that meet the specified condition.
+    -   The condition in this case is based on the **name** field of the alignment entries.
+3.  **`"name like 'AL_DENV_4%'"`**:
+    -   This is the condition applied within the `--where` clause.
+    -   **`name like 'AL_DENV_4%'`** specifies that only entries where the **name** field starts with the prefix `AL_DENV_4` should be listed.
+    -   The **`%`** symbol is a wildcard in SQL-like queries, meaning that any characters (or no characters) can follow the prefix `AL_DENV_4`.
+
 
 
