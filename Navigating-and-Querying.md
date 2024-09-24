@@ -72,13 +72,14 @@ Mode path: /project/dengue
 GLUE> alignment AL_DENV_1I
 OK
 Mode path: /project/dengue/alignment/AL_DENV_1I
-GLUE>
-add                amino-acid         clear              commit             config             console            
-count              data-util          demote             derive             descendent-tree    exit               
-export             extract            file-util          glue-engine        help               list               
-member             new-context        project-mode       quit               remove             render-object      
-root-mode          run                score              set                show               unset              
-variation          web-list  
+GLUE> 
+add                amino-acid         clear              commit             config             
+console            count              data-util          demote             derive             
+descendent-tree    exit               export             extract            file-util          
+glue-engine        help               list               member             new-context        
+project-mode       quit               remove             render-object      root-mode          
+run                score              set                show               unset              
+variation          web-list           
 ```
 
 
