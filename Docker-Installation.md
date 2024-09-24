@@ -73,7 +73,7 @@ Optionally, you can add local files to be used in the glue tools container by se
 --workdir /opt/gluetools/projects/my_glue_project
 ```
 
-Here we are creating a dengue folder in the opt/gluetools directory that will be set up as a working directory and it will read a test.fasta file with sequences that is located on our local disc:
+Here we are creating a dengue folder in the opt/gluetools directory that will be set up as a working directory:
 
 ```
 docker run --rm -it --name gluetools --volume /path/to/file/:/opt/dengue --workdir /opt/dengue --link gluetools-mysql cvrbioinformatics/gluetools:latest 
