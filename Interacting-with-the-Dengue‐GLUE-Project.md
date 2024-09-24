@@ -1,6 +1,3 @@
-Introduction to Using GLUE
-==========================
-
 ### Navigating and Querying
 
 GLUE provides a robust command-line interface (CLI) for interacting with the Dengue-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export the data for further analysis.
