@@ -1,4 +1,4 @@
-##  Welcome to the **Dengue-GLUE** User Guide!
+###  Welcome to the **Dengue-GLUE** User Guide!
 
 Dengue-GLUE is a sequence-oriented resource for comparative genomic analysis of dengue virus (DENV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
 
@@ -8,7 +8,7 @@ GLUE is an open, integrated software toolkit designed for storing and interpreti
 
 This Dengue-GLUE base project can be extended with additional layers, openly available via GitHub. These include **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: which extends Dengue-GLUE through the incorporation of all DENV sequence data published in NCBI GenBank.
 
-## Key Features
+### Key Features
 
 - **GLUE Framework Integration**: Built on the GLUE software framework, Dengue-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of dengue virus.
 
