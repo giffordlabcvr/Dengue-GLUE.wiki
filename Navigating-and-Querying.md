@@ -54,7 +54,7 @@ reference           sequence            source              var-almt-note
 variation  
 ```
 
-For example we can list alignments:
+For example, we can list alignments:
 
 ```
 GLUE> list alignment 
@@ -67,7 +67,7 @@ GLUE> list alignment
 | AL_DENV_1III_A    | AL_DENV_1III    | REF_DENV_1III_A_EU179860             |
 ```
 
-We can also navigate into alignments
+We can also navigate into alignment objects, as shown here:
 
 ```
 Mode path: /project/dengue
@@ -79,6 +79,7 @@ Mode path: /project/dengue/alignment/AL_DENV_1I
 This will make new command options available - as revealed by tab command completion:
 
 ```
+Mode path: /project/dengue/alignment/AL_DENV_1I
 GLUE> 
 add                amino-acid         clear              commit             config             
 console            count              data-util          demote             derive             
