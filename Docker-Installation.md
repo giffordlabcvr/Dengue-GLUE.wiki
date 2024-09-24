@@ -10,8 +10,6 @@ Make sure you have Docker installed on your machine. Instructions for installing
 
 - **`cvrbioinformatics/gluetools`**: This image contains the GLUE engine software along with 3rd-party dependencies such as RAxML and MAFFT. Containers based on this image will be run transiently each time a GLUE interactive session is executed.
 
----
-
 ### 2. Set Up a `gluetools-mysql` Container. 
 
 Pull the `cvrbioinformatics/gluetools-mysql` image from Docker Hub:
