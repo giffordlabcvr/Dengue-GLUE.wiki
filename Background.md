@@ -6,7 +6,7 @@ DENV represents the most significant mosquito-borne viral threat to global publi
 
 ![Projected Urbanisation](./images/urbanisation-header.png)
 
-> Projected urbanisation in 2027 (from [The Economist](https://www.economist.com/node/21642053) magazine). Urbanisation can potentially impact dengue transmission, creating conditions that favour spread of mosquito-borne viruses.
+> Projected urbanisation in 2027. Urbanisation can potentially impact dengue transmission, creating conditions that favour spread of mosquito-borne viruses.
 
 ### Comparative Genomics and DENV
 
