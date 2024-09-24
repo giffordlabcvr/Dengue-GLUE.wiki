@@ -63,7 +63,7 @@ GLUE>
 
 ### 8. Install a Pre-built GLUE Dataset
 
-You can now install a pre-built GLUE dataset in the gluetools-mysql container. While the gluetools-mysql container is running, you can install various pre-built GLUE projects. For example, the latest NCBI-HCV-GLUE project build can be installed using this command: 
+You can now install a pre-built GLUE dataset in the gluetools-mysql container. While the gluetools-mysql container is running, you can install various pre-built GLUE projects. For example, the  Dengue-GLUE project build can be installed using this command: 
 
 ```
 docker exec gluetools-mysql installGlueProject.sh dengue_glue
