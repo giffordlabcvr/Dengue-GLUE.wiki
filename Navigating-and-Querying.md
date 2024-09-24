@@ -65,13 +65,18 @@ GLUE> list alignment
 | AL_DENV_1III_A    | AL_DENV_1III    | REF_DENV_1III_A_EU179860             |
 ```
 
-We can also navigate into alignments, making new command options available:
+We can also navigate into alignments
 
 ```
 Mode path: /project/dengue
 GLUE> alignment AL_DENV_1I
 OK
 Mode path: /project/dengue/alignment/AL_DENV_1I
+```
+
+This will make new command options available - as revealed by tab command completion:
+
+```
 GLUE> 
 add                amino-acid         clear              commit             config             
 console            count              data-util          demote             derive             
@@ -81,20 +86,6 @@ project-mode       quit               remove             render-object      root
 run                score              set                show               unset              
 variation          web-list           
 ```
-
-
-```
-GLUE> list alignment 
-+===================+=================+======================================+
-|       name        |   parent.name   |           refSequence.name           |
-+===================+=================+======================================+
-| AL_DENV_1         | -               | REF_MASTER_DENV1                     |
-| AL_DENV_1I        | AL_DENV_1       | REF_DENV_1I_KU509258                 |
-| AL_DENV_1III      | AL_DENV_1       | REF_DENV_1III_EU179860               |
-| AL_DENV_1III_A    | AL_DENV_1III    | REF_DENV_1III_A_EU179860             |
-```
-
-
 
 -   **Exiting a Level:** To move up one level in the data model:
 
