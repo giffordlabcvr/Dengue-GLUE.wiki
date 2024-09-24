@@ -1,6 +1,6 @@
 ### Core Schema Overview for GLUE Users
 
-In GLUE, viral nucleotide data is structured using a fixed set of object types and relationships known as the **Core Schema**. This schema organizes virus sequence data in a way that highlights evolutionary connections, making it easier to analyze and interpret viral genomes. The main elements of the schema are objects, fields, and relationships, which together form the foundation for building and managing a dataset.
+In GLUE, information about nucleotide sequence data is structured using a fixed set of object types and relationships known as the **Core Schema**. This schema organizes virus sequence data in a way that highlights evolutionary connections, making it easier to analyze and interpret genomic data. The main elements of the schema are objects, fields, and relationships, which together form the foundation for building and managing a dataset.
 
 ![GLUE Core Schema](./images/projectModel.png)
 
