@@ -47,9 +47,3 @@ The fastaExporter module enables you to export nucleotide data from a set of Seq
         web-export: Exports sequences to a FASTA file via web interface.
         web-export-member: Exports the sequences of alignment members to a FASTA file via web interface.
 
--   **Usage Example:**
-
-
-```
-GLUE> import path/to/sequences.fasta
-```
