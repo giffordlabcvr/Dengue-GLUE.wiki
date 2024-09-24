@@ -9,7 +9,7 @@
 
 1. **[Interacting with Projects](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**
 2. **[Data Model](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Schema)**
-3. **[[The Alignment Tree]]**
+3. **[[Alignment Tree]]**
 
 ## Core Project
 
