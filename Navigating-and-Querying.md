@@ -8,7 +8,7 @@ The **GLUE engine** is a powerful tool for managing virus sequence data resource
 
 Projects within GLUE are structured according to an underlying [data model](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Schema), and users interact with data objects using the command-line interface.
 
-Reflecting this, the structure of commands in GLUE is tied to the data model. You can use command completion to view available fields and options, such as limiting or filtering data output. For example:
+You can use command completion to view available fields and options, such as limiting or filtering data output. For example:
 
 ```
 GLUE> list sequence
@@ -16,7 +16,6 @@ GLUE> list sequence
 ```
 
 Command completion and filters help users tailor queries efficiently.
-
 
 A significant amount of functionality in the command layer is provided via the "**module**" mechanism. The current release of the GLUE engine includes more than [40 module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference), all documented online. When a module is created, the associated commands for that module type become available.
 
