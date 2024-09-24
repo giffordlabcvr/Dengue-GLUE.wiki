@@ -40,7 +40,7 @@ docker pull cvrbioinformatics/gluetools:latest
 docker run --rm -it --name gluetools --link gluetools-mysql cvrbioinformatics/gluetools:latest
 ```
 
-#This will start an interactive GLUE session within the new container:
+This will start an interactive GLUE session within the new container:
 
 ```
 GLUE Version 1.1.113
@@ -57,7 +57,7 @@ GLUE>
 
 ### 8. Install a pre-built GLUE dataset in the gluetools-mysql container
 
-#While the gluetools-mysql container is running, you can install various pre-built GLUE projects. For example, the latest NCBI-HCV-GLUE project build can be installed using this command: 
+While the gluetools-mysql container is running, you can install various pre-built GLUE projects. For example, the latest NCBI-HCV-GLUE project build can be installed using this command: 
 
 ```
 docker exec gluetools-mysql installGlueProject.sh dengue_glue
@@ -74,13 +74,13 @@ docker exec gluetools-mysql installGlueProject.sh dengue_glue
 
 ### 10. Use .gluerc and .glue_history files from the host file system
 
-#These files store your GLUE console preferences and command history. You may want to use .gluerc and .glue_history files from the host file system rather than the container file system. To do this, map your home directory using a --volume option in the docker run command:
+These files store your GLUE console preferences and command history. You may want to use .gluerc and .glue_history files from the host file system rather than the container file system. To do this, map your home directory using a --volume option in the docker run command:
 
 ```
 --volume /home/fred:/home/fred
 ```
 
-#Here we are creating a dengue folder in the opt/gluetools directory that will be set up as a working directory and it will read a test.fasta file with sequences that is located on our local disc:
+Here we are creating a dengue folder in the opt/gluetools directory that will be set up as a working directory and it will read a test.fasta file with sequences that is located on our local disc:
 
 
 ```
@@ -99,7 +99,7 @@ Mode path: /
 Option load-save-path: /opt/dengue
 ```
 
-# After GLUE is loaded can load the test.fasta file by running the command
+After GLUE is loaded can load the test.fasta file by running the command
 
 ```
 project dengue run file test.fasta
