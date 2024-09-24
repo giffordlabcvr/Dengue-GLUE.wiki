@@ -65,7 +65,7 @@ You can now install a pre-built GLUE dataset in the gluetools-mysql container. W
 docker exec gluetools-mysql installGlueProject.sh dengue_glue
 ```
 
-### 9. Add a local files container
+### 9. Add a Local Files Container
 
 Optionally, you can add local files to be used in the glue tools container by setting up the working directory. The working directory for the gluetools container defaults to the example project directory. However this can be overridden by adding the following option to the docker run command: 
 
