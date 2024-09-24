@@ -16,25 +16,34 @@ GLUE is packaged into two Docker images:
 
 ---
 
-### 2. Set Up a `gluetools-mysql` Container. Pull the `cvrbioinformatics/gluetools-mysql` image from Docker Hub:
+### 2. Set Up a `gluetools-mysql` Container. 
+
+Pull the `cvrbioinformatics/gluetools-mysql` image from Docker Hub:
 
 ```
 docker pull cvrbioinformatics/gluetools-mysql:latest
 ```
 
-### 4. Start a container called `gluetools-mysql` based on this image:
+### 4. Start a container ` 
+
+Start a container called `gluetools-mysql` based on this image:
 																
 ```
 docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
 ```
 
-### 5. Set Up a `gluetools` Container. Pull the `cvrbioinformatics/gluetools` image from Docker Hub:
+### 5. Set Up a `gluetools` Container.
+
+Pull the `cvrbioinformatics/gluetools` image from Docker Hub:
 
 ```
 docker pull cvrbioinformatics/gluetools:latest
 ```
 
-### 7. Start a container called gluetools based on this image, linking it to the gluetools-mysql container
+### 7. Start a gluetools container
+
+
+Start a container called gluetools based on this image, linking it to the gluetools-mysql container
 
 ```
 docker run --rm -it --name gluetools --link gluetools-mysql cvrbioinformatics/gluetools:latest
@@ -55,26 +64,25 @@ GLUE>
 ...
 ```
 
-### 8. Install a pre-built GLUE dataset in the gluetools-mysql container
+### 8. Install a pre-built GLUE dataset
 
-While the gluetools-mysql container is running, you can install various pre-built GLUE projects. For example, the latest NCBI-HCV-GLUE project build can be installed using this command: 
+Install a pre-built GLUE dataset in the gluetools-mysql containerWhile the gluetools-mysql container is running, you can install various pre-built GLUE projects. For example, the latest NCBI-HCV-GLUE project build can be installed using this command: 
 
 ```
 docker exec gluetools-mysql installGlueProject.sh dengue_glue
 ```
 
-### 9. Add a local file to be used in the glue tools container by setting up the working directory
+### 9. Add a local files container
 
-
-The working directory for the gluetools container defaults to the example project directory. However this can be overridden by adding the following option to the docker run command: 
+YOu can add a local file to be used in the glue tools container by setting up the working directory. The working directory for the gluetools container defaults to the example project directory. However this can be overridden by adding the following option to the docker run command: 
 
 ```
 --workdir /opt/gluetools/projects/my_glue_project
 ```
 
-### 10. Use .gluerc and .glue_history files from the host file system
+### 10. Other uses of host file system
 
-These files store your GLUE console preferences and command history. You may want to use .gluerc and .glue_history files from the host file system rather than the container file system. To do this, map your home directory using a --volume option in the docker run command:
+You may wish to use .gluerc and .glue_history files from the host file system. These files store your GLUE console preferences and command history. You may want to use .gluerc and .glue_history files from the host file system rather than the container file system. To do this, map your home directory using a --volume option in the docker run command:
 
 ```
 --volume /home/fred:/home/fred
