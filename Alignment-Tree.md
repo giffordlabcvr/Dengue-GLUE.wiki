@@ -23,7 +23,7 @@ The alignment tree reflects our current understanding of how viruses are related
 
 The evolutionary hypothesis can range from minimal knowledge (all sequences are in one group) to a fully detailed phylogenetic tree where the relationship between every sequence is clear.
 
-In the case of Dengue-GLUE, the alignment hierarchy reflects proposed lineage nomenclature for DENV. 
+In the case of **Dengue-GLUE**, the alignment hierarchy is concordant with **[dengue virus lineage nomenclature](https://dengue-lineages.org/)**. 
 
 ### Alignment Tree Invariant
 
