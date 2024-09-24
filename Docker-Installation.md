@@ -66,7 +66,7 @@ docker exec gluetools-mysql installGlueProject.sh dengue_glue
 ### 9. Add a local file to be used in the glue tools container by setting up the working directory
 
 
-#The working directory for the gluetools container defaults to the example project directory. However this can be overridden by adding the following option to the docker run command: 
+The working directory for the gluetools container defaults to the example project directory. However this can be overridden by adding the following option to the docker run command: 
 
 ```
 --workdir /opt/gluetools/projects/my_glue_project
