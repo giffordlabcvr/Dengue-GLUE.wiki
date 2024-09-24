@@ -195,7 +195,7 @@ GLUE> list sequence -w "genotype = '1'"
 GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
 ```
 
-Here is an example of a list command directed against the alignment table object, and its output.
+-   **Wildcards:** Here a list command uses a wildcard to selectively list DENV4 alignments:
 
 ```
 Mode path: /project/dengue
