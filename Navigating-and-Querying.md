@@ -15,6 +15,8 @@ GLUE> list sequence
 -l                   -o                   -p                   -s                   -w
 ```
 
+### 2\. GLUE Modules
+
 A significant amount of functionality in the command layer is provided via the "**module**" mechanism. The current release of the GLUE engine includes more than [40 module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference), all documented online. When a module is created, the associated commands for that module type become available.
 
 Modules are stored as data objects, each containing a configuration document that modulates the operation of its commands. This flexibility allows module functionality to be customized for each project. For example, module commands can:
@@ -26,7 +28,7 @@ Modules are stored as data objects, each containing a configuration document tha
 Modules help adapt built-in functionality on a per-project basis, facilitating a wide range of operations.
 
 
-### 2\. Navigating GLUE Projects
+### 3\. Navigating GLUE Projects
 
 The GLUE console operates based on the mode path, which reflects the current position within the data model. Depending on your position in the data model, different commands become available.
 
@@ -64,7 +66,7 @@ GLUE> root-mode
 Mode path: /
 ```
 
-### 3\. Executing Database Queries
+### 4\. Executing Database Queries
 
 Perform a query to list attributes of sequences, filtered by specific conditions.
 
@@ -99,7 +101,7 @@ Example output:
 +============+====================+==========+==========+===============+===============+==================+
 ```
 
-### 4\. Exporting Results
+### 5\. Exporting Results
 
 GLUE allows you to export query results in various formats such as TSV, CSV, and JSON:
 
@@ -117,7 +119,7 @@ GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
 
 -   **Exporting Results:** After running the query, the results will be saved in the specified file (`denv-genotypes-fragment-seqs.tsv`), ready for analysis in spreadsheet software or scripting environments.
 
-### 5\. Advanced Querying
+### 6\. Advanced Querying
 
 GLUE offers flexibility in querying core and custom tables. You can filter, sort, and join data from various tables to retrieve meaningful insights:
 
