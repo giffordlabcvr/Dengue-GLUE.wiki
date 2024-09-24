@@ -69,6 +69,20 @@ Mode path: /
 
 Perform a query to list attributes of sequences, filtered by specific conditions.
 
+For example, you can list data rows is table objects as follows:
+
+-   **Core Table Query:**
+
+```
+GLUE> list sequence
+```
+
+**Custom Table Query:** To query a custom table like `isolate_data`:
+
+```
+GLUE> list custom-table-row isolate_data
+```
+
 For example, to list sequences from a specific source:
 
 ```
@@ -121,19 +135,4 @@ GLUE> list sequence -w "genotype = '1'"
 GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
 ```
 
-### 6\. Working with Core and Custom Tables
-
-GLUE's core schema provides predefined object types relevant to virus sequence data. You can list data rows using:
-
--   **Core Table Query:**
-
-```
-GLUE> list sequence
-```
-
-**Custom Table Query:** To query a custom table like `isolate_data`:
-
-```
-GLUE> list custom-table-row isolate_data
-```
 
