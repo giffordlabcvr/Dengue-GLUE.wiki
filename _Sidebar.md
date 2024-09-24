@@ -7,9 +7,9 @@
 
 ## GLUE Concepts
 
-1. **[Interaction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**
-2. **[[Core Schema]]**
-3. **[[Alignment Tree]]**
+1. **[Interacting with Projects](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**
+2. **[Data Model](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Schema)**
+3. **[[The Alignment Tree]]**
 
 ## Core Project
 
