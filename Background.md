@@ -7,7 +7,7 @@ DENV represents the most significant mosquito-borne viral threat to global publi
 
 ### Comparative Genomics and DENV
 
-**Comparative genomics** plays a crucial role in understanding the genetic diversity and evolution of Dengue virus (DENV). By analyzing the genomes of different DENV strains, researchers can identify genetic variations that influence important viral characteristics, such as transmissibility, virulence, and immune evasion. By integrating genomic data with epidemiological and clinical information, comparative genomics provides insights into the dynamics of DENV transmission, guiding strategies for **vaccine development**, vector control, and outbreak preparedness.
+**Comparative genomics** plays a crucial role in understanding the genetic diversity and evolution of Dengue virus (DENV). By analyzing the genomes of different DENV strains, researchers can identify genetic variations that influence important viral characteristics, such as transmissibility, virulence, and immune evasion. By integrating genomic data with epidemiological and clinical information, comparative genomics provides insights into the dynamics of DENV transmission, guiding strategies for vaccine development, vector control, and outbreak preparedness.
 
 **Dengue-GLUE** is deigned to enable DENV researchers to carry out these large-scale analyses efficiently, facilitating the comparison of viral sequences and helping to standardize genomic data across different studies and regions.
 
