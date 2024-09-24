@@ -15,8 +15,6 @@ GLUE> list sequence
 -l                   -o                   -p                   -s                   -w
 ```
 
-Command completion and filters help users tailor queries efficiently.
-
 A significant amount of functionality in the command layer is provided via the "**module**" mechanism. The current release of the GLUE engine includes more than [40 module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference), all documented online. When a module is created, the associated commands for that module type become available.
 
 Modules are stored as data objects, each containing a configuration document that modulates the operation of its commands. This flexibility allows module functionality to be customized for each project. For example, module commands can:
