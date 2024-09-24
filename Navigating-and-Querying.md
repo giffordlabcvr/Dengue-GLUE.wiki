@@ -6,7 +6,27 @@ GLUE provides a *command-line interface* for interacting with the Dengue-GLUE pr
 
 The **GLUE engine** is a powerful tool for managing virus sequence data resources. Its command layer serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows.
 
-Projects within GLUE are structured according to an underlying [data model](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Schema), and users interact with data objects using the command-line interface.
+Projects within GLUE are structured according to an underlying [data model](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Schema), and users interact with data objects using a command-line interface (the GLUE console). The GLUE console operates based on the mode path, which reflects the current position within the data model. Depending on your position in the data model, different commands become available.
+
+For example, in the root mode path (i.e. `Mode path: /`), the list command is available for listing projects.
+
+```
+Mode path: /
+GLUE> list project 
++========+========================================+
+|  name  |              description               |
++========+========================================+
+| dengue | A GLUE project for Dengue virus (DENV) |
++========+========================================+
+Projects found: 1
+```
+
+To display a help page on any command, use the `help` command. For example to get information on the `list` command, type:
+
+```
+GLUE> help list 
+```
+
 
 You can use command completion to view available fields and options, such as limiting or filtering data output. For example:
 
