@@ -35,7 +35,7 @@ GLUE> import path/to/sequences.fasta
 
 **General Module Mode Commands**: In addition to the above command, all general module mode commands are available for use after importing.
 
-2. Exporting Sequence Data
+#### 3\. Exporting Sequence Data
 
 Module Type: fastaExporter
 
