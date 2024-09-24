@@ -7,7 +7,7 @@
 
 ## Core Project
 
-1. **[[Database Schema Extensions]]**
+1. **[[Database Schema]]**
 2. **[[Genome Features]]**
 3. **[[Sequence Data]]**
 4. **[Alignment Tree](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Alignment-Tree-in-Dengue-GLUE)**
