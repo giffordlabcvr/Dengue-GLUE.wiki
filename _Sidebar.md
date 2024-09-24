@@ -3,7 +3,8 @@
 1. **[Home](https://github.com/giffordlabcvr/Dengue-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
-4. **[Native Installation](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Installation)**
+4. **[Native Installation](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Native-Installation)**
+5. **[Docker Installation](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation)**
 
 ## GLUE Concepts
 
