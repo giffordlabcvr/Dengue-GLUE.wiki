@@ -73,16 +73,7 @@ Optionally, you can add local files to be used in the glue tools container by se
 --workdir /opt/gluetools/projects/my_glue_project
 ```
 
-### 10. Other Uses of Host File System
-
-You may wish to use .gluerc and .glue_history files from the host file system. These files store your GLUE console preferences and command history. You may want to use .gluerc and .glue_history files from the host file system rather than the container file system. To do this, map your home directory using a --volume option in the docker run command:
-
-```
---volume /home/fred:/home/fred
-```
-
 Here we are creating a dengue folder in the opt/gluetools directory that will be set up as a working directory and it will read a test.fasta file with sequences that is located on our local disc:
-
 
 ```
 docker run --rm -it --name gluetools --volume /path/to/file/:/opt/dengue --workdir /opt/dengue --link gluetools-mysql cvrbioinformatics/gluetools:latest 
@@ -95,4 +86,13 @@ GNU Affero General Public License v3: http://www.gnu.org/licenses/
 
 Mode path: /
 Option load-save-path: /opt/dengue
+```
+
+
+### 10. Other Uses of Host File System
+
+You may wish to use .gluerc and .glue_history files from the host file system. These files store your GLUE console preferences and command history. You may want to use .gluerc and .glue_history files from the host file system rather than the container file system. To do this, map your home directory using a --volume option in the docker run command:
+
+```
+--volume /home/fred:/home/fred
 ```
