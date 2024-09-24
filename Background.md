@@ -4,6 +4,9 @@
 
 DENV represents the most significant mosquito-borne viral threat to global public health, causing over 100 million infections annually. Dengue's incidence continues to rise, with large outbreaks recorded across endemic tropical regions in 2023, alongside sustained local transmission in traditionally non-endemic areas such as Florida, USA, and Italy. As DENV continues to spread, it is critical to monitor its genetic evolution to better understand its transmission patterns on local, regional, and global scales.
 
+![Projected Urbanisation](./images/urbanisation-header.png)
+
+> Projected urbanisation in 2027 (from [The Economist](https://www.economist.com/node/21642053) magazine). Urbanisation can impact dengue transmission.
 
 ### Comparative Genomics and DENV
 
