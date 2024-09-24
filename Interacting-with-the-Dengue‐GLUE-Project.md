@@ -33,7 +33,7 @@ This command moves you into the `denv1MaxLikelihoodGenotyper` module, changing t
 Mode path: /project/dengue/module/denv1MaxLikelihoodGenotyper
 ```
 
-**Exiting a Level:** To move up one level in the data model:
+-   **Exiting a Level:** To move up one level in the data model:
 
 ```
 GLUE> exit
@@ -45,7 +45,7 @@ You will return to the previous level:
 Mode path: /project/dengue
 ```
 
-**Shortcut to Project or Root Levels:** To return directly to the project or root level:
+-   **Shortcut to Project or Root Levels:** To return directly to the project or root level:
 
 ```
 GLUE> project-mode
@@ -55,22 +55,11 @@ GLUE> root-mode
 Mode path: /
 ```
 
-#### 3\. Executing Database Queries and Exporting Results
+#### 3\. Executing Database Queries
 
-GLUE allows you to query the database and export results in various formats such as TSV, CSV, and JSON. Here's how to execute common tasks:
+Perform a query to list attributes of sequences, filtered by specific conditions.
 
--   **Setting the Output Format:** Before running queries, specify the desired output format. For instance, to export in TSV format:
-
-```
-GLUE> console set cmd-output-file-format tab
-```
-
-**Defining the Output File:** Specify the output file for the next command's results:
-
-```
-GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
-```
-**Running a Query:** Perform a query to list attributes of sequences, filtered by specific conditions. For example, to list sequences from a specific source:
+For example, to list sequences from a specific source:
 
 ```
 GLUE> project dengue list sequence sequenceID source.name serotype genotype major_lineage minor_lineage minor_sublineage -w "source.name = 'ncbi-nuccore-short'"
@@ -87,9 +76,25 @@ Example output:
 +============+====================+==========+==========+===============+===============+==================+
 ```
 
+#### 4\. Exporting Results
+
+GLUE allows you to export query results in various formats such as TSV, CSV, and JSON:
+
+-   **Setting the Output Format:** Before running queries, specify the desired output format. For instance, to export in TSV format:
+
+```
+GLUE> console set cmd-output-file-format tab
+```
+
+-   **Defining the Output File:** Specify the output file for the next command's results:
+
+```
+GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
+```
+
 -   **Exporting Results:** After running the query, the results will be saved in the specified file (`denv-genotypes-fragment-seqs.tsv`), ready for analysis in spreadsheet software or scripting environments.
 
-#### 4\. Advanced Querying and Data Model Navigation
+#### 5\. Advanced Querying and Data Model Navigation
 
 GLUE offers flexibility in querying core and custom tables. You can filter, sort, and join data from various tables to retrieve meaningful insights:
 
@@ -106,7 +111,7 @@ GLUE> list sequence -w "genotype = '1'"
 GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
 ```
 
-#### 5\. Working with Core and Custom Tables
+#### 6\. Working with Core and Custom Tables
 
 GLUE's core schema provides predefined object types relevant to virus sequence data. You can list data rows using:
 
@@ -122,7 +127,7 @@ GLUE> list sequence
 GLUE> list custom-table-row isolate_data
 ```
 
-#### 6\. Command Structure and Usage
+#### 7\. Command Structure and Usage
 
 The structure of commands in GLUE is tied to the data model. You can use command completion to view available fields and options, such as limiting or filtering data output. For example:
 
