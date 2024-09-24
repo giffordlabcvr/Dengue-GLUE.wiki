@@ -52,6 +52,36 @@ alignment           almt-member         custom-table-row    feature             
 variation 
 ```
 
+Here is an example of a list command directed against the alignment table object, and its output.
+
+```
+Mode path: /project/dengue
+GLUE> list alignment --where "name like 'AL_DENV_4%'"
++=================+===============+============================+
+|      name       |  parent.name  |      refSequence.name      |
++=================+===============+============================+
+| AL_DENV_4       | -             | REF_MASTER_DENV4           |
+| AL_DENV_4I      | AL_DENV_4     | REF_DENV_4I_MN018398       |
+| AL_DENV_4II     | AL_DENV_4     | REF_DENV_4II_KX812530      |
+| AL_DENV_4III    | AL_DENV_4     | REF_DENV_4III_MW945621     |
+| AL_DENV_4II_A   | AL_DENV_4II   | REF_DENV_4II_A_MN018396    |
+| AL_DENV_4II_A1  | AL_DENV_4II_A | REF_DENV_4II_A.1_OL314744  |
+| AL_DENV_4II_A2  | AL_DENV_4II_A | REF_DENV_4II_A.2_KC762696  |
+| AL_DENV_4II_B   | AL_DENV_4II   | REF_DENV_4II_B_KT276273    |
+| AL_DENV_4I_A    | AL_DENV_4I    | REF_DENV_4I_A_MN018395     |
+| AL_DENV_4I_A1   | AL_DENV_4I_A  | REF_DENV_4I_A.1_OQ427041   |
+| AL_DENV_4I_A1.1 | AL_DENV_4I_A1 | REF_DENV_4I_A.1.1_MZ976860 |
+| AL_DENV_4I_A1.2 | AL_DENV_4I_A1 | REF_DENV_4I_A.1.2_OQ427041 |
+| AL_DENV_4I_A2   | AL_DENV_4I_A  | REF_DENV_4I_A.2_MN018395   |
+| AL_DENV_4I_A3   | AL_DENV_4I_A  | REF_DENV_4I_A.3_MN449006   |
+| AL_DENV_4I_B    | AL_DENV_4I    | REF_DENV_4I_B_MN018398     |
+| AL_DENV_4I_B1   | AL_DENV_4I_B  | REF_DENV_4I_B.1_OP984198   |
+| AL_DENV_4I_B2   | AL_DENV_4I_B  | REF_DENV_4I_B.2_KU509287   |
++=================+===============+============================+
+Alignments found: 17
+```
+
+
 -   **Exiting a Level:** To move up one level in the data model:
 
 ```
