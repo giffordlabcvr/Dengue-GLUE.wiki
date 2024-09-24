@@ -2,6 +2,10 @@
 
 In GLUE, viral nucleotide data is structured using a fixed set of object types and relationships known as the **Core Schema**. This schema organizes virus sequence data in a way that highlights evolutionary connections, making it easier to analyze and interpret viral genomes. The main elements of the schema are objects, fields, and relationships, which together form the foundation for building and managing a dataset.
 
+![GLUE Core Schema](./images/projectModel.png)
+
+> The GLUE core schema. The main object types, fields and relationships in the core schema of GLUE, represented as a Unified Modelling Language (UML) entity-relationship diagram. Object types are represented as blue boxes with fields specified inside. Relationships between types are represented as lines connecting the associated object types. A diamond indicates a composition relationship. Relationship lines are annotated with “multiplicities” indicating how many objects participate in a single instance of the relationship; an asterisk indicates any number of objects
+
 #### Objects, Fields, and Relationships
 
 GLUE stores information in the form of **objects**. Each object can contain fields (specific pieces of data) and relationships (connections to other objects). These objects are defined in the schema and can be extended in specific projects. Below are the key object types:
@@ -18,4 +22,3 @@ GLUE stores information in the form of **objects**. Each object can contain fiel
 
 Through these object types, GLUE offers a structured way to manage virus sequence data, making it easier for users to perform complex genomic analyses.
 
-![GLUE Core Schema](./images/projectModel.png)
