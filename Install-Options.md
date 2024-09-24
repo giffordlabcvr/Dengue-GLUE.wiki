@@ -1,7 +1,3 @@
-Docker Installation
-===================
-
-
 Native Installation
 ===================
 
