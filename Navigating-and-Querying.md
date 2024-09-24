@@ -34,7 +34,7 @@ GLUE> help list
 
 ### 2\. Navigating GLUE Projects
 
-Move into a specific data object, such as the dengue project:
+-   **Navigating into Data Objects:**  Navigate into a specific data object, such as the dengue project, via the GLUE console:
 
 ```
 Mode path: /
