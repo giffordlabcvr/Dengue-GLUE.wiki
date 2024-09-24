@@ -32,7 +32,6 @@
 2. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Working-With-Alignments-in-GLUE)**
 3. **[Phylogenetic Reconstruction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Phylogenetic-Reconstruction)**
 4. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
-5. **[Motif Scanning](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Motif-Scanning)**
 
 
 
