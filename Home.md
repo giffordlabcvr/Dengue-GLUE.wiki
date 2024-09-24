@@ -1,6 +1,6 @@
 ###  Welcome to the **Dengue-GLUE** User Guide!
 
-**Dengue-GLUE** is a sequence-oriented resource for comparative genomic analysis of dengue virus (DENV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
+**Dengue-GLUE** is a resource for comparative genomic analysis of dengue virus (DENV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
 
 **Dengue virus (DENV)** is a mosquito-borne flavivirus. DENV infection causes dengue fever, an endemic disease in tropical and subtropical regions worldwide. 
 
