@@ -99,7 +99,7 @@ Mode path: /
 Option load-save-path: /opt/dengue
 ```
 
-#After GLUE is loaded can load the test.fasta file by running the command
+# After GLUE is loaded can load the test.fasta file by running the command
 
 ```
 project dengue run file test.fasta
