@@ -1,106 +1,140 @@
 Introduction to Using GLUE
 ==========================
 
-### 1\. **The GLUE Engine and Command Layer**
+### Navigating and Querying
 
-The GLUE engine is a powerful software package that supports diverse virus sequence data resources.
+GLUE provides a robust command-line interface (CLI) for interacting with the Dengue-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export the data for further analysis.
 
-Interaction with the engine is achieved through the **command layer**, which serves as the public interface. This command layer enables users to manipulate data, extend the project's data schema, and execute bioinformatics functions without directly depending on the internal Java implementation of the GLUE engine.
+#### 1\. The GLUE Engine and Command Layer
 
-A GLUE project is essentially a virus-specific or analysis-specific dataset structured according to the GLUE data schema. Users develop these projects by collating and curating heterogeneous data, such as sequences, metadata, genome annotations, and phylogenetic trees, and then use command scripts to load and integrate this data within the GLUE database. Custom functionality can also be implemented, including methods for clade assignment, schema extensions, and user-defined analyses.
+The GLUE engine is a powerful tool for managing virus sequence data resources. Its command layer serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows. Projects within GLUE are structured according to a data model, and users interact with data objects using the command-line interface.
 
-GLUE is tightly integrated with established tools for sequence alignment and phylogenetic analysis, including BLAST, RAXML, and MAFFT. These integrations provide users with broad-based options for implementing bioinformatics workflows.
+A significant amount of functionality in the command layer is provided via the "module" mechanism. The current release of the GLUE engine includes more than 40 module types, all documented online. When a module is created, the associated commands for that module type become available.
 
-#### 2\. **Understanding Mode Path and Project Navigation**
+Modules are stored as data objects, each containing a configuration document that modulates the operation of its commands. This flexibility allows module functionality to be customized for each project. For example, module commands can:
 
-When working in the GLUE console, the set of available commands is determined by your current **position in the data model**. This is shown in the **mode path**, displayed before each command prompt.
+-   Work with or update the project dataset.
+-   Operate on data obtained from the local file system or attached to incoming web requests.
+-   Interface with external bioinformatics programs such as BLAST+.
+
+Modules help adapt built-in functionality on a per-project basis, facilitating a wide range of operations.
+
+
+#### 2\. Navigating GLUE Projects
+
+The GLUE console operates based on the mode path, which reflects the current position within the data model. Depending on your position in the data model, different commands become available.
+
+-   **Entering Data Objects:** Move into a specific data object using the following syntax:
 
 ```
-Mode path: /project/dengue
-```
-
-In this case, you're within the dengue virus project. Different commands will become available as you move through different sections of the data model.
-
-#### 3\. Basic Navigation in GLUE
-
-Navigating within the GLUE command line interface involves moving through different data objects and levels in the data model. Here are some basic commands to help you navigate effectively:
-
-**Entering a Data Object:** You can move into a specific data object by referring to it on the command line - for example:
-
-```
-Mode path: /
 GLUE> project dengue module denv1MaxLikelihoodGenotyper
-OK
+```
+
+This command moves you into the `denv1MaxLikelihoodGenotyper` module, changing the mode path to:
+
+```
 Mode path: /project/dengue/module/denv1MaxLikelihoodGenotyper
 ```
 
-**Exiting to Move Up a Level:** To return to the previous level in the data model, type:
+**Exiting a Level:** To move up one level in the data model:
 
 ```
 GLUE> exit
-OK
+```
+
+You will return to the previous level:
+
+```
 Mode path: /project/dengue
 ```
 
-**Short-cutting to Project Level:** If you want to quickly return to the project level, use:
+**Shortcut to Project or Root Levels:** To return directly to the project or root level:
 
 ```
 GLUE> project-mode
-OK
 Mode path: /project/dengue/
-```
 
-**Short-cutting to Root Level:** To return to the root mode from any point, simply type:
-
-```
 GLUE> root-mode
-OK
 Mode path: /
 ```
 
-#### 4\. **Working with Core and Custom Tables**
+#### 3\. Executing Database Queries and Exporting Results
 
-The core schema of GLUE provides a set of object types and relationships that are relevant to virus sequence data. However, you can also extend the schema with **custom tables** that are project-specific.
+GLUE allows you to query the database and export results in various formats such as TSV, CSV, and JSON. Here's how to execute common tasks:
 
--   **Listing core table rows:** You can list records in core tables with commands like:
-
-
-```
-GLUE> list sequence
-```
-
-**Listing custom table rows:** Custom tables, such as `isolate_data`, extend the core schema and can be queried similarly:
-
+-   **Setting the Output Format:** Before running queries, specify the desired output format. For instance, to export in TSV format:
 
 ```
-GLUE> list custom-table-row isolate_data
+GLUE> console set cmd-output-file-format tab
 ```
 
-**Linking core and custom tables:** Custom tables are often linked to core tables, and you can list fields from custom tables when querying core tables. For example:
+**Defining the Output File:** Specify the output file for the next command's results:
 
+```
+GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
+```
+**Running a Query:** Perform a query to list attributes of sequences, filtered by specific conditions. For example, to list sequences from a specific source:
+
+```
+GLUE> project dengue list sequence sequenceID source.name serotype genotype major_lineage minor_lineage minor_sublineage -w "source.name = 'ncbi-nuccore-short'"
+```
+
+Example output:
+
+```
++============+====================+==========+==========+===============+===============+==================+
+| sequenceID |    source.name     | serotype | genotype | major_lineage | minor_lineage | minor_sublineage |
++============+====================+==========+==========+===============+===============+==================+
+| A91810     | ncbi-nuccore-short | 2        | -        | -             | -             | -                |
+| A91814     | ncbi-nuccore-short | 4        | 4II      | 4II_B         | -             | -                |
++============+====================+==========+==========+===============+===============+==================+
+```
+
+-   **Exporting Results:** After running the query, the results will be saved in the specified file (`denv-genotypes-fragment-seqs.tsv`), ready for analysis in spreadsheet software or scripting environments.
+
+#### 4\. Advanced Querying and Data Model Navigation
+
+GLUE offers flexibility in querying core and custom tables. You can filter, sort, and join data from various tables to retrieve meaningful insights:
+
+-   **Filtering:** Use the `-w` (where) clause to filter results:
+
+```
+GLUE> list sequence -w "genotype = '1'"
+```
+-   **Sorting:** Add the `-sort` option to organize results by one or more columns.
+
+    -   **Joining Core and Custom Tables:** Custom tables extend the core schema, and their fields can be queried alongside core tables. For example, linking custom `isolate_data` with core sequence data:
 
 ```
 GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
 ```
 
-#### 5\. **Command Structure and Usage**
+#### 5\. Working with Core and Custom Tables
 
-Commands depend on the data model's position and offer structured interactions. You can use **command completion** to see available fields and options.
+GLUE's core schema provides predefined object types relevant to virus sequence data. You can list data rows using:
 
-For example, when listing sequences, you may see:
+-   **Core Table Query:**
+
+```
+GLUE> list sequence
+```
+
+**Custom Table Query:** To query a custom table like `isolate_data`:
+
+```
+GLUE> list custom-table-row isolate_data
+```
+
+#### 6\. Command Structure and Usage
+
+The structure of commands in GLUE is tied to the data model. You can use command completion to view available fields and options, such as limiting or filtering data output. For example:
+
 
 ```
 GLUE> list sequence
 -l                   -o                   -p                   -s                   -w
 ```
 
-This shows options for limiting, offsetting, sorting, or filtering the data. Filters can be specified using the `--whereClause` option:
-
-```
-GLUE> list sequence -w "genotype = '1'"
-```
-
-Custom table rows can be linked to core tables using **period notation**, like `isolate_data.country`.
-
+Command completion and filters help users tailor queries efficiently.
 
 
