@@ -34,7 +34,7 @@ Pull the `cvrbioinformatics/gluetools` image from Docker Hub:
 docker pull cvrbioinformatics/gluetools:latest
 ```
 
-### 7. Start a gluetools container
+### 7. Start a `gluetools` Container.
 
 Start a container called gluetools based on this image, linking it to the gluetools-mysql container
 
@@ -101,8 +101,6 @@ After GLUE is loaded can load the test.fasta file by running the command
 
 ```
 project dengue run file test.fasta
-```
 
-```
 GLUE> project dengue run file test.fasta
 ```
