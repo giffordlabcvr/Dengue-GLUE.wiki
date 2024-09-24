@@ -17,3 +17,5 @@ GLUE stores information in the form of **objects**. Each object can contain fiel
 -   **Variations**: These objects define specific nucleotide or amino acid patterns. Variations are tied to specific **FeatureLocations** within reference sequences and allow researchers to quickly analyze viral data for the presence of documented genetic patterns.
 
 Through these object types, GLUE offers a structured way to manage virus sequence data, making it easier for users to perform complex genomic analyses.
+
+![GLUE Core Schema](./images/projectModel.png)
