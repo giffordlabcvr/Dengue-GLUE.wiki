@@ -5,7 +5,7 @@
 3. **[[Requirements]]**
 4. **[[Installation]]**
 
-## GLUE Engine
+## GLUE Concepts
 
 1. **[Interaction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**
 2. **[[Core Schema]]**
