@@ -77,7 +77,7 @@ For example, you can list data rows is table objects as follows:
 GLUE> list sequence
 ```
 
-**Custom Table Query:** To query a custom table like `isolate_data`:
+-   **Custom Table Query:** To query a custom table like `isolate_data`:
 
 ```
 GLUE> list custom-table-row isolate_data
