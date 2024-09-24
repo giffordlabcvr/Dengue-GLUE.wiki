@@ -20,3 +20,10 @@ This Dengue-GLUE base project can be extended with additional layers, openly ava
 
 - **Exploratory and operational**: The GLUE framework allows sequence-based resources to be used for exploratory work in a research setting, as well as operational work in a public or animal health setting.
 
+### Getting Started
+
+To begin using Dengue-GLUE for comparative genomic analysis, follow these steps:
+
+1. **Install GLUE**: First, install the GLUE software framework, which forms the foundation of Dengue-GLUE. You can either opt for a [[native installation]] or use [Docker](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation), depending on your preferences and system setup.
+2. **Download the Dengue-Project**: Once GLUE is installed, download the Dengue-GLUE project, which contains the essential parvovirus sequences, annotations, and alignment data. 
+3. **Create the Project**: 
