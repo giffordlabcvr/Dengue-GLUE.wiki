@@ -13,9 +13,7 @@ DENV represents the most significant mosquito-borne viral threat to global publi
 
 ### Tools for Tracking Dengue Diversity
 
-DENV circulates in humans via four serotypes (DENV-1 to DENV-4), believed to have emerged from at least four distinct spillover events from a sylvatic (non-human primate) cycle centuries ago. These serotypes and genotypes have long formed the foundation of studies into DENV’s natural history, phenotypic diversity, and transmission dynamics.
-
-However, with advancements in global sequencing and its integration into public health, there is a growing need for greater granularity in DENV diversity classification, so that distinct evolutionary lineages within known genotypes can be identified. 
+DENV circulates in humans via four serotypes (DENV-1 to DENV-4), believed to have emerged from at least four distinct spillover events from a sylvatic (non-human primate) cycle centuries ago. These serotypes and genotypes have long formed the foundation of studies into DENV’s natural history, phenotypic diversity, and transmission dynamics. However, with advancements in global sequencing and its integration into public health, there is a growing need for greater granularity in DENV diversity classification, so that distinct evolutionary lineages within known genotypes can be identified. 
 
 Establishing a precise, standardized language for tracking DENV at various scales is essential for genomic epidemiology. This terminology should be accessible to both genomic researchers and public health practitioners, ensuring effective communication and response strategies.
 
