@@ -96,11 +96,3 @@ GNU Affero General Public License v3: http://www.gnu.org/licenses/
 Mode path: /
 Option load-save-path: /opt/dengue
 ```
-
-After GLUE is loaded can load the test.fasta file by running the command
-
-```
-project dengue run file test.fasta
-
-GLUE> project dengue run file test.fasta
-```
