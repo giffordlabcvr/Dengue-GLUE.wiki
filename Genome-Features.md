@@ -1,6 +1,6 @@
 ### Overview
 
-A brief overview of the biological functions and properties of the DENV genome features [defined](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/glue/dengueFeatures.glue) in Dengue-GLUE:
+A brief overview of the biological functions and properties of the DENV genome features [defined in Dengue-GLUE](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/glue/dengueFeatures.glue):
 
 1.  **5' UTR (5' Untranslated Region)**: This region is crucial for the initiation of translation and plays a role in the stability and regulation of the viral RNA. It often contains elements that interact with host translation machinery.
 
