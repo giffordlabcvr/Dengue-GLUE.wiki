@@ -14,7 +14,16 @@ Mode path: /
 GLUE> module dengueNcbiImporterGenBankShort import
 ```
 
-These commands will download the sequences into sources named ncbi-nuccore (for longer sequences) or ncbi-nuccore-short (for shorter sequences). The sequences will be exported as subdirectories in your current working directory.
+These commands will download the sequences into sources named ncbi-nuccore (for longer sequences) or ncbi-nuccore-short (for shorter sequences). 
+
+Export the sequences as follows:
+
+```
+Mode path: /
+GLUE> project dengue export source ncbi-nuccore
+```
+
+The sequences will be exported as subdirectories in your current working directory.
 
 Move the exported source folder containing the GenBank XML sequences to your preferred location on your hard drive.
 
