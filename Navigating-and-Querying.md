@@ -194,7 +194,7 @@ GLUE> list sequence -w "genotype = '1'"
 GLUE> list sequence sequenceID isolate_data.country isolate_data.collection_year
 ```
 
--   **Wildcards:** Here a list command uses a wildcard to selectively list DENV4 alignments:
+-   **Wildcards:** Command 'where' clauses can use wildcards. Here a wildcard is used to create a list command that will selectively list DENV4 alignments:
 
 ```
 Mode path: /project/dengue
