@@ -14,7 +14,7 @@ Mode path: /project/dengue
 GLUE> module dengueNcbiImporterGenBankShort import
 ```
 
-These commands will download the sequences into sources named ncbi-nuccore (for longer sequences) or ncbi-nuccore-short (for shorter sequences). 
+These commands will download the sequences into [sources](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Schema) named ncbi-nuccore (for longer sequences) or ncbi-nuccore-short (for shorter sequences). 
 
 Export the sequences as follows:
 
