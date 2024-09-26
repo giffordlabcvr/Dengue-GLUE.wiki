@@ -34,7 +34,7 @@ GLUE> help list
 
 ### 2\. Navigating GLUE Projects
 
--   **Navigating into Data Objects:**  Navigate into a specific data object, such as the dengue project, via the GLUE console:
+-   **Navigating into Data Objects:**  You can navigate into a specific data object, such as the dengue project, via the GLUE console. For example, if you type the following command and press return, the mode path will update accordingly:
 
 ```
 Mode path: /
@@ -43,8 +43,7 @@ OK
 Mode path: /project/dengue
 ```
 
-Under this mode path, tab command completion reveals new options for the list command, reflecting the data model:
-
+Under this mode path, tab command completion reveals new options for the list command, reflecting the data model.
 
 ```
 GLUE> list 
@@ -54,7 +53,11 @@ reference           sequence            source              var-almt-note
 variation  
 ```
 
-For example, we can list alignments:
+Note that the equivalent command set can also be accessed by typing
+
+
+
+For example, alignments can be listed with the following command:
 
 ```
 GLUE> list alignment 
