@@ -53,10 +53,6 @@ reference           sequence            source              var-almt-note
 variation  
 ```
 
-Note that the equivalent command set can also be accessed by typing
-
-
-
 For example, alignments can be listed with the following command:
 
 ```
