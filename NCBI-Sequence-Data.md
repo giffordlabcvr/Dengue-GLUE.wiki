@@ -4,13 +4,13 @@ To keep the repository lightweight, NCBI GenBank sequences are not included with
 To download sequences >= 5Kb in length run:
 
 ```
-Mode path: /
+Mode path: /project/dengue
 GLUE> module dengueNcbiImporterGenBankLong import
 ```
 To download sequences < 5Kb in length run:
 
 ```
-Mode path: /
+Mode path: /project/dengue
 GLUE> module dengueNcbiImporterGenBankShort import
 ```
 
