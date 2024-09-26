@@ -19,8 +19,8 @@ These commands will download the sequences into sources named ncbi-nuccore (for 
 Export the sequences as follows:
 
 ```
-Mode path: /
-GLUE> project dengue export source ncbi-nuccore
+Mode path: /project/dengue
+GLUE> export source ncbi-nuccore
 ```
 
 The sequences will be exported as subdirectories in your current working directory.
