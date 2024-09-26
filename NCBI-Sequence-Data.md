@@ -27,7 +27,7 @@ The sequences will be exported as subdirectories in your current working directo
 
 Move the exported source folder containing the GenBank XML sequences to your preferred location on your hard drive.
 
-Update the 'import sources' files of the corresponding GLUE project build to point to this new location:
+Update the 'import source' statments of the relevant build to point to this new location:
 
 i.e. `import source /path/to/directory/ncbi-nuccore-short`
 
