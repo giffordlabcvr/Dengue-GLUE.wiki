@@ -1,5 +1,5 @@
-The Alignment Tree Data Structure in GLUE
------------------------------------------
+The Alignment Tree Data Structure in Dengue-GLUE
+------------------------------------------------
 
 ### Overview
 
