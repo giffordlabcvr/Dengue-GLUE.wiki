@@ -1,6 +1,6 @@
 ### Project Interaction Overview for GLUE Users
 
-GLUE provides a *command-line interface* for interacting with the Dengue-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export the data for further analysis.
+GLUE provides a *command-line interface* for interacting with the Dengue-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export data.
 
 ### 1\. The GLUE Engine and Command Layer
 
