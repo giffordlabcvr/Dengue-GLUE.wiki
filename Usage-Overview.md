@@ -1,4 +1,4 @@
-Users and client systems interact with the GLUE database and functionality via the **[Command Layer](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Navigating-and-Querying)**.
+Users and client systems interact with the GLUE database and functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**.
 
 The core set of GLUE commands support operations such as:
 
