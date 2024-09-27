@@ -34,7 +34,7 @@ GLUE> help list
 
 ### 2\. Navigating GLUE Projects
 
--   **Navigating into Data Objects:**  You can navigate into a specific data object, such as the dengue project, via the GLUE console. For example, if you type the following command and press return, the mode path will update accordingly:
+**Navigating into Data Objects:**  You can navigate into a specific data object, such as the dengue project, via the GLUE console. For example, if you type the following command and press return, the mode path will update accordingly:
 
 ```
 Mode path: /
@@ -89,7 +89,7 @@ run                score              set                show               unse
 variation          web-list           
 ```
 
--   **Exiting a Level:** To move up one level in the data model:
+**Exiting a Level:** To move up one level in the data model:
 
 ```
 GLUE> exit
@@ -101,7 +101,7 @@ You will return to the previous level:
 Mode path: /project/dengue
 ```
 
--   **Shortcut to Project or Root Levels:** To return directly to the project or root level:
+**Shortcut to Project or Root Levels:** To return directly to the project or root level:
 
 ```
 GLUE> project-mode
