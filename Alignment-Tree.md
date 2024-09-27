@@ -1,5 +1,3 @@
-## The Alignment Tree Data Structure in Dengue-GLUE
-
 ### Overview
 
 In GLUE, an *alignment tree* is used to organize and relate virus sequences based on their evolutionary history and DNA sequence similarity (*homology*). This structure allows us to link sequences in a way that reflects their evolutionary relationships while also managing how their nucleotide sequences match up across different viral clades.
