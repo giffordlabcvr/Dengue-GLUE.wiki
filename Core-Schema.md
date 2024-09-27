@@ -14,7 +14,7 @@ GLUE stores information in the form of **objects**. Each object can contain fiel
 
 -   **Features**: Genomic regions with biological significance, like genes or non-coding regions, are defined as **Features**. These can be arranged hierarchically, such as coding regions within a polyprotein. Features may have associated metadata (called **FeatureMetatags**) that helps GLUE perform specialized tasks, like protein translation.
 
--   **ReferenceSequences and FeatureLocations**: **ReferenceSequences** act as anchor points, organizing and interpreting other sequences (usually via an alignment). They link to **FeatureLocations**, which represent where a genomic region (Feature) is located within a reference sequence. These locations may be made up of multiple segments, allowing for the precise mapping of regions, even those that are discontiguous.
+-   **ReferenceSequences and FeatureLocations**: **ReferenceSequences** act as anchor points for organizing and interpreting other sequences (usually via an alignment). They link to **FeatureLocations**, which represent where a genomic region (Feature) is located within a reference sequence. These locations may be made up of multiple segments, allowing for the precise mapping of regions, even those that are discontiguous.
 
 -   **Alignments and AlignmentMembers**: Sequences in GLUE can be aligned to show nucleotide homologies. An **Alignment** groups related sequences and uses a reference coordinate space to define how different sequences match up. Each member of an alignment (an **AlignmentMember**) is mapped to this space, allowing the comparison of homologous regions across sequences.
 
