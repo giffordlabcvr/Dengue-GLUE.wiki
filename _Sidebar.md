@@ -28,8 +28,6 @@
 
 ## Usage
 
-## Usage
-
 1. **[[Usage Overview]]**
 2. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
 3. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Working-With-Alignments-in-GLUE)**
