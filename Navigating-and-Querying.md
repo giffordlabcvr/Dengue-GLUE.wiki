@@ -1,10 +1,8 @@
 ### Project Interaction Overview for GLUE Users
 
-GLUE provides a *command-line interface* for interacting with the Dengue-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export data.
+The **GLUE engine** is a powerful tool for managing virus sequence data resources. Its console-driven **command layer** serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows. This page explains how to navigate the GLUE environment, perform database queries, and export data.
 
 ### 1\. The GLUE Engine and Command Layer
-
-The **GLUE engine** is a powerful tool for managing virus sequence data resources. Its command layer serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows.
 
 Projects within GLUE are structured according to an underlying [data model](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Schema), and users interact with data objects using a command-line interface (the GLUE console).
 
