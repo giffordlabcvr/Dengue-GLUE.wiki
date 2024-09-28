@@ -59,7 +59,7 @@ This command processes the sequences in the specified FASTA file and outputs the
 +=================+====================+====================+=========================+=========================+============================+
 ```
 
-In this example, the sequence `EU482760.1_2005` is assigned to genotype `AL_DENV_2III` and major lineage `AL_DENV_2III_D`, minor lineage  `AL_DENV_2III_D1` and minor_sublineage `AL_DENV_2III_D1.3`.
+In this example, the sequence `EU482760.1_2005` is assigned to genotype `AL_DENV_2III`, major lineage `AL_DENV_2III_D`, minor lineage  `AL_DENV_2III_D1`, and minor_sublineage `AL_DENV_2III_D1.3`.
 
 ### The MLCA Algorithm
 
