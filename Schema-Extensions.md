@@ -101,9 +101,9 @@ GLUE> set field development_status developed
 ```
 
 
-Querying Custom Tables and Fields
+### Querying Custom Tables and Fields
 
-You can query custom objects and fields using commands such as show property and list property. For example, to query the properties of Ruritania:
+You can query custom objects and fields using commands such as `show property` and `list property`. For example, to query the properties of Ruritania:
 
 ```
 GLUE> show property development_status
@@ -144,4 +144,128 @@ GLUE> list sequence --whereClause "m49_country.m49_region.id = 'europe'" sequenc
 
 This command selects sequences where the country belongs to the Europe region, displaying their sequence IDs and country names.
 
+### Populating Link Targets
+
+Once a link is defined, objects in the project database can be associated via the link using specific GLUE commands in custom object mode.
+
+#### Setting Link Targets on the "ONE" End
+
+The `set link-target` command associates an object with the "ONE" end of a link. For example, to associate the country Ruritania with the Eastern Europe sub-region:
+
+```
+Mode path: /project/example
+GLUE> custom-table-row m49_country RUR
+OK
+Mode path: /project/example/custom-table-row/m49_country/RUR
+GLUE> set link-target m49_sub_region custom-table-row/m49_sub_region/eastern_europe 
+OK
+(1 CustomTableObject_example_m49_country updated)
+```
+
+GLUE does not enforce any minimum multiplicity on custom link targets, so objects can have no associated link target. To undo an association, use the `unset link-target` command:
+
+```
+Mode path: /project/example/custom-table-row/m49_country/RUR
+GLUE> unset link-target m49_sub_region 
+OK
+(1 CustomTableObject_example_m49_country updated)
+```
+
+#### Adding Link Targets on the "MANY" End
+
+The `add link-target` command adds an object to the "MANY" end of a link. For instance, to associate the Eastern Europe sub-region with Ruritania:
+
+```
+Mode path: /project/example
+GLUE> custom-table-row m49_sub_region eastern_europe 
+OK
+Mode path: /project/example/custom-table-row/m49_sub_region/eastern_europe
+GLUE> add link-target m49_country custom-table-row/m49_country/RUR
+OK
+(1 CustomTableObject_example_m49_sub_region updated)
+```
+
+### Querying Link Targets
+
+#### Querying the "ONE" End
+
+To display the target on the "ONE" end of a link, use the `show property` command:
+
+```
+Mode path: /project/example/custom-table-row/m49_country/RUR
+GLUE> show property m49_sub_region 
+propertyValueResult
+  property: m49_sub_region
+  value: custom-table-row/m49_sub_region/eastern_europe
+```
+
+#### Querying the "MANY" End
+
+To list the targets on the "MANY" end of a link, use the `list link-target` command:
+
+```
+Mode path: /project/example/custom-table-row/m49_sub_region/eastern_europe
+GLUE> list link-target m49_country id display_name
++=====+==============+
+| id  | display_name |
++=====+==============+
+| BGR | Bulgaria     |
+| BLR | Belarus      |
+| CZE | Czechia      |
+| HUN | Hungary      |
+| MDA | Moldova      |
+| POL | Poland       |
+| ROU | Romania      |
+| RUR | Ruritania    |
+| RUS | Russia       |
+| SVK | Slovakia     |
+| UKR | Ukraine      |
++=====+==============+
+CustomTableObject_example_m49_countrys found: 11
+```
+
+Alternatively, you can achieve a similar result using the `list custom-table-row` command with a `--whereClause`:
+
+```
+Mode path: /project/example
+GLUE> list custom-table-row m49_country --whereClause "m49_sub_region.id = 'eastern_europe'" id display_name 
+```
+
+### Bulk Population of Schema Extensions
+
+While fine-grained commands are useful for testing and small-scale operations, bulk population of field values and link targets is often more practical for larger datasets.
+
+#### Multi-Set Field Command
+
+The `multi-set field` command allows setting a field value across a group of objects selected by a `whereClause`.
+
+#### Populating from GenBank XML and Tabular Data
+
+Field values and link targets can be populated from GenBank XML using the `genbankXmlPopulator` module or from tabular data using the `textFilePopulator` module.
+
+#### Scripting for Bulk Operations
+
+GLUE's scripting layer provides flexibility for bulk operations. For example, the following JavaScript program populates the `m49_sub_region` table using a tabular data file:
+
+```
+var subRegions;
+glue.inMode("module/exampleTabularUtilityCsv", function() {
+	subRegions = glue.tableToObjects(glue.command(["load-tabular", "tabular/m49_countries/m49_sub_regions.csv"]));
+});
+_.each(subRegions, function(subRegion) {
+	var subRegionName = subRegion["Sub-region Name"].trim();
+	var subRegionId = subRegionName.toLowerCase().replace(/[ -]/g, "_");
+	var m49Code = subRegion["Sub-region Code"].trim();
+	var regionName = subRegion["Region Name"].trim();
+	var regionId = regionName.toLowerCase();
+	glue.command(["create", "custom-table-row", "m49_sub_region", subRegionId]);
+	glue.inMode("custom-table-row/m49_sub_region/"+subRegionId, function() {
+		glue.command(["set", "field", "display_name", subRegionName]);
+		glue.command(["set", "field", "m49_code", m49Code]);
+		glue.command(["set", "link-target", "m49_region", "custom-table-row/m49_region/"+regionId]);
+	});
+});
+```
+
+This approach allows you to automate and efficiently populate schema extensions, ensuring consistency and reducing the potential for manual errors.
 
