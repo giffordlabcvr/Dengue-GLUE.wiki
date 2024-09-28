@@ -245,7 +245,7 @@ Field values and link targets can be populated from GenBank XML using the `genba
 
 #### Scripting for Bulk Operations
 
-GLUE's scripting layer provides flexibility for bulk operations. For example, the following JavaScript program populates the `m49_sub_region` table using a tabular data file:
+GLUE's **[scripting layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Scripting-Layer)** provides flexibility for bulk operations. For example, the following JavaScript program populates the `m49_sub_region` table using a tabular data file:
 
 ```
 var subRegions;
