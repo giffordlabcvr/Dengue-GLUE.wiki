@@ -28,6 +28,6 @@
 To begin using Dengue-GLUE for comparative genomic analysis, follow these steps:
 
 1. **Install GLUE**: First, install the GLUE software framework, which forms the foundation of Dengue-GLUE. You can either opt for a [[native installation]] or use [Docker](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation), depending on your preferences and system setup.
-2. **Download and Install Dengue-Project**: Dengue-GLUE can be installed as prebuilt database, or constructed from scratch via a local project build process. The prebuilt database allows for quick setup, while the local build process allows for more customization.
+2. **Download and Install the Dengue-GLUE Project**: Dengue-GLUE can be installed as prebuilt database, or constructed from scratch via a local project build process. The prebuilt database allows for quick setup, while the local build process allows for more customization.
 
 
