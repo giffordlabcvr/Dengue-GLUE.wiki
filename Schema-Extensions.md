@@ -12,7 +12,7 @@ The Entity-Relationship diagram below demonstrates the schema extension used in 
 
 ![Dengue-GLUE schema extensions](./images/exampleSchemaExtension.png)
 
-#### Potential Applications of Schema Extensions
+### Potential Applications of Schema Extensions
 
 Schema extensions in GLUE can be applied to model various types of data, including:
 
