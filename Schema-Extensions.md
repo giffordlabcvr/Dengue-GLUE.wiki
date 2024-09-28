@@ -4,6 +4,14 @@ GLUE's **[core schema](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Sc
 
 To accommodate these auxiliary data, GLUE allows **schema extensions**. Schema extensions enable the addition of new fields to existing objects, the creation of custom tables (new object types), and the establishment of custom relational links between tables. This flexible mechanism allows users to extend the database schema on a per-project basis, using a streamlined set of concepts and commands.
 
+### Potential Applications of Schema Extensions
+
+Schema extensions in GLUE can be applied to model various types of data, including:
+
+-   **Host species of the virus**, grouped taxonomically.
+-   **Patient-related data**, such as sequences collected from the same patient at different times.
+-   **Associations between sequences** originating from the same sample, e.g., different segments of a segmented virus.
+
 ### Example: Dengue-GLUE m49 Schema Extension
 
 The Dengue-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **M.49 system**, allowing for analyses of sequence variation by global region of origin.
@@ -12,13 +20,6 @@ The Entity-Relationship diagram below demonstrates the schema extension used in 
 
 ![Dengue-GLUE schema extensions](./images/exampleSchemaExtension.png)
 
-### Potential Applications of Schema Extensions
-
-Schema extensions in GLUE can be applied to model various types of data, including:
-
--   **Host species of the virus**, grouped taxonomically.
--   **Patient-related data**, such as sequences collected from the same patient at different times.
--   **Associations between sequences** originating from the same sample, e.g., different segments of a segmented virus.
 
 ### Key Aspects of Schema Extensions
 
