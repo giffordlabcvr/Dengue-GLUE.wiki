@@ -25,14 +25,14 @@ The Entity-Relationship diagram below demonstrates the schema extension used in 
 
 The key elements involved in working with schema extensions are:
 
-1.  **Defining custom tables and fields**
-2.  **Populating custom tables and fields**
-3.  **Querying custom tables and fields**
-4.  **Defining custom relational links**
-5.  **Source and destination link names**
-6.  **Populating link targets**
-7.  **Querying link targets**
-8.  **Bulk population of schema extensions**
+- [Defining custom tables and fields](#defining-custom-tables-and-fields)
+- [Populating custom tables and fields](#populating-custom-tables-and-fields)
+- [Querying custom tables and fields](#querying-custom-tables-and-fields)
+- [Defining custom relational links](#defining-custom-relational-links)
+- [Source and destination link names](#source-and-destination-link-names)
+- [Populating link targets](#populating-link-targets)
+- [Querying link targets](#querying-link-targets)
+- [Bulk population of schema extensions](#bulk-population-of-schema-extensions)
 
 ### Defining Custom Tables and Fields
 
