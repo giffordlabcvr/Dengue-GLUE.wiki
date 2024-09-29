@@ -36,14 +36,3 @@ GLUE> import path/to/sequences.fasta
 **General Module Mode Commands**: In addition to the above command, all general module mode commands are available for use after importing.
 
 #### 3\. Exporting Sequence Data
-
-Module Type: fastaExporter
-
-The fastaExporter module enables you to export nucleotide data from a set of Sequence objects to a FASTA file.
-
-    Type-Specific Commands:
-        export: Exports sequences to a FASTA file.
-        export-member: Exports the sequences of alignment members to a FASTA file.
-        web-export: Exports sequences to a FASTA file via web interface.
-        web-export-member: Exports the sequences of alignment members to a FASTA file via web interface.
-
