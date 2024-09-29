@@ -19,4 +19,4 @@ GLUE contains an extensive range of module-based functionality including:
 -   Assigning a genotype to sequences using a maximum-likelihood based method
 -   Exporting sequences or alignments from the database for use outside GLUE
 
-Users may also add their own project-specific functionality using the **[Scripting Layer](http://glue-tools.cvr.gla.ac.uk/#scriptingLayer)**.
+Users may also add their own project-specific functionality using the **[[Scripting Layer]]**.
