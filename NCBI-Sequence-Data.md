@@ -1,6 +1,6 @@
 ## Downloading NCBI Sequences
 
-To keep the repository lightweight, NCBI GenBank sequences are not included within it. Follow these steps to download the sequences:
+To keep the **Dengue-GLUE** repository lightweight, NCBI GenBank sequences are not included within it. Follow these steps to download the sequences:
 To download sequences >= 5Kb in length run:
 
 ```
