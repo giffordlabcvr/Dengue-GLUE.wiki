@@ -1,4 +1,4 @@
-GLUE can be installed natively (i.e. running directly on your system) or alternatively in a **[Docker](https://www.docker.com/)** container. 
+**GLUE** can be installed **Natively** (i.e. running directly on your system) or alternatively in a **[Docker](https://www.docker.com/)** container. 
 
 ### Native Install
 
