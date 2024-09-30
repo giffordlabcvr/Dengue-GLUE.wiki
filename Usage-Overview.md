@@ -1,4 +1,6 @@
-Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)** and it's associated Module system. 
+Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**.
+
+Further GLUE command functionality is available via **[Modules](http://glue-tools.cvr.gla.ac.uk/#modules)**, which provide built-in functionality customizable for each project. 
 
 Users may also create project-specific functionality via the **[Scripting Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Scripting-Layer)**.
 
@@ -10,8 +12,6 @@ The core set of GLUE commands supports operations such as:
 -   Querying the database using a flexible query language
 -   Calculating frequencies of amino acid residues within specific sequences
 -   Scanning sequences for specific nucleotide or amino acid patterns
-
-Further GLUE command functionality is available via **[Modules](http://glue-tools.cvr.gla.ac.uk/#modules)**, which provide built-in functionality customizable for each project.
 
 ### Module-Based Functionality
 
