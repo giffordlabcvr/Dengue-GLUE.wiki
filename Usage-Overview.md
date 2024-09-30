@@ -1,6 +1,8 @@
-Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**.
+Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)** and it's associated Module system. 
 
-## Core GLUE Commands
+Users may also create project-specific functionality via the **[Scripting Layer](http://link-to-scripting-layer)**.
+
+### Core GLUE Commands
 
 The core set of GLUE commands supports operations such as:
 
@@ -11,7 +13,7 @@ The core set of GLUE commands supports operations such as:
 
 Further GLUE command functionality is available via **[Modules](http://glue-tools.cvr.gla.ac.uk/#modules)**, which provide built-in functionality customizable for each project.
 
-## Module-Based Functionality
+### Module-Based Functionality
 
 GLUE’s extensive module-based functionality includes:
 
@@ -21,5 +23,4 @@ GLUE’s extensive module-based functionality includes:
 -   Assigning genotypes to sequences using a maximum-likelihood-based method
 -   Exporting sequences or alignments from the database for external use
 
-Users may also create project-specific functionality via the **[Scripting Layer](http://link-to-scripting-layer)**.
 
