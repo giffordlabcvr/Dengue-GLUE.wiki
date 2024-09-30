@@ -61,7 +61,7 @@ An insertion of nucleotides relative to the *ReferenceSequence* within which the
 
 ##### Optional metatags
 
-* `FLANKING_NTS` | Optional integer, default 3. The inserted nucleotides must be flanked on either side by blocks of nucleotides which are homologous to adjacent blocks on the *ReferenceSequence*. This metatag dictates the minimum length of these blocks.
+* `FLANKING_NTS`: Optional integer, default 3. The inserted nucleotides must be flanked on either side by blocks of nucleotides which are homologous to adjacent blocks on the *ReferenceSequence*. This metatag dictates the minimum length of these blocks.
 * `MIN_INSERTION_LENGTH_NTS`: Optional integer, default null. The minumum number of inserted nucleotides.
 * `MAX_INSERTION_LENGTH_NTS`: Optional integer, default null. The maximum number of inserted nucleotides.
 
