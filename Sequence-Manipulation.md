@@ -1,8 +1,4 @@
-### User Guide: Importing, Browsing, and Exporting Sequence Data in GLUE
-
-This guide outlines how to manage sequence data in GLUE, covering the import and export of sequences, as well as browsing options.
-
-#### 1\. Importing Sequence Data using the `import source` Command
+### 1\. Importing Sequence Data using the `import source` Command
 
 The default way to import sequence data into a GLUE project is by using the `import source` command. This command expects a folder containing individual sequence files, either in FASTA or GenBank XML format. When importing FASTA files, the sequence header will be used as the sequence ID, and it is recommended to name the files by their sequence IDs to ensure clarity and consistency.
 
@@ -18,7 +14,7 @@ In this example, the system imports sequences from the specified folder, recogni
 
 This approach allows for streamlined sequence data management, especially when working with large datasets organized by sequence identifiers.
 
-#### 2\. Other Ways to Import Sequence Data
+### 2\. Other Ways to Import Sequence Data
 
 **Module Type: fastaImporter**
 
@@ -35,7 +31,7 @@ GLUE> import path/to/sequences.fasta
 
 **General Module Mode Commands**: In addition to the above command, all general module mode commands are available for use after importing.
 
-#### 3\. Exporting Sequence Data
+### 3\. Exporting Sequence Data
 
 Exporting sequence data from GLUE allows researchers to save their results in various formats for further analysis or sharing. The primary method for exporting sequences is through the `fastaExporter` module.
 
