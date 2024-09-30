@@ -70,7 +70,7 @@ In this example, the `-w` option filters the sequences to include only those wit
 
 **Export Location:**
 
-The exported file will be saved in a location relative to the current load/save directory in GLUE, which can be verified by checking the current mode path.
+The exported file will be saved in a location relative to the current load/save directory in GLUE.
 
 **Additional Notes:**
 
