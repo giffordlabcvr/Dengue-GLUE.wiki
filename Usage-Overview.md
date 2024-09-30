@@ -1,5 +1,7 @@
 Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**.
 
+## Core GLUE Commands
+
 The core set of GLUE commands supports operations such as:
 
 -   Adding, deleting, or modifying objects in the database
@@ -8,6 +10,8 @@ The core set of GLUE commands supports operations such as:
 -   Scanning sequences for specific nucleotide or amino acid patterns
 
 Further GLUE command functionality is available via **[Modules](http://glue-tools.cvr.gla.ac.uk/#modules)**, which provide built-in functionality customizable for each project.
+
+## Module-Based Functionality
 
 GLUE’s extensive module-based functionality includes:
 
