@@ -8,6 +8,6 @@ Several GLUE functions also require integration of external software including *
 
 ### Docker Install
 
-The **[Docker Container option](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation)** requires installation of only the Docker Engine but will require the user to learn some core basic concepts if unfamiliar with the Docker environment.
+The **[Docker Container](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation)** option requires installation of only the Docker Engine but will require the user to learn some core basic concepts if unfamiliar with the Docker environment.
 
 
