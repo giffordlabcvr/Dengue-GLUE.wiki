@@ -8,8 +8,7 @@ Several GLUE functions also require integration of external software including *
 
 ### Docker Install
 
-Docker is an open-source platform that automates the deployment of applications within lightweight, portable containers. These containers package an application along with all its dependencies, libraries, and configurations, ensuring that it can run consistently across different environments, from local machines to cloud servers, without compatibility issues. This makes Docker especially useful for simplifying software installation and enhancing reproducibility. 
-
 The **[Docker Container](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation)** option requires installation of only the Docker Engine but will require the user to learn some core basic concepts if unfamiliar with the Docker environment.
 
+**Docker** is an open-source platform that automates the deployment of applications within lightweight, portable containers. These containers package an application along with all its dependencies, libraries, and configurations, ensuring that it can run consistently across different environments, from local machines to cloud servers, without compatibility issues. This makes Docker especially useful for simplifying software installation and enhancing reproducibility. 
 
