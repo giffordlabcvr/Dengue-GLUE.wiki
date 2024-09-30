@@ -177,6 +177,8 @@ Scanning for a *Variation* within a piece of sequence data requires a homology t
 
 Here is an example usage of the [variation member scan](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_alignment/command/variation_member_scan) command. We ran this in the example project, after adding the PSAP motif *Variation* suggested above.
 
+
+```
 Mode path: /
 GLUE> project example
 OK
@@ -219,5 +221,6 @@ GLUE> variation member scan -c -w "sequence.source.name = 'ncbi-refseqs' and ref
 
 Mode path: /project/example/alignment/AL_MASTER
 GLUE>
+```
 
 In this case we have scanned all reference sequences in HEV genotype 3 or any of its subtypes. We find that all the sequences have the PSAP motif at location 105-108, some also contain the motif at location 96-99. For each match the start / end locations on the member sequence are given, as well as the underlying nucleotides.
