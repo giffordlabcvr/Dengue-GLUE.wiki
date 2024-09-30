@@ -1,22 +1,21 @@
-Users and client systems interact with the GLUE database and functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**.
+Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**.
 
-The core set of GLUE commands support operations such as:
+The core set of GLUE commands supports operations such as:
 
--   Adding, deleting or modifying objects in the database
--   Interrogating the database using a rich query language
--   Deriving frequencies of amino acid resdiues within a certain set of sequences
+-   Adding, deleting, or modifying objects in the database
+-   Querying the database using a flexible query language
+-   Calculating frequencies of amino acid residues within specific sequences
 -   Scanning sequences for specific nucleotide or amino acid patterns
 
-Further GLUE command functionality is accessed using **[Modules](http://glue-tools.cvr.gla.ac.uk/#modules)**.
+Further GLUE command functionality is available via **[Modules](http://glue-tools.cvr.gla.ac.uk/#modules)**, which provide built-in functionality customizable for each project.
 
-These provide built-in functionality, customised on a project-specific basis.
-
-GLUE contains an extensive range of module-based functionality including:
+GLUE’s extensive module-based functionality includes:
 
 -   Importing sequences into the database from NCBI Nucleotide
--   Extracting and normalising data in a GenBank record
+-   Extracting and normalizing data from GenBank records
 -   Computing new alignments
--   Assigning a genotype to sequences using a maximum-likelihood based method
--   Exporting sequences or alignments from the database for use outside GLUE
+-   Assigning genotypes to sequences using a maximum-likelihood-based method
+-   Exporting sequences or alignments from the database for external use
 
-Users may also add their own project-specific functionality using the **[[Scripting Layer]]**.
+Users may also create project-specific functionality via the **[Scripting Layer](http://link-to-scripting-layer)**.
+
