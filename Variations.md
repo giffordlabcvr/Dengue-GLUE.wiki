@@ -171,7 +171,7 @@ There are three broad categories of data which we can scan for GLUE *Variations*
 
 Scanning for a *Variation* within a piece of sequence data requires a homology to be established between the sequence data and the *ReferenceSequence* where the *Variation* is defined. In the case of sequences stored in GLUE alignments the homology is already in place; the other two cases are slightly more complicated as the homology must be computed as a preliminary step.
 
-Here is an example usage of the [variation member scan](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_alignment/command/variation_member_scan) command. We ran this in the example project, after adding the PSAP motif *Variation* suggested above.
+Here is an example usage of the [variation member scan](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_alignment/command/variation_member_scan) command. We ran this in the **[example project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject)**, after adding the PSAP motif *Variation* suggested above.
 
 
 ```
