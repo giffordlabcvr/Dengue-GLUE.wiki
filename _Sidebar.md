@@ -12,7 +12,8 @@
 2. **[Interacting with Projects](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)**
 3. **[Schema Extensions](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Schema-Extensions)**
 4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Alignment-Tree)**
-5. **[[Scripting Layer]]**
+5. **[[Variations]]**
+6. **[[Scripting Layer]]**
 
 ## Core Project
 
