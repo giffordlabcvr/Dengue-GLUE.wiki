@@ -1,6 +1,6 @@
 Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)** and it's associated Module system. 
 
-Users may also create project-specific functionality via the **[Scripting Layer](http://link-to-scripting-layer)**.
+Users may also create project-specific functionality via the **[Scripting Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Scripting-Layer)**.
 
 ### Core GLUE Commands
 
