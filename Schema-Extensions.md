@@ -14,7 +14,7 @@ Schema extensions in GLUE can be applied to model various types of data, includi
 
 ### Example: Dengue-GLUE m49 Schema Extension
 
-The Dengue-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **M.49 system**, allowing for analyses of sequence variation by global region of origin.
+The Dengue-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **[M.49 system](https://unstats.un.org/unsd/methodology/m49/)**, allowing for analyses of sequence variation by global region of origin.
 
 The Entity-Relationship diagram below demonstrates the schema extension used in Dengue-GLUE.
 
