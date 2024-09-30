@@ -21,7 +21,7 @@ The Entity-Relationship diagram below demonstrates the schema extension used in 
 ![Dengue-GLUE schema extensions](./images/exampleSchemaExtension.png)
 
 
-### Key Aspects of Schema Extensions
+## Key Aspects of Schema Extensions
 
 The key elements involved in working with schema extensions are:
 
