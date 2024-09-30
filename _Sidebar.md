@@ -15,7 +15,7 @@
 5. **[[Variations]]**
 6. **[[Scripting Layer]]**
 
-## Core Project
+## Dengue Core Project
 
 1. **[Database Schema](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Schema-Extensions)**
 2. **[[Genome Features]]**
