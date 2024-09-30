@@ -24,7 +24,7 @@
 5. **[[Phylogenetic Trees]]**
 6. **[[Genotyping Tools]]**
 
-## NCBI Extension Project
+## Dengue NCBI Extension
 
 1. **[[Install Options]]**
 2. **[[NCBI-Sequence Data]]**
