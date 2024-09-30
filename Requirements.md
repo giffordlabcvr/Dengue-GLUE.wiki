@@ -1,4 +1,4 @@
-**GLUE** can be installed **Natively** (i.e. running directly on your system) or alternatively in a **[Docker](https://www.docker.com/)** container. 
+**GLUE** can be installed **Natively** (i.e. running directly on your system) or in a **[Docker](https://www.docker.com/)** container. 
 
 ### Native Install
 
@@ -8,7 +8,7 @@ Several GLUE functions also require integration of external software including *
 
 ### Docker Install
 
-The **[Docker Container](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation)** option requires installation of only the Docker Engine but will require the user to learn some core basic concepts if unfamiliar with the Docker environment.
+The **[Docker Container](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation)** option requires only installation of the **Docker Engine**. However, it will require the user to learn some core basic concepts if unfamiliar with the Docker environment.
 
 **Docker** is an open-source platform that automates the deployment of applications within lightweight, portable containers. These containers package an application along with all its dependencies, libraries, and configurations, ensuring that it can run consistently across different environments, from local machines to cloud servers, without compatibility issues. This makes Docker especially useful for simplifying software installation and enhancing reproducibility. 
 
