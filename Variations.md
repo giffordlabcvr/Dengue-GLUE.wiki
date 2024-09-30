@@ -39,12 +39,11 @@ Scan for is a fixed, contiguous string of unambiguous nucleotides anywhere betwe
 
 ##### Required metatags
 
-| `SIMPLE_NT_PATTERN` | The nucleotide pattern: a string of `A`, `C`, `G` or `T` characters. |
+* `SIMPLE_NT_PATTERN`: The nucleotide pattern: a string of `A`, `C`, `G` or `T` characters.
 
 ##### Optional metatags
 
-| `MIN_COMBINED_NT_FRACTION` | Floating-point number between 0.0 and 1.0, default 1.0. Setting this to less than 1.0 allows the pattern to be detected in cases where the sequence data contains ambiguous nucleotide characters. Ambiguous FASTA characters allow alternative unambiguous options. For example the ambiguous `Y` allows two options: `C` or `T`.\
-A fraction is computed for each possible match between the sequence and pattern. Initially the fraction is 1.0. Each time an ambiguous character is encountered which allows the relevant pattern character, the fraction is divided by the number of alternative options. So if for example a `C` is required by the pattern but in the potential match location the sequence contains `Y`, the fraction for that match would be halved. The metatag value specifies the minimum combined fraction which is allowed for the *Variation* to be considered present. |
+* `MIN_COMBINED_NT_FRACTION`: Floating-point number between 0.0 and 1.0, default 1.0. Setting this to less than 1.0 allows the pattern to be detected in cases where the sequence data contains ambiguous nucleotide characters. Ambiguous FASTA characters allow alternative unambiguous options. For example the ambiguous `Y` allows two options: `C` or `T`. A fraction is computed for each possible match between the sequence and pattern. Initially the fraction is 1.0. Each time an ambiguous character is encountered which allows the relevant pattern character, the fraction is divided by the number of alternative options. So if for example a `C` is required by the pattern but in the potential match location the sequence contains `Y`, the fraction for that match would be halved. The metatag value specifies the minimum combined fraction which is allowed for the *Variation* to be considered present.
 
 ### *Variation* type: `nucleotideRegexPolymorphism`
 
@@ -52,9 +51,7 @@ A nucleotide pattern match which allows for greater expressive flexibility. A nu
 
 ##### Required metatags
 
-.
-
-| `REGEX_NT_PATTERN` | The regular expression to be matched. This may use any metacharacter or mechanism in the Java 8 [`java.util.regex.Pattern`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) documentation. Example: the regular expression `C[GT]{3,7}AA` calls for a `C`, followed by between 3 and 7 `G`s or `T`s in any combination, followed by two `A`s |
+* `REGEX_NT_PATTERN`:  The regular expression to be matched. This may use any metacharacter or mechanism in the Java 8 [`java.util.regex.Pattern`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) documentation. Example: the regular expression `C[GT]{3,7}AA` calls for a `C`, followed by between 3 and 7 `G`s or `T`s in any combination, followed by two `A`s.
 
 ### *Variation* type: `nucleotideInsertion`
 
@@ -62,9 +59,9 @@ An insertion of nucleotides relative to the *ReferenceSequence* within which the
 
 ##### Optional metatags
 
-| `FLANKING_NTS` | Optional integer, default 3. The inserted nucleotides must be flanked on either side by blocks of nucleotides which are homologous to adjacent blocks on the *ReferenceSequence*. This metatag dictates the minimum length of these blocks. |
-| `MIN_INSERTION_LENGTH_NTS` | Optional integer, default null. The minumum number of inserted nucleotides. |
-| `MAX_INSERTION_LENGTH_NTS` | Optional integer, default null. The maximum number of inserted nucleotides. |
+* `FLANKING_NTS` | Optional integer, default 3. The inserted nucleotides must be flanked on either side by blocks of nucleotides which are homologous to adjacent blocks on the *ReferenceSequence*. This metatag dictates the minimum length of these blocks.
+* `MIN_INSERTION_LENGTH_NTS` | Optional integer, default null. The minumum number of inserted nucleotides.
+* `MAX_INSERTION_LENGTH_NTS` | Optional integer, default null. The maximum number of inserted nucleotides.
 
 ### *Variation* type: `nucleotideDeletion`
 
@@ -72,10 +69,9 @@ A deletion of nucleotides relative to the *ReferenceSequence* within which the *
 
 ##### Optional metatags
 
-| `FLANKING_NTS` | Optional integer, default 3. The deleted nucleotides on the *ReferenceSequence* must be flanked on either side by blocks of nucleotides which are homologous to adjacent blocks on the query sequence. This metatag dictates the minimum length of these blocks. |
-| `MIN_DELETION_LENGTH_NTS` | Optional integer, default null. The minumum number of deleted nucleotides. |\
- |
-| `MAX_DELETION_LENGTH_NTS` | Optional integer, default null. The maximum number of deleted nucleotides. |
+* `FLANKING_NTS`: Optional integer, default 3. The deleted nucleotides on the *ReferenceSequence* must be flanked on either side by blocks of nucleotides which are homologous to adjacent blocks on the query sequence. This metatag dictates the minimum length of these blocks.
+* `MIN_DELETION_LENGTH_NTS`: Optional integer, default null. The minumum number of deleted nucleotides.
+* `MAX_DELETION_LENGTH_NTS`: Optional integer, default null. The maximum number of deleted nucleotides.
 
 ### *Variation* type: `aminoAcidSimplePolymorphism`
 
