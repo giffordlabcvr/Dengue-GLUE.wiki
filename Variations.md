@@ -2,18 +2,19 @@ Patterns of residues within virus sequences, at both the nucleotide and amino ac
 
 A *Variation* is a named nucleotide or amino-acid residue pattern, captured as an object in the GLUE database. Variations are created and configured using GLUE commands. Once they exist within a project, a range of GLUE commands can be used to quickly scan for their presence in different forms of sequence data.
 
-1.  *Variation* concepts
-2.  *Variation* type: `nucleotideSimplePolymorphism`
-3.  *Variation* type: `nucleotideRegexPolymorphism`
-4.  *Variation* type: `nucleotideInsertion`
-5.  *Variation* type: `nucleotideDeletion`
-6.  *Variation* type: `aminoAcidSimplePolymorphism`
-7.  *Variation* type: `aminoAcidRegexPolymorphism`
-8.  *Variation* type: `aminoAcidInsertion`
-9.  *Variation* type: `aminoAcidDeletion`
-10. *Variation* type: `conjunction`
-11. Examples of *Variation* creation commands
-12. Commands for *Variation*-scanning
+1.  [*Variation* concepts](#variation-concepts)
+2.  *Variation* type: [`nucleotideSimplePolymorphism`](#variation-type-nucleotidesimplepolymorphism)
+3.  *Variation* type: [`nucleotideRegexPolymorphism`](#variation-type-nucleotideregexpolymorphism)
+4.  *Variation* type: [`nucleotideInsertion`](#variation-type-nucleotideinsertion)
+5.  *Variation* type: [`nucleotideDeletion`](#variation-type-nucleotidedeletion)
+6.  *Variation* type: [`aminoAcidSimplePolymorphism`](#variation-type-aminoacidsimplepolymorphism)
+7.  *Variation* type: [`aminoAcidRegexPolymorphism`](#variation-type-aminoacidregexpolymorphism)
+8.  *Variation* type: [`aminoAcidInsertion`](#variation-type-aminoacidinsertion)
+9.  *Variation* type: [`aminoAcidDeletion`](#variation-type-aminoaciddeletion)
+10. *Variation* type: [`conjunction`](#variation-type-conjunction)
+11. [Examples of *Variation* creation commands](#examples-of-variation-creation-commands)
+12. [Commands for *Variation*-scanning](#commands-for-variation-scanning)
+
 
 ### *Variation* concepts
 
