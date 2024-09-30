@@ -1,7 +1,3 @@
-## Background
-
-Docker is an open-source platform that automates the deployment of applications within lightweight, portable containers. These containers package an application along with all its dependencies, libraries, and configurations, ensuring that it can run consistently across different environments, from local machines to cloud servers, without compatibility issues. This makes Docker especially useful for simplifying software installation and enhancing reproducibility. By streamlining software installation and making tools more resilient over time, containerization has the potential to expand the reach of genomics research.
-
 ## How to Set Up Docker-Based GLUE
 
 ### 1. Install Docker
