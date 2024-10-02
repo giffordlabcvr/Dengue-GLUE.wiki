@@ -10,7 +10,7 @@ GLUE> create module -f modules/denvNucsRaxmlPhylogenyGenerator.xml
 
 -   This command creates a new GLUE module for generating phylogenies using nucleotide sequences.
 -   The `-f` option specifies the XML configuration file for the module. In this example, the file is `modules/denvNucsRaxmlPhylogenyGenerator.xml`.
--   After executing, GLUE confirms that the module has been created and sets the mode path to `/project/dengue`.
+-   After executing, GLUE confirms that the module has been created.
 
 The newly created module has several management commands, which allow users to:
 
