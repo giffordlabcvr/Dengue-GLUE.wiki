@@ -34,8 +34,7 @@
 1. **[[Usage Overview]]**
 2. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
 3. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Working-With-Alignments-in-GLUE)**
-4. **[Phylogenetic Reconstruction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Phylogenetic-Reconstruction)**
-5. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
+4. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
 
 
 
