@@ -58,10 +58,6 @@ The `denvNucsRaxmlPhylogenyGenerator` module comes with several useful commands 
 With these commands, the module provides a flexible and configurable way to handle phylogenetic analysis in GLUE.
 
 
-
-#### 2\. Generate a Phylogeny for All DENV Sequences
-
-
 ### Rerooting phylogenies
 
 
