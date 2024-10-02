@@ -21,7 +21,7 @@ The newly created module has several management commands, which allow users to:
 -   Perform file system and data utility operations.
 -   Generate both nucleotide and amino acid phylogenies.
 
-#### 2. Generate a Phylogeny for DENV1
+#### 2. Generate a Nucleotide-Level Phylogeny for DENV1
 
 ```
 GLUE> module denvNucsRaxmlPhylogenyGenerator generate nucleotide phylogeny AL_UNC_DENV1_YALE -a -o trees/denv1ReferencePhylogenyYale.tree NEWICK_BOOTSTRAPS
