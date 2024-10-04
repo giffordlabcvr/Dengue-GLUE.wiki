@@ -25,7 +25,7 @@ GLUE’s extensive module-based functionality includes:
 -   Assigning genotypes to sequences using a maximum-likelihood-based method
 -   Exporting sequences or alignments from the database for external use
 
-Modules also provide interfaces to bioinformatics tools such as BLAST, RAxML, and MAFFT, allowing users to integrate these tools into their GLUE workflows.
+Modules also **provide interfaces to bioinformatics tools** such as BLAST, RAxML, and MAFFT, allowing users to integrate these tools into their GLUE workflows.
 
 ### Scripting Layer
 
