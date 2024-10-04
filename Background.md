@@ -1,4 +1,4 @@
-### Dengue Virus
+## Dengue Virus
 
 **Dengue virus (DENV)** is a mosquito-borne virus that belongs to the *Flavivirus* genus of the *Flaviviridae* family. It is the causative agent of dengue fever, a disease that is endemic in tropical and subtropical regions around the world. Dengue fever can range from a mild illness to severe, life-threatening conditions such as dengue hemorrhagic fever (DHF) or dengue shock syndrome (DSS).
 
@@ -8,13 +8,17 @@ DENV represents the most significant mosquito-borne viral threat to global publi
 
 > Projected urbanisation in 2027. Urbanisation can potentially impact dengue transmission, creating conditions that favour spread of mosquito-borne viruses.
 
-### Comparative Genomics and DENV
+* * * * *
+
+## Comparative Genomics and DENV
 
 **Comparative genomics** plays a crucial role in understanding the genetic diversity and evolution of Dengue virus (DENV). By analyzing the genomes of different DENV strains, researchers can identify genetic variations that influence important viral characteristics, such as transmissibility, virulence, and immune evasion. By integrating genomic data with epidemiological and clinical information, comparative genomics provides insights into the dynamics of DENV transmission, guiding strategies for vaccine development, vector control, and outbreak preparedness.
 
 **Dengue-GLUE** is deigned to enable DENV researchers to carry out these large-scale analyses efficiently, facilitating the comparison of viral sequences and helping to standardize genomic data across different studies and regions.
 
-### Tools for Tracking Dengue Diversity
+* * * * *
+
+## Tools for Tracking Dengue Diversity
 
 DENV circulates in humans via four serotypes (DENV-1 to DENV-4), believed to have emerged from at least four distinct spillover events from a sylvatic (non-human primate) cycle centuries ago. These serotypes and genotypes have long formed the foundation of studies into DENV’s natural history, phenotypic diversity, and transmission dynamics. However, with advancements in global sequencing and its integration into public health, there is a growing need for greater granularity in DENV diversity classification, so that distinct evolutionary lineages within known genotypes can be identified. 
 
@@ -24,3 +28,4 @@ Recently, a **[new dengue virus lineage system](https://dengue-lineages.org/)** 
 
 Sequences in the **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)** extension project, which incorporates all published DENV sequences, have been classified using this approach.
 
+* * * * *
