@@ -1,4 +1,4 @@
-###  Welcome to the **Dengue-GLUE** User Guide!
+##  Welcome to the **Dengue-GLUE** User Guide!
 
 **Dengue-GLUE** is an open resource supporting comparative genomic analysis of dengue virus (DENV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
 
@@ -6,7 +6,9 @@
 
 **GLUE** is an open, integrated software toolkit designed for storing and interpreting sequence data. It supports the creation of bespoke **projects** that incorporate essential data items for comparative genomic analysis, such as sequences, multiple sequence alignments, genome feature annotations, and other associated data. Projects are loaded into the GLUE "engine," forming a **relational database** that [represents the semantic relationships between data items](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Project-Data-Model). This foundation supports systematic comparative analyses and the development of sequence-based resources.
 
-### Key Features
+* * * * * 
+
+## Key Features
 
 
 - **Comprehensive Database**: Dengue-GLUE integrates DENV genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardised metadata for all DENV serotypes and genotypes, as well as all major and minor lineages defined **[here](https://dengue-lineages.org)**. 
@@ -23,11 +25,14 @@
 
 - **Extensible** This Dengue-GLUE base project can be extended with additional layers, openly available via GitHub. These include **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: which extends Dengue-GLUE through the incorporation of all DENV sequence data published in NCBI GenBank.
 
-### Getting Started
+* * * * * 
+
+## Getting Started
 
 To begin using Dengue-GLUE for comparative genomic analysis, follow these steps:
 
 1. **Install GLUE**: First, install the GLUE software framework, which forms the foundation of Dengue-GLUE. You can either opt for a [[native installation]] or use [Docker](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation), depending on your preferences and system setup.
 2. **Download and Install the Dengue-GLUE Project**: Dengue-GLUE can be installed as prebuilt database, or constructed from scratch via a local project build process. The prebuilt database allows for quick setup, while the local build process allows for more customization.
 
+* * * * * 
 
