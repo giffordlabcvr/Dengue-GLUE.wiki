@@ -4,8 +4,6 @@ Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serot
 
 The **`dengueSerotypeRecogniser`** module is a custom implementation of GLUE's **[blastSequenceRecogniser](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/blastSequenceRecogniser)** module. This module uses [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a set of category-associated reference sequences to assign sequences to categories. The config file for the `dengueSerotypeRecogniser` module can be found **[here](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/modules/assignment/dengueSerotypeRecogniser.xml)**.
 
-The process is implemented using the **`maxLikelihoodGenotyper`** and **`[maxLikelihoodPlacer](http://glue-tools.cvr.gla.ac.uk/#moduleReference/moduleType/maxLikelihoodPlacer)`** modules.
-
 To run the recogniser module, start by referencing the module by name and then providing the [module-specific command](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/blastSequenceRecogniser) you wish to execute, as shown here:
 
 ```
@@ -41,6 +39,8 @@ Results are shown in tabular text format. The `categoryId` field gives the serot
 Dengue-GLUE employs a robust genotyping method called **Maximum Likelihood Clade Assignment (MLCA)** to assign DENV sequences to genotypes and lineages.
 
 MLCA is based on the Evolutionary Placement Algorithm (EPA), a feature of the highly optimized RAxML software. RAxML typically generates complete phylogenetic trees from multiple sequence alignments, but EPA allows for efficient clade assignment by placing new sequences onto an existing reference tree without recalculating the entire phylogeny. This efficiency makes EPA well-suited for virus sequence clade assignment, forming the foundation of the MLCA method integrated into GLUE.
+
+In GLUE, the MLCA process is implemented using the **`maxLikelihoodGenotyper`** and **`maxLikelihoodPlacer`** modules.
 
 ### Example Usage in Dengue-GLUE
 
