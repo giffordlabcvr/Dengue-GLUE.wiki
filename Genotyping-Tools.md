@@ -1,3 +1,11 @@
+Dengue GLUE offers a range of tools for classifying DENV sequences.
+
+For sequences that have not been assigned to a serotype (i.e., DENV1, DENV2, DENV3, or DENV4), a BLAST-based serotype recognition module, `dengueSerotypeRecogniser`, is provided.
+
+For DENV sequences for which the serotype is known, or has been determined using the `dengueSerotypeRecogniser` module, Dengue-GLUE provides modules for performing maximum likelihood-based clade assignment (a separate module is provided for each DENV serotype).
+
+Classification follows the recently updated DENV lineage proposals. 
+
 ### BLAST-Based Serotype Recognition in Dengue-GLUE
 
 Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serotypes via the `dengueSerotypeRecogniser` module.
