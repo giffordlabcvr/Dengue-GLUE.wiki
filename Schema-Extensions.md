@@ -1,6 +1,6 @@
 ### GLUE Schema Extensions Overview
 
-GLUE's **[core schema](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Schema)** is designed to organize virus nucleotide data, serving as the foundation for the standard, built-in analysis functionality across all GLUE projects. While the core schema is essential, many analyses require additional, project-specific data items that are not part of the core schema. These auxiliary data objects often have structured relationships with the core schema, enhancing the value of the nucleotide data.
+GLUE's **[core schema](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Project-Data-Model)** is designed to organize virus nucleotide data, serving as the foundation for the standard, built-in analysis functionality across all GLUE projects. While the core schema is essential, many analyses require additional, project-specific data items that are not part of the core schema. These auxiliary data objects often have structured relationships with the core schema, enhancing the value of the nucleotide data.
 
 To accommodate these auxiliary data, GLUE allows **schema extensions**. Schema extensions enable the addition of new fields to existing objects, the creation of custom tables (new object types), and the establishment of custom relational links between tables. This flexible mechanism allows users to extend the database schema on a per-project basis, using a streamlined set of concepts and commands.
 
