@@ -5,6 +5,7 @@
 3. **[[Requirements]]**
 4. **[Native Installation](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Native-Installation)**
 5. **[Docker Installation](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation)**
+6. **[[Usage Overview]]**
 
 ## GLUE Concepts
 
@@ -31,10 +32,9 @@
 
 ## Usage
 
-1. **[[Usage Overview]]**
-2. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
-3. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Working-With-Alignments-in-GLUE)**
-4. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
+1. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
+2. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Working-With-Alignments-in-GLUE)**
+3. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
 
 
 
