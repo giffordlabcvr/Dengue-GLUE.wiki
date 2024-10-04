@@ -1,4 +1,4 @@
-## Sequences contained within the project repository 
+Sequences contained within the project repository.
 
 The 'sources' directory contains the following sequence sets:
 
