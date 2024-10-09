@@ -19,3 +19,5 @@ A brief overview of the biological functions and properties of the DENV genome f
     -   **NS5**: The RNA-dependent RNA polymerase responsible for replicating the viral genome.
 
 5.  **3' UTR (3' Untranslated Region)**: Similar to the 5' UTR, the 3' UTR plays a significant role in RNA stability, translation efficiency, and the regulation of viral replication. It often contains elements that interact with host factors to enhance viral propagation.
+
+* * * * *
