@@ -40,6 +40,8 @@ GLUE> help list
 
 ### 2\. Navigating GLUE Projects
 
+* * * * *
+
 **Navigating into Data Objects:**  You can navigate into a specific data object, such as the dengue project, via the GLUE console. For example, if you type the following command and press return, the mode path will update accordingly:
 
 ```
@@ -119,6 +121,8 @@ Mode path: /
 
 ### 3\. GLUE Modules
 
+* * * * *
+
 A significant amount of functionality in the command layer is provided via the "**module**" mechanism. The current release of the GLUE engine includes more than [40 module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference), all documented online. When a module is created, the associated commands for that module type become available.
 
 Modules are stored as data objects, each containing a configuration document that modulates the operation of its commands. This flexibility allows module functionality to be customized for each project. For example, module commands can:
@@ -131,6 +135,8 @@ Modules help adapt built-in functionality on a per-project basis, facilitating a
 
 
 ### 4\. Executing Database Queries
+
+* * * * *
 
 Perform a query to list attributes of sequences, filtered by specific conditions.
 
@@ -166,6 +172,8 @@ Example output:
 ```
 
 ### 5\. Exporting Results
+
+* * * * *
 
 GLUE allows you to export query results in various formats such as TSV, CSV, and JSON:
 
