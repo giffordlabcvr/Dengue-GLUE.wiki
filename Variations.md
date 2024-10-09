@@ -4,6 +4,8 @@ Patterns of residues within virus sequences, at both the nucleotide and amino ac
 
 A ***Variation*** is a named nucleotide or amino-acid residue pattern, captured as an object in the GLUE database. Variations are created and configured using GLUE commands. Once they exist within a project, a range of GLUE commands can be used to quickly scan for their presence in different forms of sequence data.
 
+## Contents
+
 1.  [*Variation* concepts](#variation-concepts)
 2.  *Variation* type: [`nucleotideSimplePolymorphism`](#variation-type-nucleotidesimplepolymorphism)
 3.  *Variation* type: [`nucleotideRegexPolymorphism`](#variation-type-nucleotideregexpolymorphism)
