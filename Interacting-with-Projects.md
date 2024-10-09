@@ -4,7 +4,7 @@ The GLUE **[command line interpreter](http://glue-tools.cvr.gla.ac.uk/#/interact
 
 This page explains how to navigate the GLUE environment, perform database queries, and export data.
 
-### 1\. The GLUE Engine and Command Layer
+### The GLUE Engine and Command Layer
 
 * * * * *
 
@@ -34,7 +34,7 @@ GLUE> help list
 ```
 
 
-### 2\. Navigating GLUE Projects
+### Navigating GLUE Projects
 
 * * * * *
 
@@ -115,7 +115,7 @@ GLUE> root-mode
 Mode path: /
 ```
 
-### 3\. GLUE Modules
+### GLUE Modules
 
 * * * * *
 
@@ -130,7 +130,7 @@ Modules are stored as data objects, each containing a configuration document tha
 Modules help adapt built-in functionality on a per-project basis, facilitating a wide range of operations.
 
 
-### 4\. Executing Database Queries
+### Executing Database Queries
 
 * * * * *
 
@@ -167,7 +167,7 @@ Example output:
 +============+====================+==========+==========+===============+===============+==================+
 ```
 
-### 5\. Exporting Results
+### Exporting Results
 
 * * * * *
 
@@ -187,7 +187,7 @@ GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
 
 -   **Exporting Results:** After running the query, the results will be saved in the specified file (`denv-genotypes-fragment-seqs.tsv`), ready for analysis in spreadsheet software or scripting environments.
 
-### 6\. Advanced Querying
+### Advanced Querying
 
 * * * * *
 
