@@ -1,10 +1,14 @@
 ### GLUE Schema Extensions Overview
 
+* * * * *
+
 GLUE's **[core schema](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Project-Data-Model)** is designed to organize virus nucleotide data, serving as the foundation for the standard, built-in analysis functionality across all GLUE projects. While the core schema is essential, many analyses require additional, project-specific data items that are not part of the core schema. These auxiliary data objects often have structured relationships with the core schema, enhancing the value of the nucleotide data.
 
 To accommodate these auxiliary data, GLUE allows **schema extensions**. Schema extensions enable the addition of new fields to existing objects, the creation of custom tables (new object types), and the establishment of custom relational links between tables. This flexible mechanism allows users to extend the database schema on a per-project basis, using a streamlined set of concepts and commands.
 
 ### Potential Applications of Schema Extensions
+
+* * * * *
 
 Schema extensions in GLUE can be applied to model various types of data, including:
 
@@ -12,7 +16,7 @@ Schema extensions in GLUE can be applied to model various types of data, includi
 -   **Patient-related data**, such as sequences collected from the same patient at different times.
 -   **Associations between sequences** originating from the same sample, e.g., different segments of a segmented virus.
 
-### Example: Dengue-GLUE m49 Schema Extension
+#### Example: Dengue-GLUE m49 Schema Extension
 
 The Dengue-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **[M.49 system](https://unstats.un.org/unsd/methodology/m49/)**, allowing for analyses of sequence variation by global region of origin.
 
@@ -21,7 +25,9 @@ The Entity-Relationship diagram below demonstrates the schema extension used in 
 ![Dengue-GLUE schema extensions](./images/exampleSchemaExtension.png)
 
 
-## Key Aspects of Schema Extensions
+### Key Aspects of Schema Extensions
+
+* * * * *
 
 The key elements involved in working with schema extensions are:
 
@@ -35,6 +41,8 @@ The key elements involved in working with schema extensions are:
 - [Bulk population of schema extensions](#bulk-population-of-schema-extensions)
 
 ### Defining Custom Tables and Fields
+
+* * * * *
 
 A project's schema is extended by executing commands in the Schema mode. In the Dengue-GLUE project, all schema extension commands are executed from the `exampleSchemaExtensions.glue` file, with M.49-related extensions handled in the `m49SchemaExtension.glue` file.
 
@@ -88,6 +96,8 @@ exit
 
 ### Populating Custom Tables and Fields
 
+* * * * *
+
 Once defined, custom tables and fields can be populated with data using GLUE commands. For example, to add a new country "Ruritania" (ISO code RUR) to the `m49_country` table:
 
 ```
@@ -103,6 +113,8 @@ GLUE> set field development_status developed
 
 ### Querying Custom Tables and Fields
 
+* * * * *
+
 You can query custom objects and fields using commands such as `show property` and `list property`. For example, to query the properties of Ruritania:
 
 ```
@@ -117,6 +129,8 @@ GLUE> list custom-table-row m49_sub_region id m49_code display_name
 ```
 
 ### Defining Custom Relational Links
+
+* * * * *
 
 Relational links model relationships between objects, such as linking a Sequence to its country of origin. Links are created using the `create link` command, specifying the source and destination tables:
 
@@ -145,6 +159,8 @@ GLUE> list sequence --whereClause "m49_country.m49_region.id = 'europe'" sequenc
 This command selects sequences where the country belongs to the Europe region, displaying their sequence IDs and country names.
 
 ### Populating Link Targets
+
+* * * * *
 
 Once a link is defined, objects in the project database can be associated via the link using specific GLUE commands in custom object mode.
 
@@ -186,6 +202,8 @@ OK
 ```
 
 ### Querying Link Targets
+
+* * * * *
 
 #### Querying the "ONE" End
 
@@ -233,6 +251,8 @@ GLUE> list custom-table-row m49_country --whereClause "m49_sub_region.id = 'east
 
 ### Bulk Population of Schema Extensions
 
+* * * * *
+
 While fine-grained commands are useful for testing and small-scale operations, bulk population of field values and link targets is often more practical for larger datasets.
 
 #### Multi-Set Field Command
@@ -269,3 +289,4 @@ _.each(subRegions, function(subRegion) {
 
 This approach allows you to automate and efficiently populate schema extensions, ensuring consistency and reducing the potential for manual errors.
 
+* * * * *
