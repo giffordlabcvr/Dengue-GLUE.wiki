@@ -31,3 +31,5 @@ The  *isolate_data* table is linked to the main 'sequence' table via the sequenc
 | _collection_year_   | INTEGER   | Year virus was isolated                      |
 | _collection_month_  | VARCHAR   | Month virus was isolated                     |
 | _collection_month_day_ | INTEGER| Day of month virus was isolated              |
+
+* * * * *
