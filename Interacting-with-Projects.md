@@ -193,6 +193,8 @@ GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
 
 ### 6\. Advanced Querying
 
+* * * * *
+
 GLUE offers flexibility in querying core and custom tables. You can filter, sort, and join data from various tables to retrieve meaningful insights:
 
 -   **Filtering:** Use the `-w` (where) clause to filter results:
