@@ -1,3 +1,7 @@
+### Overview
+
+* * * * *
+
 Patterns of residues within virus sequences, at both the nucleotide and amino acid levels, are associated with specific functions or phenotypes. Knowledge about such residue patterns is typically derived from testing specific virus strains in the laboratory or observing their specific phenotypes. As these patterns emerge from research, it is often of interest to quickly scan sets of sequences to investigate which sequences contain the pattern, and if so, in what form.
 
 A ***Variation*** is a named nucleotide or amino-acid residue pattern, captured as an object in the GLUE database. Variations are created and configured using GLUE commands. Once they exist within a project, a range of GLUE commands can be used to quickly scan for their presence in different forms of sequence data.
@@ -18,6 +22,8 @@ A ***Variation*** is a named nucleotide or amino-acid residue pattern, captured 
 
 ### *Variation* concepts
 
+* * * * *
+
 A *Variation* must be created within an existing *FeatureLocation* object belonging to a specific *ReferenceSequence*. This is in order to anchor it to a specific genomic location. This design allows documented residue patterns from the research literature to be quickly incorporated into a GLUE project using standardised reference coordinates.
 
 To create a *Variation* you need to follow these steps:
@@ -36,6 +42,8 @@ Finally, you can use various *Variation*-scanning commands to use your *Variatio
 
 ### *Variation* type: `nucleotideSimplePolymorphism`
 
+* * * * *
+
 Scan for is a fixed, contiguous string of unambiguous nucleotides anywhere between the start and end locations of the *Variation* (inclusive).
 
 ##### Required metatags
@@ -48,6 +56,8 @@ Scan for is a fixed, contiguous string of unambiguous nucleotides anywhere betwe
 
 ### *Variation* type: `nucleotideRegexPolymorphism`
 
+* * * * *
+
 A nucleotide pattern match which allows for greater expressive flexibility. A nucleotide regular expression is defined; this may match anywhere between the start and end locations of the *Variation* (inclusive).
 
 ##### Required metatags
@@ -57,6 +67,8 @@ A nucleotide pattern match which allows for greater expressive flexibility. A nu
 **Example**: the regular expression `C[GT]{3,7}AA` calls for a `C`, followed by between 3 and 7 `G`s or `T`s in any combination, followed by two `A`s.
 
 ### *Variation* type: `nucleotideInsertion`
+
+* * * * *
 
 An insertion of nucleotides relative to the *ReferenceSequence* within which the *Variation* is defined. The insertion must start after the start nucleotide and finish before the end nucleotide of the *Variation*.
 
@@ -68,6 +80,8 @@ An insertion of nucleotides relative to the *ReferenceSequence* within which the
 
 ### *Variation* type: `nucleotideDeletion`
 
+* * * * *
+
 A deletion of nucleotides relative to the *ReferenceSequence* within which the *Variation* is defined. The deletion must start at or after the start nucleotide and finish at or before the end nucleotide of the *Variation*.
 
 ##### Optional metatags
@@ -77,6 +91,8 @@ A deletion of nucleotides relative to the *ReferenceSequence* within which the *
 * `MAX_DELETION_LENGTH_NTS`: Optional integer, default null. The maximum number of deleted nucleotides.
 
 ### *Variation* type: `aminoAcidSimplePolymorphism`
+
+* * * * *
 
 Scan for is a fixed, contiguous string of amino acid residues within the protein translation, anywhere between the start and end locations of the *Variation* (inclusive).
 
@@ -90,6 +106,8 @@ Scan for is a fixed, contiguous string of amino acid residues within the protein
 
 ### *Variation* type: `aminoAcidRegexPolymorphism`
 
+* * * * *
+
 An amino acid pattern match which allows for greater expressive flexibility. An amino acid regular expression is defined; this may match anywhere in the protein translation between the start and end locations of the *Variation* (inclusive).
 
 ##### Required metatags
@@ -97,6 +115,8 @@ An amino acid pattern match which allows for greater expressive flexibility. An 
 * `REGEX_AA_PATTERN`: The regular expression to be matched. This may use any metacharacter or mechanism in the Java 8 [`java.util.regex.Pattern`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) documentation.
 
 ### *Variation* type: `aminoAcidInsertion`
+
+* * * * *
 
 An insertion of amino acids relative to the *ReferenceSequence* within which the *Variation* is defined. The insertion must start after the start location and finish before the end location of the *Variation*.
 
@@ -108,6 +128,8 @@ An insertion of amino acids relative to the *ReferenceSequence* within which the
 
 ### *Variation* type: `aminoAcidDeletion`
 
+* * * * *
+
 ##### Optional metatags
 
 * `FLANKING_AAS`:  Optional integer, default 1. The deleted amino acids on the *ReferenceSequence* must be flanked on either side by blocks of amino acids which are homologous to adjacent blocks on the query sequence. This metatag dictates the minimum length of these blocks (in amino acids).
@@ -115,6 +137,8 @@ An insertion of amino acids relative to the *ReferenceSequence* within which the
 * `MAX_DELETION_LENGTH_AAS`:  Optional integer, default null. The maximum number of deleted amino acids. |
 
 ### *Variation* type: `conjunction`
+
+* * * * *
 
 Scan for the conjunction of multiple *Variations*. A set of up to 5 "conjunct" *Variations* is specified using metatags. The conjunction *Variation* is considered to have matched if and only if all the conjunct *Variations* have matched. Note that start / end locations are not required for this *Variation* type.
 
@@ -127,6 +151,8 @@ Scan for the conjunction of multiple *Variations*. A set of up to 5 "conjunct" *
 * `CONJUNCT_NAME_2` `CONJUNCT_NAME_3` `CONJUNCT_NAME_4` `CONJUNCT_NAME_5`: Names the second, third, fourth, fifth conjunct *Variations* as necessary. These must be defined on the same *ReferenceSequence* and *FeatureLocation* as the conjunction.
 
 ### Examples of *Variation* creation commands
+
+* * * * *
 
 1.  This example is from hepatitis C research. A nucleotide binding motif (NBM) was suggested in the NS4B protein [Einav et al., 2004](https://doi.org/10.1128/JVI.78.20.11288-11295.2004). The most conserved element of the NBM is the "A" motif consisting of a Glycine (G) at codon position 129 followed by four amino acids of any type, followed by a Glycine (G) at position 134 and a Lysine (K) at position 135. The research showed that Arginine (R) or Serine (S) could be substituted for the Lysine with only a small reduction in the binding activity, so one formulation of the "A" motif might allow either of these substitutions.
 
@@ -157,6 +183,8 @@ Scan for the conjunction of multiple *Variations*. A set of up to 5 "conjunct" *
     Here we will scan for the PSAP motif anywhere between locations 96 and 108 on our master reference M73218, so this will detect where sequences have two copies of the motif in this genome region. Note that the coordinates will be slightly different from those mentioned in Nagashima et al. as a different reference sequence was used.
 
 ### Commands for *Variation*-scanning
+
+
 
 There are three broad categories of data which we can scan for GLUE *Variations*. In each of these areas, there are GLUE commands and/or module types associated with *Variation*-scanning.
 
