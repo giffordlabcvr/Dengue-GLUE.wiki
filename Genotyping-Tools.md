@@ -1,4 +1,4 @@
-### Overview
+## Overview
 
 Dengue GLUE offers a range of tools for classifying DENV sequences.
 
@@ -8,7 +8,7 @@ For DENV sequences for which the serotype is known, or has been determined using
 
 Classification follows the recently updated DENV lineage proposals. 
 
-### BLAST-Based Serotype Recognition in Dengue-GLUE
+## BLAST-Based Serotype Recognition in Dengue-GLUE
 
 Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serotypes via the `dengueSerotypeRecogniser` module.
 
@@ -44,7 +44,7 @@ GLUE> module dengueSerotypeRecogniser recognise sequence -w "sequenceID = 'FJ639
 Results are shown in tabular text format. The `categoryId` field gives the serotype.
 
 
-### Maximum Likelihood Clade Assignment (MLCA) in Dengue-GLUE
+## Maximum Likelihood Clade Assignment (MLCA) in Dengue-GLUE
 
 Dengue-GLUE employs a robust genotyping method called **Maximum Likelihood Clade Assignment (MLCA)** to assign DENV sequences to genotypes and lineages.
 
@@ -52,7 +52,7 @@ MLCA is based on the Evolutionary Placement Algorithm (EPA), a feature of the hi
 
 In GLUE, the MLCA process is implemented using the **`maxLikelihoodGenotyper`** and **`maxLikelihoodPlacer`** modules.
 
-### Example Usage in Dengue-GLUE
+## Example Usage in Dengue-GLUE
 
 The genotyping process in Dengue-GLUE can be executed through the command-line interface. Below is an example of using the MLCA genotyping module for DENV2:
 
@@ -88,6 +88,8 @@ The MLCA algorithm operates in three stages: alignment, placement, and neighbor-
 
     This neighbor-weighting mechanism relies on the evolutionary distances in the phylogenetic tree, where shorter branch lengths indicate closer genetic relationships. By focusing on nearby reference sequences, the algorithm effectively assigns query sequences to the most appropriate clades based on genetic similarity.
 
-### Benefits of Using MLCA for DENV Genotyping
+## Benefits of Using MLCA for DENV Genotyping
 
 The integration of MLCA within Dengue-GLUE offers a powerful and efficient tool for DENV genotyping. By leveraging the EPA feature of RAxML and the structured approach of MLCA, the method provides a high level of accuracy and computational efficiency, making it well-suited for large-scale sequence analysis in both research and clinical settings.
+
+* * * * *
