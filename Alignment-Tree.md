@@ -1,14 +1,10 @@
-### Overview
-
-* * * * *
+## Overview
 
 In GLUE, an *alignment tree* is used to organize and relate virus sequences based on their evolutionary history and DNA sequence similarity (*homology*). This structure allows us to link sequences in a way that reflects their evolutionary relationships while also managing how their nucleotide sequences match up across different viral clades.
 
 A core rule in the GLUE framework, called the *alignment tree invariant* ensures the tree remains logically consistent. This rule states that if an Alignment object (representing a clade) is a descendant of another, the *ReferenceSequence* (which constrains the Alignment) must also belong to the parent clade. In this way, every parent clade contains at least one representative sequence from its descendant clades.
 
-### Key Concepts
-
-* * * * *
+## Key Concepts
 
 1.  **Alignment Objects and Clades**:
 
@@ -20,17 +16,13 @@ A core rule in the GLUE framework, called the *alignment tree invariant* ensures
     -   Virus sequences are assigned to clades by becoming *AlignmentMembers* of the appropriate Alignment object.
     -   As we learn more about the evolutionary relationships between viruses, new clades can be added, and sequences may be reassigned to different clades as needed.
 
-### Structure of the Tree
-
-* * * * *
+## Structure of the Tree
 
 -   **Tip Alignments**: Most virus sequences are found at the tips of the tree. These represent modern sequences that are assigned to specific clades.
 -   **Internal Alignments**: Internal nodes in the tree represent ancestral clades. They only contain key sequences that act as representatives for their descendant clades.
 -   **Insertions and New Alignments**: If a virus sequence contains an *insertion* (extra DNA) that doesn't match its reference sequence, this may trigger the creation of a new child Alignment to account for this unique feature.
 
-### Advantages of an Alignment Tree
-
-* * * * *
+## Advantages of an Alignment Tree
 
 -   **Preserving Evolutionary Relationships**: The alignment tree "fixes" known evolutionary relationships, so they don't need to be recalculated every time we analyze the sequences. This saves time and effort in later analyses.
 -   **Combining Different Alignment Methods**: GLUE supports the integration of different alignment techniques. For example, closely related sequences can be quickly aligned using simpler methods (e.g., BLAST+), while more distant sequences may require more complex alignments at the protein level. Regardless of the method, GLUE stores the resulting nucleotide homologies as *AlignedSegments*.
