@@ -1,6 +1,4 @@
-### Overview
-
-* * * * *
+## Overview
 
 The **GLUE engine** is a powerful tool for managing virus sequence data resources. Its console-driven **command layer** serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows.
 
@@ -8,9 +6,7 @@ The GLUE **[command line interpreter](http://glue-tools.cvr.gla.ac.uk/#/interact
 
 This page explains how to navigate the GLUE environment, perform database queries, and export data.
 
-### The GLUE Engine and Command Layer
-
-* * * * *
+## The GLUE Engine and Command Layer
 
 Projects within GLUE are structured according to an underlying [data model](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Project-Data-Model), and users interact with data objects using a command-line interface (the GLUE console).
 
@@ -37,10 +33,7 @@ To display a help page on any command, use the `help` command. For example to ge
 GLUE> help list 
 ```
 
-
-### Navigating GLUE Projects
-
-* * * * *
+## Navigating GLUE Projects
 
 **Navigating into Data Objects:**  You can navigate into a specific data object, such as the dengue project, via the GLUE console. For example, if you type the following command and press return, the mode path will update accordingly:
 
@@ -119,9 +112,7 @@ GLUE> root-mode
 Mode path: /
 ```
 
-### GLUE Modules
-
-* * * * *
+## GLUE Modules
 
 A significant amount of functionality in the command layer is provided via the "**module**" mechanism. The current release of the GLUE engine includes more than [40 module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference), all documented online. When a module is created, the associated commands for that module type become available.
 
@@ -134,9 +125,7 @@ Modules are stored as data objects, each containing a configuration document tha
 Modules help adapt built-in functionality on a per-project basis, facilitating a wide range of operations.
 
 
-### Executing Database Queries
-
-* * * * *
+## Executing Database Queries
 
 Perform a query to list attributes of sequences, filtered by specific conditions.
 
@@ -171,9 +160,7 @@ Example output:
 +============+====================+==========+==========+===============+===============+==================+
 ```
 
-### Exporting Results
-
-* * * * *
+## Exporting Results
 
 GLUE allows you to export query results in various formats such as TSV, CSV, and JSON:
 
@@ -191,9 +178,7 @@ GLUE> console set next-cmd-output-file denv-genotypes-fragment-seqs.tsv
 
 -   **Exporting Results:** After running the query, the results will be saved in the specified file (`denv-genotypes-fragment-seqs.tsv`), ready for analysis in spreadsheet software or scripting environments.
 
-### Advanced Querying
-
-* * * * *
+## Advanced Querying
 
 GLUE offers flexibility in querying core and custom tables. You can filter, sort, and join data from various tables to retrieve meaningful insights:
 
@@ -239,7 +224,7 @@ GLUE> list alignment --where "name like 'AL_DENV_4%'"
 Alignments found: 17
 ```
 
-#### **Components of the Command:**
+### **Components of the Command:**
 
 1.  **`list alignment`**:
     -   This part of the command is used to list all entries in the **alignment** table of the current **GLUE project**.
