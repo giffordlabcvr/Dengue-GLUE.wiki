@@ -5,7 +5,7 @@ The **GLUE scripting layer** allows you to add custom logic to your GLUE project
 -   To execute a step in your project build. Using the scripting layer here means the build can use more complex, dynamic logic.
 -   To perform some analysis of project data. The scripting layer may access any part of the GLUE project, using any GLUE command, so it can be used to execute code associated with a research question.
 
-**The key aspects of the scripting layer are covered below**
+The key aspects of the scripting layer are covered below.
 
 ## Contents
 
