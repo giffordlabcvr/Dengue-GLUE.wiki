@@ -14,19 +14,13 @@ Schema extensions in GLUE can be applied to model various types of data, includi
 
 ### Example: Dengue-GLUE m49 Schema Extension
 
-The Dengue-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **[M.49 standard](https://unstats.un.org/unsd/methodology/m49/)**. This standard is maintained by the United Nations Statistics Division (UNSD) and provides a list of country or area codes that are used for statistical purposes.
-
-The M49 standard, also known as the "UN M49," assigns numeric codes to countries, areas, and regions for statistical analysis and comparison. 
-
-These codes are widely used in international data exchange, statistical reporting, and analysis. The M49 classification includes:
+The Dengue-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **[M49 standard](https://unstats.un.org/unsd/methodology/m49/)**. This standard, also known as the "UN M49," assigns numeric codes to countries, areas, and regions for statistical analysis and comparison. These codes are widely used in international data exchange, statistical reporting, and analysis. The M49 classification includes:
 
 -   **Country codes**: Numeric codes assigned to individual countries.
 -   **Area codes**: Codes assigned to regions or areas that may encompass multiple countries.
 -   **Regional groupings**: Codes for groups of countries based on geographical, economic, or other criteria.
 
-For example, the United States has an M49 code of 840, and the European Union has a code of 155. These codes facilitate the organization and comparison of statistical data across different countries and regions.
-
-Incorporating the M49 standard into GLUE projects allows for standardised analyses of virus sequence variation by global region of isolation.
+For example, the United States has an M49 code of 840, and the European Union has a code of 155. These codes facilitate the organization and comparison of statistical data across different countries and regions. Incorporating the M49 standard into GLUE projects allows for standardised analyses of virus sequence variation by global region of isolation.
 
 The Entity-Relationship diagram below demonstrates the schema extension used in Dengue-GLUE.
 
