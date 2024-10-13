@@ -2,7 +2,7 @@
 
 For DENV sequences for which the serotype is known, or has been determined using the `dengueSerotypeRecogniser` module, Dengue-GLUE provides modules for performing maximum likelihood-based clade assignment (a separate module is provided for each DENV serotype).
 
-Classification follows recently updated DENV lineage proposals. 
+Classification follows recently established **[DENV lineage nomenclature](https://doi.org/10.1371/journal.pbio.3002834)**. 
 
 
 ## Maximum Likelihood Clade Assignment (MLCA) in Dengue-GLUE
