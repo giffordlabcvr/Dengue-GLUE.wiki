@@ -1,6 +1,6 @@
 ## Overview
 
-For DENV sequences for which the serotype is known, or has been determined using the [`dengueSerotypeRecogniser`](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Serotype-Recognition) module, Dengue-GLUE provides modules for performing maximum likelihood-based clade assignment (a separate module is provided for each DENV serotype).
+For DENV sequences for which the serotype is known, or has been determined using the [`denvSerotypeRecogniser`](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Serotype-Recognition) module, Dengue-GLUE provides modules for performing maximum likelihood-based clade assignment (a separate module is provided for each DENV serotype).
 
 Classification follows recently established **[DENV lineage nomenclature](https://doi.org/10.1371/journal.pbio.3002834)**. 
 
