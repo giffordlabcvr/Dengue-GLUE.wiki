@@ -1,6 +1,6 @@
 ## Overview
 
-Dengue GLUE offers a range of tools for classifying DENV sequences.
+Dengue GLUE offers a range of tools for classifying DENV sequences. For sequences of known serotype, GLUE provides a robust **[lineage assignment protocol](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Genotyping-Tools)** based on maximum likelihood, called maximum likelihood clade assignment (MLCA).
 
 For sequences that have not been assigned to a serotype (i.e., DENV1, DENV2, DENV3, or DENV4), a BLAST-based serotype recognition module, `dengueSerotypeRecogniser`, is provided.
 
