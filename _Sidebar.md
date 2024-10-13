@@ -23,7 +23,8 @@
 3. **[[Sequence Data]]**
 4. **[Alignment Tree](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Alignment-Tree-in-Dengue-GLUE)**
 5. **[[Phylogenetic Trees]]**
-6. **[[Genotyping Tools]]**
+6. **[[Serotyping Tools]]**
+7. **[[Genotyping Tools]]**
 
 ## Dengue NCBI Extension
 
