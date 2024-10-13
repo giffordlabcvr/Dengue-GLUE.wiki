@@ -2,11 +2,9 @@
 
 Dengue GLUE offers a range of tools for classifying DENV sequences. For sequences of known serotype, GLUE provides a robust **[lineage assignment protocol](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Genotyping-Tools)** based on maximum likelihood, called **maximum likelihood clade assignment (MLCA)**.
 
-For DENV sequences that have not been assigned to a serotype (i.e., DENV1, DENV2, DENV3, or DENV4), a BLAST-based serotype recognition module, `dengueSerotypeRecogniser`, is provided.
+For DENV sequences that have not been assigned to a serotype (i.e., DENV1, DENV2, DENV3, or DENV4), the `dengueSerotypeRecogniser` module included in Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serotypes. 
 
 ## BLAST-Based Serotype Recognition in Dengue-GLUE
-
-Dengue-GLUE provides functionality for rapidly assigning DENV sequences to serotypes via the `dengueSerotypeRecogniser` module.
 
 The **`dengueSerotypeRecogniser`** module is a custom implementation of GLUE's **[blastSequenceRecogniser](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/blastSequenceRecogniser)** module. This module uses [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a set of category-associated reference sequences to assign sequences to categories. The config file for the `dengueSerotypeRecogniser` module can be found **[here](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/modules/assignment/dengueSerotypeRecogniser.xml)**.
 
