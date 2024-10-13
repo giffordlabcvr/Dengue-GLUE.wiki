@@ -6,7 +6,9 @@ For DENV sequences that have not been assigned to a serotype (i.e., DENV1, DENV2
 
 ## BLAST-Based Serotype Recognition in Dengue-GLUE
 
-The **`dengueSerotypeRecogniser`** module is a custom implementation of GLUE's **[blastSequenceRecogniser](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/blastSequenceRecogniser)** module. This module uses [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a set of category-associated reference sequences to assign sequences to categories. The config file for the `dengueSerotypeRecogniser` module can be found **[here](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/modules/assignment/dengueSerotypeRecogniser.xml)**.
+The **`dengueSerotypeRecogniser`** module is a custom implementation of GLUE's **[blastSequenceRecogniser](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/blastSequenceRecogniser)** module. This module uses [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a set of category-associated reference sequences to assign sequences to categories.
+
+The config file for the `dengueSerotypeRecogniser` module can be found **[here](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/modules/assignment/dengueSerotypeRecogniser.xml)**.
 
 To run the recogniser module, start by referencing the module by name and then providing the [module-specific command](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/blastSequenceRecogniser) you wish to execute, as shown here:
 
