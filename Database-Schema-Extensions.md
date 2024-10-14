@@ -1,5 +1,5 @@
 
-**Dengue-GLUE** extends GLUE's [**core schema**](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Core-Schema) through the incorporation of additional fields in the sequence table, and several custom tables.
+**Dengue-GLUE** extends GLUE's [**core schema**](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Project-Data-Model) through the incorporation of additional fields in the sequence table, and several custom tables.
 
 Schema extensions for **Dengue-GLUE** are defined in **[this project build file](https://github.com/giffordlabcvr/Dengue-GLUE/blob/master/glue/dengueSchemaExtensions.glue)**.
 
