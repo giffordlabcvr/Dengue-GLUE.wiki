@@ -104,7 +104,7 @@ OK
 
 ```
 
-The [list project](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root/command/list_project) command was run from within the JavaScript program. Note that `glue.command` was passed an array with one element per word or argument. So for example the command:
+The [list project](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root/command/list_project) command was run from within the JavaScript program. Note that `glue.command` was passed as an array with one element per word or argument. So for example the command:
 
 ```
 GLUE> list sequence --whereClause "length >= 500"
