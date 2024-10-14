@@ -22,7 +22,7 @@
 
 - **Rich Annotations**: Annotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
 
-- **Automated Genotyping**: Dengue-GLUE can perform automated genotyping of DENV sequences (including subgenomic sequences) following [recently proposed lineage nomenclature](https://dengue-lineages.org), via GLUE's [maximum likelihood clade assignment (MLCA) algorithm](https://doi.org/10.1186/s12859-018-2459-9).
+- **Automated Genotyping**: Dengue-GLUE can perform automated genotyping of DENV sequences (including subgenomic sequences) following recently proposed **[lineage nomenclature](https://dengue-lineages.org)**, via GLUE's **[maximum likelihood clade assignment (MLCA) algorithm](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Genotyping-Tools)**.
 
 - **Exploratory and operational**: Dengue-GLUE can be used for exploratory work in a research setting, bur can also provide a robust foundation for more operational processes (e.g. to be performed in a public health setting).
 
