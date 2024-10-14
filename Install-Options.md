@@ -28,7 +28,7 @@ Alternatively, if you prefer, you can build the project locally from scratch, fo
    GLUE> run file ncbiDengueProjectBuild.glue
 ```
 
-This will build the project for all all full length sequences. 
+This will build the project for all full length sequences. 
 
 3. **Build the  Sub-Genomic Sequence Extension**  To add all sub-genomic sequences run the sub-genomic sequence build file as follows:
 
