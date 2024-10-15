@@ -1,11 +1,6 @@
 ## FastaExporter Module in GLUE
 
-The **FastaExporter** module in GLUE allows users to export nucleotide sequences from a set of Sequence objects into a FASTA file format. This is essential for many downstream analyses, including phylogenetic studies, where exporting sequence data in a standard format is crucial.
-
-### Key Features:
-
--   **Module Type:** `fastaExporter`
--   **Functionality:** Exports nucleotide sequence data in the widely-used FASTA format from Sequence objects within a GLUE project.
+The **`fastaExporter`** module in GLUE allows users to export nucleotide sequences from a set of Sequence objects into a FASTA file format. 
 
 ### Type-specific Commands:
 
@@ -15,8 +10,6 @@ The **FastaExporter** module in GLUE allows users to export nucleotide sequences
 | **export-member** | Exports sequences of alignment members to a FASTA file. |
 | **web-export** | Exports sequences to a FASTA file via a web request. |
 | **web-export-member** | Exports sequences of alignment members via a web request. |
-
-These commands enable flexible export options for sequences, whether through the console or web services, depending on how the module is invoked.
 
 ### Example Configuration:
 
