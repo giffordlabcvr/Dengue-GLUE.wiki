@@ -14,7 +14,7 @@
 ## Key Features
 
 
-- **Comprehensive Database**: Dengue-GLUE integrates DENV genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardised metadata for all DENV serotypes and genotypes, as well as all major and minor lineages defined **[here](https://dengue-lineages.org)**. 
+- **Comprehensive Database**: Dengue-GLUE integrates DENV genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardised metadata for all DENV lineages. 
 
 - **GLUE Framework Integration**: Built on the GLUE software framework, Dengue-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of dengue virus.
 
