@@ -1,11 +1,11 @@
 Contents
 -------------
 
-1.  What are modules?
-2.  Creating, querying and deleting modules
-3.  Module command mode
-4.  Managing module configuration
-5.  Associated resources
+- [What are modules?](#what-are-modules)
+- [Creating, querying and deleting modules](#creating-querying-and-deleting-modules)
+- [Module command mode](#module-command-mode)
+- [Managing module configuration](#managing-module-configuration)
+- [Associated resources](#associated-resources)
 
 ### What are modules?
 
