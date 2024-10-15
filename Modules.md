@@ -1,4 +1,4 @@
-Module system
+Contents
 -------------
 
 1.  What are modules?
