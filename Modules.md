@@ -7,7 +7,7 @@ Contents
 - [Managing module configuration](#managing-module-configuration)
 - [Associated resources](#associated-resources)
 
-### What are modules?
+## What are modules?
 
 The GLUE **module system** attempts to strike a balance between built-in functionality provided by the GLUE engine and functionality which is configured specifically for an individual GLUE project.
 
@@ -17,7 +17,7 @@ In order to actually use the functionality, a *Module* must be first created wit
 
 Each module has a name and is of a specific module type. A *Module* object also contains an XML **configuration document**. XML is a text format for structured data (if XML is unfamiliar to you, try reading [this basic introduction](https://www.w3schools.com/xml/xml_whatis.asp)). The *Module*, including its configuration document, is stored in the GLUE database like any other project data object. The document configures the operation of the functionality of the *Module*, for example providing numeric paramater settings or rules for the *Module* to work with. In this way, built-in GLUE functionality may be used in slightly different ways from one project to another, or indeed within one project.
 
-### Creating, querying and deleting modules
+## Creating, querying and deleting modules
 
 Modules are created using the [create module](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/create_module) command. Conventionally, there is a step in [the project build](http://glue-tools.cvr.gla.ac.uk/#/buildYourOwnProject) which will create all the modules required in the project. For simple cases, a *Module* can be created simply by specifying the module type:
 
@@ -52,7 +52,7 @@ This references a file containing the XML configuration document shown below. No
 
 Each module has a name, which is its unique identifier within a project. A project may contain multiple modules of the same type, with different names. You can optionally specify a name when executing the [create module](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/create_module) command, if you do not, the command will form a name based on the module type or the XML file's name. You can use the [list module](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/list_module) command to list the names and types of project modules. You can delete modules using the [delete module](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/delete_module) command, typically specifying the module to delete by name.
 
-### Module command mode
+## Module command mode
 
 Similar to other GLUE data objects, when a *Module* is created, a command mode associated with it becomes available. You can navigate from project mode to the module's command mode using the [module](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/module) command, supplying the module's name.
 
@@ -62,7 +62,7 @@ For example, in the example project there is a module 'exampleGenbankXmlPopulato
 
 Some functionality within module types is not provided by module mode commands. Instead the module name is supplied to some other GLUE module or command and the functionality is then used internally. An example would be the [freemarkerObjectRenderer](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/freemarkerObjectRenderer) module type: it does not provide any module-type-specific commands, instead the name of a module of this type can be passed for example to the [render-object](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_sequence/command/render-object) command, in *Sequence* mode.
 
-### Managing module configuration
+## Managing module configuration
 
 Part of developing GLUE projects is concerned with developing module configuration. As a GLUE project developer, you often want to make a small change to a module configuration document, see the effect of the change on the module's operation, make another small change, and so on. So managing module configuration is an important part of this process.
 
@@ -118,8 +118,10 @@ GLUE>
 
 Notice that the `idTemplate` XML element, which is a child of the `fastaProteinAlignmentExporter` root XML element, is updated directly within the GLUE database using the [set property](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_module/command/set_property) and [unset property](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_module/command/unset_property) commands. If you have modified *Module* configuration in this way, you may save the XML document back to the file system using the [save configuration](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_module/command/save_configuration) command.
 
-### Associated resources
+## Associated resources
 
 Certain module types require **associated resources** . These are additional files, outside the XML connfiguration document but referenced from within it. An example is the [ecmaFunctionInvoker](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/ecmaFunctionInvoker) module type; its configuration document references one or more JavaScript program files. Another example is the [freemarkerObjectRenderer](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/freemarkerObjectRenderer) module type which uses a FreeMarker template stored in a separate file.
 
 For these module types, the associated resource is stored in the *Module* data object along with the XML configuration document. To ensure this is set up correctly, you need to use the `--loadResources` flag for these module types, both when creating the module from a file, or when reloading its configuration using the [load configuration](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_module/command/load_configuration) command.
+
+* * * * *
