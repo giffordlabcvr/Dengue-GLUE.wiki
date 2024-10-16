@@ -34,10 +34,10 @@
 
 1. **[Interacting with Dengue-GLUE](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Interacting-with-the-Dengue%E2%80%90GLUE-Project)**
 2. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
-3. **[[Serotype Recognition]]**
-4. **[[Genotyping Tools]]**
 3. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Working-With-Alignments-in-GLUE)**
-4. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
+4. **[[Serotype Recognition]]**
+5. **[[Genotyping Tools]]**
+6. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
 
 ## Reference
 
