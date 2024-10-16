@@ -10,7 +10,7 @@
 ## GLUE Concepts
 
 1. **[[Project Data Model]]**
-2. **[[Interacting with Projects]]**
+2. **[[Command Layer]]**
 3. **[Schema Extensions](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Schema-Extensions)**
 4. **[[Modules]]**
 5. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Alignment-Tree)**
@@ -34,9 +34,10 @@
 
 ## Usage
 
-1. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
-2. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Working-With-Alignments-in-GLUE)**
-3. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
+1. **[Interacting with Dengue-GLUE](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Interacting-with-Projects)**
+2. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
+3. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Working-With-Alignments-in-GLUE)**
+4. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
 
 
 
