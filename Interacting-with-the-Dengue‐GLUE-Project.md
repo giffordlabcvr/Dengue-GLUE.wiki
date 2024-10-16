@@ -10,7 +10,7 @@ This page explains how to navigate the GLUE environment, perform database querie
 
 Projects within GLUE are structured according to an underlying [data model](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Project-Data-Model), and users interact with data objects using a command-line interface (the GLUE console).
 
-The GLUE console operates based on the mode path, which reflects the current position within the [[project data model]]. Depending on your position in the data model, different commands become available.
+The GLUE console operates based on the mode path, which reflects the current position within the project data model. Depending on your position in the data model, different commands become available.
 
 For example, in the root mode path (i.e. `Mode path: /`), the list command is available for listing projects.
 
