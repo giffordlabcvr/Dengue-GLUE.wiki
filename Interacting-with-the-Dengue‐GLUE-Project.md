@@ -2,7 +2,7 @@
 
 The **GLUE engine** is a powerful tool for managing virus sequence data resources. Its console-driven **command layer** serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows.
 
-The GLUE **[command line interpreter](http://glue-tools.cvr.gla.ac.uk/#/interactiveCommandLine)** allows you to enter GLUE commands and see their results interactively. Commands may also be run from a batch file using the `run file` **[command](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/run_file)**, as in the **[example project build](http://glue-tools.cvr.gla.ac.uk/#/exampleProject)**.
+The GLUE **[command line interpreter](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Command-Layer)** allows you to enter GLUE commands and see their results interactively. Commands may also be run from a batch file using the `run file` **[command](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/run_file)**, as in the **[example project build](http://glue-tools.cvr.gla.ac.uk/#/exampleProject)**.
 
 This page explains how to navigate the GLUE environment, perform database queries, and export data.
 
