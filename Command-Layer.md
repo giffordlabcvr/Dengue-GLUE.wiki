@@ -15,7 +15,7 @@ In this tutorial we will use the [example GLUE project](http://glue-tools.cvr.gl
 - [Console options](#console-options)
 - [Next steps](#next-steps)
 
-### Mode navigation
+## Mode navigation
 
 On starting the GLUE interpreter you will see something like this:
 
@@ -59,7 +59,7 @@ Different command modes allow different sets of commands to be entered. While so
 
 The command mode hierarchy represents data object containment. The path associated with each mode specifies its position in the hierarchy. The [exit](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/exit) command changes the current mode to the parent mode within the hiearchy. If you are at one of the modes inside project mode, you can return to project mode using the [project-mode](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/project-mode) command. Similarly, you can return to root mode from anywhere in the hierarchy using the [root-mode](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root/command/root-mode) command.
 
-### Automatic command completion
+## Automatic command completion
 
 Navigate into "/project/example" mode, enter "list f" on the command line and press the <Tab> key:
 
@@ -79,7 +79,7 @@ GLUE is suggesting that the next word after "list" in the command could be "feat
 -   If there are multiple options based on what is already typed, auto-completion will suggest these.
 -   Auto-completion will apply at the end or in the middle of the command line, wherever the cursor is located.
 
-### Example commands: Data query
+## Example commands: Data query
 
 Let's run a command to query some data from the example project. We will use the [list sequence](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/list_sequence) command in "/project/example" mode.
 
@@ -194,7 +194,7 @@ GLUE> list sequence -s gb_create_date -w "source.name = 'ncbi-hev-examples'" seq
 
 The [list sequence](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/list_sequence) command will operate as normal, but with a side-effect that the results will be written to a tab-delimited file `sequences.txt`.
 
-### Command syntax
+## Command syntax
 
 Each GLUE command has a **syntax** structure which is documented in the help system. You can look up the syntax in the online reference documentation, or use the [help](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/help) command from within the interpreter.
 
@@ -239,7 +239,7 @@ multi-set field <tableName> (-w <whereClause> | -a) <fieldName> <fieldValue> [-b
     list sequence --whereClause 'source.name = "ncbi-hev-examples"'
     list sequence --whereClause 'source.name = \'ncbi-hev-examples\''
 
-### Example commands: Sequence analysis
+## Example commands: Sequence analysis
 
 We can use GLUE to analyse sequences in FASTA files. The example project zip contains a file `sequence.fasta` containing a single HEV sequence. We will analyse this sequence using a couple of [modules](http://glue-tools.cvr.gla.ac.uk/#/modules) which have been defined in the example project. Modules provide extra commands within module command modes. First let's navigate from project mode to the command mode for module "exampleMaxLikelihoodGenotyper", a module of type [maxLikelihoodGenotyper](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/maxLikelihoodGenotyper).
 
@@ -330,7 +330,7 @@ You can also use the following keystrokes to edit commands more quickly.
 | <Ctrl+K> | Cut all following words to clipboard |
 | <Ctrl+Y> | Paste from clipboard into command line |
 
-### Example commands: Exporting alignments
+## Example commands: Exporting alignments
 
 The example project stores 10 example sequences within a structure called an [alignment tree](http://glue-tools.cvr.gla.ac.uk/#/alignments). This structure links sequence data based on nucleotide homologies and evolutionary relationships.
 
@@ -434,7 +434,7 @@ LRGLPPVDRSYCFDGFSRCAF
 
 ```
 
-### Mode wrapping
+## Mode wrapping
 
 Navigation between command modes can become cumbersome, especially if you want to only execute a single command within the mode before exiting that mode, as in this example:
 
@@ -495,7 +495,7 @@ Mode path: /
 GLUE> project example reference REF_MASTER_M73218 list feature-location
 ```
 
-### Console options
+## Console options
 
 The GLUE interpreter itself has a number of settings which you may find useful to modify. These are grouped under the general heading of **console options**. Some examples of the most useful console options are given in the table below.
 
@@ -517,7 +517,7 @@ console set log-level FINEST
 console add option-line load-save-path
 console set table-result-float-precision 2
 
-### Next steps
+## Next steps
 
 You can now follow the step-by-step guide to [building your own GLUE project](http://glue-tools.cvr.gla.ac.uk/#buildYourOwnProject).
 
