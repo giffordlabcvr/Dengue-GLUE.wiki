@@ -309,7 +309,7 @@ GLUE> amino-acid --fileName sequence.fasta --acRefName REF_MASTER_M73218 --featu
 Rows 1 to 19 of 1694 [F:first, L:last, P:prev, N:next, Q:quit]
 ```
 
-### Command history and other useful keystrokes
+## Command history and other useful keystrokes
 
 Even with auto-completion, GLUE commands can be long and complex to manage. Similar to the Unix Bash command line, the GLUE interpreter stores a history of previously-typed commands so that you can alter and re-use old commands. The history is stored in between GLUE interpreter sessions.
 
