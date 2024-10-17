@@ -6,6 +6,8 @@ The tutorial covers most of the key aspects of using the interpreter, interspers
 
 In this tutorial we will use the [example GLUE project](http://glue-tools.cvr.gla.ac.uk/#exampleProject) so you should download and build this project if you have not already done so.
 
+## Contents
+
 - [Mode navigation](#mode-navigation)
 - [Automatic command completion](#automatic-command-completion)
 - [Example commands: Data query](#example-commands-data-query)
