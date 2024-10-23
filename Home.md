@@ -1,6 +1,5 @@
 ##  Welcome to the **Dengue-GLUE** User Guide!
 
-
 <img src="images/dengue-glass.png" align="right" alt="" width="250"/>
 
 **Dengue-GLUE** is an open resource supporting comparative genomic analysis of dengue virus (DENV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
