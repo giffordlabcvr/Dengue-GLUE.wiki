@@ -67,6 +67,15 @@ Option load-save-path: /opt/gluetools/projects/exampleProject
 GLUE>
 ```
 
+By default, the Docker-based GLUE console operates at the highest verbosity level (FINEST), which provides detailed output for debugging purposes. To adjust the console output to a more typical level, such as INFO, you can use the following command:
+
+```
+GLUE> console set log-level INFO 
+OK
+```
+
+This change reduces the amount of information displayed, making the console output more concise and easier to follow during regular usage.
+
 ### 4. Add a Local Files Container
 
 Optionally, you can add local files to be used in the glue tools container by setting up the working directory. The working directory for the gluetools container defaults to the example project directory. However this can be overridden by adding the following option to the docker run command: 
