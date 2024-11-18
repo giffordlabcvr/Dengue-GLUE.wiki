@@ -1,8 +1,4 @@
-## 1. Install Docker
-   
-Make sure you have Docker installed on your machine. Instructions for installing Docker can be found [here](https://docs.docker.com/get-docker/).
-
-### How Docker-Based GLUE Works
+## How Docker-Based GLUE Works
 
 GLUE is packaged into two Docker images:
 
@@ -10,7 +6,14 @@ GLUE is packaged into two Docker images:
 
 - **`cvrbioinformatics/gluetools`**: This image contains the GLUE engine software along with 3rd-party dependencies such as RAxML and MAFFT. Containers based on this image will be run transiently each time a GLUE interactive session is executed.
 
-## 2. Create a `gluetools-mysql` Container. 
+## Steps to Install Docker-Based GLUE
+
+### 1. Install Docker
+   
+Make sure you have Docker installed on your machine. Instructions for installing Docker can be found [here](https://docs.docker.com/get-docker/).
+
+
+### 2. Create a `gluetools-mysql` Container. 
 
 First, pull the `cvrbioinformatics/gluetools-mysql` image from Docker Hub:
 
@@ -26,7 +29,7 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 > [!NOTE]
 > The container was started in detached mode, and will run in the background as a daemon. 
 
-## 3. Create a `gluetools` Container.
+### 3. Create a `gluetools` Container.
 
 First, pull the `cvrbioinformatics/gluetools` image from Docker Hub:
 
@@ -55,7 +58,7 @@ GLUE>
 ```
 
 
-## 4. Install a Pre-built GLUE Dataset
+### 4. Install a Pre-built GLUE Dataset
 
 You can now install a pre-built GLUE dataset in the gluetools-mysql container. While the gluetools-mysql container is running, you can install various pre-built GLUE projects. For example, the  Dengue-GLUE project build can be installed using this command: 
 
@@ -63,7 +66,7 @@ You can now install a pre-built GLUE dataset in the gluetools-mysql container. W
 docker exec gluetools-mysql installGlueProject.sh dengue_glue
 ```
 
-## 5. Add a Local Files Container
+### 5. Add a Local Files Container
 
 Optionally, you can add local files to be used in the glue tools container by setting up the working directory. The working directory for the gluetools container defaults to the example project directory. However this can be overridden by adding the following option to the docker run command: 
 
