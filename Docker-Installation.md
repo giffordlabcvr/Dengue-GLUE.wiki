@@ -90,18 +90,14 @@ The working directory for the `gluetools` container defaults to the example proj
 --workdir /opt/gluetools/projects/my_glue_project
 ```
 
-```
-docker run --rm -it --name gluetools --volume /path/to/file/:/opt/dengue --workdir /opt/dengue --link gluetools-mysql cvrbioinformatics/gluetools:latest
-```
-
-When using this setup, the GLUE shell will use the specified working directory:
-
+For example, to create a working directory for a dengue project:
 
 ```
 docker run --rm -it --name gluetools --volume /path/to/file/:/opt/dengue --workdir /opt/dengue --link gluetools-mysql cvrbioinformatics/gluetools:latest
 ```
 
 When using this setup, the GLUE shell will use the specified working directory:
+
 
 ```
 GLUE Version 1.1.113
@@ -116,12 +112,5 @@ Option load-save-path: /opt/dengue
 
 ### Using Host File System for Preferences and History
 
-To use `.gluerc` and `.glue_history` files from the host file system rather than the container file system, map your home directory using the `--volume` option in the `docker run` command:
-
-```
---volume /home/fred:/home/fred
-```
-
-This setup ensures that your GLUE console preferences and command history persist across sessions.
 
 * * * * *
