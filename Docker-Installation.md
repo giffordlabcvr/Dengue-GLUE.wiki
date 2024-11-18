@@ -57,15 +57,25 @@ Option load-save-path: /opt/gluetools/projects/exampleProject
 GLUE>
 ```
 
-> [!NOTE]
-> The container initiates GLUE's interactive shell, but by default only the example project will be installed. To use Dengue-GLUE you must first exit the GLUE shell and run another Docker command, as described below.
+### 4. Install Dengue-GLUE
 
-### 4. Install a Pre-built GLUE Dataset
+To use Dengue-GLUE you must run another Docker command (see below), so you should exit the GLUE shell at this point by typing 'exit'.
+
+```
+GLUE> exit
+OK
+```
 
 You can now install a pre-built Dengue-GLUE dataset in the gluetools-mysql container, using this command: 
 
 ```
 docker exec gluetools-mysql installGlueProject.sh dengue_glue
+```
+
+To interact with this project, start a gluetools container, as described in the previous step. 
+
+```
+docker run --rm -it --name gluetools --link gluetools-mysql cvrbioinformatics/gluetools:latest
 ```
 
 ### 5. Add a Local Files Container
