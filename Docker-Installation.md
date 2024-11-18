@@ -120,4 +120,15 @@ To use `.gluerc` and `.glue_history` files from the host file system rather than
 
 This setup ensures that your GLUE console preferences and command history persist across sessions.
 
+###  What happens when you shut down your computer?
+
+If your computer is shut down or restarted, the container will stop but the data stored in the container will remain intact. To restart the container after rebooting your computer, run the following command:
+
+```
+docker start gluetools-mysql
+```
+
+This command restarts the container, making the database available again for use with GLUE. Note that this persistence only applies to the container itself, and not to the Docker image. If you remove the container with docker rm, all data stored within it will be lost.
+
+
 * * * * *
