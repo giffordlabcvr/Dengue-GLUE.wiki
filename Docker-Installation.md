@@ -120,7 +120,7 @@ To use `.gluerc` and `.glue_history` files from the host file system rather than
 
 This setup ensures that your GLUE console preferences and command history persist across sessions.
 
-###  What happens when you shut down your computer?
+###  What Happens When You Shut Down Your Computer?
 
 If your computer is shut down or restarted, the container will stop but the data stored in the container will remain intact. To restart the container after rebooting your computer, run the following command:
 
