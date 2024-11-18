@@ -2,7 +2,9 @@
    
 Make sure you have Docker installed on your machine. Instructions for installing Docker can be found [here](https://docs.docker.com/get-docker/).
 
-**How Docker-Based GLUE Works**: GLUE is packaged into two Docker images:
+### How Docker-Based GLUE Works
+
+GLUE is packaged into two Docker images:
 
 - **`cvrbioinformatics/gluetools-mysql`**: This image provides the MySQL database which GLUE will use along with some scripts for updating it. A container based on this image will provide GLUE with its persistent database storage, running in the background as a daemon.
 
