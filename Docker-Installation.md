@@ -27,7 +27,7 @@ Now, start a container called `gluetools-mysql` based on this image:
 docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
 ```
 > [!NOTE]
-> The container was started in detached mode, and will run in the background as a daemon. 
+> The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage inbetween GLUE sessions.
 
 ### 3. Create a `gluetools` Container.
 
