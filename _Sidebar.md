@@ -13,7 +13,7 @@
 2. **[[Command Layer]]**
 3. **[Schema Extensions](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Schema-Extensions)**
 4. **[[Modules]]**
-5. **[Alignments](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Alignment-Tree)**
+5. **[[Alignments]]**
 6. **[[Variations]]**
 7. **[[Scripting Layer]]**
 
