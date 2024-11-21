@@ -11,7 +11,7 @@ GLUE is packaged into two Docker images:
 
 * * * * * 
 
-## Steps to Install Docker-Based GLUE
+## Steps to Install Docker-Based Dengue-GLUE
 
 ### 1. Install Docker
    
