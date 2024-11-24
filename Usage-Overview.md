@@ -17,6 +17,8 @@ The core set of GLUE commands supports operations such as:
 -   Calculating frequencies of amino acid residues within specific sequences
 -   Scanning sequences for specific nucleotide or amino acid patterns
 
+* * * * *
+
 ## Module-Based Functionality
 
 GLUE’s extensive module-based functionality includes:
