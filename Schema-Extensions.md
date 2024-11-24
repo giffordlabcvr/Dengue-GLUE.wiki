@@ -130,6 +130,8 @@ To list custom objects, like M.49 sub-regions, and configure result columns:
 GLUE> list custom-table-row m49_sub_region id m49_code display_name
 ```
 
+* * * * *
+
 ## Defining Custom Relational Links
 
 Relational links model relationships between objects, such as linking a Sequence to its country of origin. Links are created using the `create link` command, specifying the source and destination tables:
@@ -147,6 +149,8 @@ create link m49_country m49_sub_region --multiplicity MANY_TO_ONE
 
 These links align with the associations shown in the schema extension's entity-relationship diagram.
 
+* * * * *
+
 ## Source and Destination Link Names
 
 Relational links have source and destination link names, which are used for referencing the link in commands. For example, to filter sequences by country of origin:
@@ -157,6 +161,8 @@ GLUE> list sequence --whereClause "m49_country.m49_region.id = 'europe'" sequenc
 ```
 
 This command selects sequences where the country belongs to the Europe region, displaying their sequence IDs and country names.
+
+* * * * *
 
 ## Populating Link Targets
 
