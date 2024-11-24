@@ -23,7 +23,6 @@ A ***Variation*** is a named nucleotide or amino-acid residue pattern, captured 
 
 * * * * *
 
-
 ## *Variation* concepts
 
 A *Variation* must be created within an existing *FeatureLocation* object belonging to a specific *ReferenceSequence*. This is in order to anchor it to a specific genomic location. This design allows documented residue patterns from the research literature to be quickly incorporated into a GLUE project using standardised reference coordinates.
@@ -42,6 +41,8 @@ Concrete examples for how *Variations* may be created are given here.
 
 Finally, you can use various *Variation*-scanning commands to use your *Variations* to analyse sequence data.
 
+* * * * *
+
 ## *Variation* type: `nucleotideSimplePolymorphism`
 
 Scan for is a fixed, contiguous string of unambiguous nucleotides anywhere between the start and end locations of the *Variation* (inclusive).
@@ -54,6 +55,8 @@ Scan for is a fixed, contiguous string of unambiguous nucleotides anywhere betwe
 
 * `MIN_COMBINED_NT_FRACTION`: Floating-point number between 0.0 and 1.0, default 1.0. Setting this to less than 1.0 allows the pattern to be detected in cases where the sequence data contains ambiguous nucleotide characters. Ambiguous FASTA characters allow alternative unambiguous options. For example the ambiguous `Y` allows two options: `C` or `T`. A fraction is computed for each possible match between the sequence and pattern. Initially the fraction is 1.0. Each time an ambiguous character is encountered which allows the relevant pattern character, the fraction is divided by the number of alternative options. So if for example a `C` is required by the pattern but in the potential match location the sequence contains `Y`, the fraction for that match would be halved. The metatag value specifies the minimum combined fraction which is allowed for the *Variation* to be considered present.
 
+* * * * *
+
 ## *Variation* type: `nucleotideRegexPolymorphism`
 
 A nucleotide pattern match which allows for greater expressive flexibility. A nucleotide regular expression is defined; this may match anywhere between the start and end locations of the *Variation* (inclusive).
@@ -63,6 +66,8 @@ A nucleotide pattern match which allows for greater expressive flexibility. A nu
 * `REGEX_NT_PATTERN`:  The regular expression to be matched. This may use any metacharacter or mechanism in the Java 8 [`java.util.regex.Pattern`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) documentation.
 
 **Example**: the regular expression `C[GT]{3,7}AA` calls for a `C`, followed by between 3 and 7 `G`s or `T`s in any combination, followed by two `A`s.
+
+* * * * *
 
 ## *Variation* type: `nucleotideInsertion`
 
@@ -74,6 +79,8 @@ An insertion of nucleotides relative to the *ReferenceSequence* within which the
 * `MIN_INSERTION_LENGTH_NTS`: Optional integer, default null. The minumum number of inserted nucleotides.
 * `MAX_INSERTION_LENGTH_NTS`: Optional integer, default null. The maximum number of inserted nucleotides.
 
+* * * * *
+
 ## *Variation* type: `nucleotideDeletion`
 
 A deletion of nucleotides relative to the *ReferenceSequence* within which the *Variation* is defined. The deletion must start at or after the start nucleotide and finish at or before the end nucleotide of the *Variation*.
@@ -83,6 +90,8 @@ A deletion of nucleotides relative to the *ReferenceSequence* within which the *
 * `FLANKING_NTS`: Optional integer, default 3. The deleted nucleotides on the *ReferenceSequence* must be flanked on either side by blocks of nucleotides which are homologous to adjacent blocks on the query sequence. This metatag dictates the minimum length of these blocks.
 * `MIN_DELETION_LENGTH_NTS`: Optional integer, default null. The minumum number of deleted nucleotides.
 * `MAX_DELETION_LENGTH_NTS`: Optional integer, default null. The maximum number of deleted nucleotides.
+
+* * * * *
 
 ## *Variation* type: `aminoAcidSimplePolymorphism`
 
@@ -96,6 +105,8 @@ Scan for is a fixed, contiguous string of amino acid residues within the protein
 
 * `MIN_COMBINED_TRIPLET_FRACTION`: Floating-point number between 0.0 and 1.0, default 1.0. Allows for matching of amino acid patterns in the presence of ambiguous nucleotide bases. For each amino acid residue in the pattern, a triplet of three possibly ambiguous nucleotide characters is scanned. If the triplet contains ambiguous characters then there may be multiple unambiguous nucleotide triplets which are consistent. The fraction of unambiguous consistent triplets which code for the required amino acid residue is the triplet fraction. If the pattern contains multiple amino acid residues, the triplet fractions of each are multiplied together to produce a fraction for the possible match. The metatag provides the minimum value for the possible match.
 
+* * * * *
+
 ## *Variation* type: `aminoAcidRegexPolymorphism`
 
 An amino acid pattern match which allows for greater expressive flexibility. An amino acid regular expression is defined; this may match anywhere in the protein translation between the start and end locations of the *Variation* (inclusive).
@@ -103,6 +114,8 @@ An amino acid pattern match which allows for greater expressive flexibility. An 
 ### Required metatags
 
 * `REGEX_AA_PATTERN`: The regular expression to be matched. This may use any metacharacter or mechanism in the Java 8 [`java.util.regex.Pattern`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) documentation.
+
+* * * * *
 
 ## *Variation* type: `aminoAcidInsertion`
 
@@ -114,6 +127,8 @@ An insertion of amino acids relative to the *ReferenceSequence* within which the
 * `MIN_INSERTION_LENGTH_AAS`: Optional integer, default null. The minimum number of inserted amino acids.
 * `MAX_INSERTION_LENGTH_AAS`: Optional integer, default null. The maximum number of inserted amino acids.
 
+* * * * *
+
 ## *Variation* type: `aminoAcidDeletion`
 
 ### Optional metatags
@@ -121,6 +136,8 @@ An insertion of amino acids relative to the *ReferenceSequence* within which the
 * `FLANKING_AAS`:  Optional integer, default 1. The deleted amino acids on the *ReferenceSequence* must be flanked on either side by blocks of amino acids which are homologous to adjacent blocks on the query sequence. This metatag dictates the minimum length of these blocks (in amino acids).
 * `MIN_DELETION_LENGTH_AAS`:  Optional integer, default null. The minimum number of deleted amino acids. |
 * `MAX_DELETION_LENGTH_AAS`:  Optional integer, default null. The maximum number of deleted amino acids. |
+
+* * * * *
 
 ## *Variation* type: `conjunction`
 
@@ -133,6 +150,8 @@ Scan for the conjunction of multiple *Variations*. A set of up to 5 "conjunct" *
 ### Optional metatags
 
 * `CONJUNCT_NAME_2` `CONJUNCT_NAME_3` `CONJUNCT_NAME_4` `CONJUNCT_NAME_5`: Names the second, third, fourth, fifth conjunct *Variations* as necessary. These must be defined on the same *ReferenceSequence* and *FeatureLocation* as the conjunction.
+
+* * * * *
 
 ## Examples of *Variation* creation commands
 
@@ -164,6 +183,8 @@ Scan for the conjunction of multiple *Variations*. A set of up to 5 "conjunct" *
 
     Here we will scan for the PSAP motif anywhere between locations 96 and 108 on our master reference M73218, so this will detect where sequences have two copies of the motif in this genome region. Note that the coordinates will be slightly different from those mentioned in Nagashima et al. as a different reference sequence was used.
 
+* * * * *
+
 ## Commands for *Variation*-scanning
 
 There are three broad categories of data which we can scan for GLUE *Variations*. In each of these areas, there are GLUE commands and/or module types associated with *Variation*-scanning.
@@ -179,7 +200,7 @@ There are three broad categories of data which we can scan for GLUE *Variations*
 
 Scanning for a *Variation* within a piece of sequence data requires a homology to be established between the sequence data and the *ReferenceSequence* where the *Variation* is defined. In the case of sequences stored in GLUE alignments the homology is already in place; the other two cases are slightly more complicated as the homology must be computed as a preliminary step.
 
-Here is an example usage of the [variation member scan](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_alignment/command/variation_member_scan) command. We ran this in the **[example project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject)**, after adding the PSAP motif *Variation* suggested above.
+Here is an example usage of the [variation member scan](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_alignment/command/variation_member_scan) command. We ran this in the **[example project](https://github.com/giffordlabcvr/gluetools/wiki/Example-GLUE-Project)**, after adding the PSAP motif *Variation* suggested above.
 
 
 ```
