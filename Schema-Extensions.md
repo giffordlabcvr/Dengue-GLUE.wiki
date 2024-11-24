@@ -4,6 +4,8 @@ GLUE's **[core schema](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Project
 
 To accommodate these auxiliary data, GLUE allows **schema extensions**. Schema extensions enable the addition of new fields to existing objects, the creation of custom tables (new object types), and the establishment of custom relational links between tables. This flexible mechanism allows users to extend the database schema on a per-project basis, using a streamlined set of concepts and commands.
 
+* * * * *
+
 ## Potential Applications of Schema Extensions
 
 Schema extensions in GLUE can be applied to model various types of data, including:
@@ -26,6 +28,7 @@ The Entity-Relationship diagram below demonstrates the schema extension used in 
 
 ![Dengue-GLUE schema extensions](./images/exampleSchemaExtension.png)
 
+* * * * *
 
 ## Key Aspects of Schema Extensions
 
@@ -39,6 +42,8 @@ The key elements involved in working with schema extensions are:
 - [Populating link targets](#populating-link-targets)
 - [Querying link targets](#querying-link-targets)
 - [Bulk population of schema extensions](#bulk-population-of-schema-extensions)
+
+* * * * *
 
 ## Defining Custom Tables and Fields
 
@@ -92,6 +97,8 @@ table sequence
 exit
 ```
 
+* * * * *
+
 ## Populating Custom Tables and Fields
 
 Once defined, custom tables and fields can be populated with data using GLUE commands. For example, to add a new country "Ruritania" (ISO code RUR) to the `m49_country` table:
@@ -106,6 +113,7 @@ GLUE> set field display_name Ruritania
 GLUE> set field development_status developed
 ```
 
+* * * * *
 
 ## Querying Custom Tables and Fields
 
@@ -191,6 +199,8 @@ OK
 (1 CustomTableObject_example_m49_sub_region updated)
 ```
 
+* * * * *
+
 ## Querying Link Targets
 
 ### Querying the "ONE" End
@@ -236,6 +246,8 @@ Alternatively, you can achieve a similar result using the `list custom-table-row
 Mode path: /project/example
 GLUE> list custom-table-row m49_country --whereClause "m49_sub_region.id = 'eastern_europe'" id display_name 
 ```
+
+* * * * *
 
 ## Bulk Population of Schema Extensions
 
