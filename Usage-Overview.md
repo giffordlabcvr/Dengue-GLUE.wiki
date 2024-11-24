@@ -6,6 +6,8 @@ Further GLUE command functionality is available via **[[Modules]]**, which provi
 
 Users may also create project-specific functionality via the **[Scripting Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Scripting-Layer)**.
 
+* * * * *
+
 ## Core GLUE Commands
 
 The core set of GLUE commands supports operations such as:
@@ -26,6 +28,8 @@ GLUE’s extensive module-based functionality includes:
 -   Exporting sequences or alignments from the database for external use
 
 Modules also **provide interfaces to bioinformatics tools** such as BLAST, RAxML, and MAFFT, allowing users to integrate these tools into their GLUE workflows.
+
+* * * * *
 
 ## Scripting Layer
 
