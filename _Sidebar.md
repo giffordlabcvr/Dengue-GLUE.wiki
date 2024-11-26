@@ -7,16 +7,6 @@
 5. **[Docker Installation](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docker-Installation)**
 6. **[Usage](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Usage-Overview)**
 
-## GLUE Concepts
-
-1. **[[Project Data Model]]**
-2. **[[Command Layer]]**
-3. **[Schema Extensions](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Schema-Extensions)**
-4. **[[Modules]]**
-5. **[[Alignments]]**
-6. **[[Variations]]**
-7. **[[Scripting Layer]]**
-
 ## Dengue Core Project
 
 1. **[Database Schema](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Schema-Extensions)**
@@ -39,7 +29,17 @@
 5. **[[Genotyping Tools]]**
 6. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
 
-## Reference
+## GLUE User Guide
+
+1. **[[Project Data Model]]**
+2. **[[Command Layer]]**
+3. **[Schema Extensions](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Schema-Extensions)**
+4. **[[Modules]]**
+5. **[[Alignments]]**
+6. **[[Variations]]**
+7. **[[Scripting Layer]]**
+
+## GLUE Command Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
