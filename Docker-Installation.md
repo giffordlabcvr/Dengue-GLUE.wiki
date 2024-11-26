@@ -11,7 +11,7 @@ GLUE is packaged into two Docker images:
 
 * * * * * 
 
-## Steps to Install Docker-Based Dengue-GLUE
+## Steps to Install Docker-Based CHIKV-GLUE
 
 ### 1. Install Docker
    
@@ -34,13 +34,13 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 > [!NOTE]
 > The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage inbetween GLUE sessions.
 
-### 3\. Install the Dengue-GLUE Project
+### 3\. Install the CHIKV-GLUE Project
 
-Install the pre-built Dengue-GLUE dataset into the `gluetools-mysql` container:
+Install the pre-built CHIKV-GLUE dataset into the `gluetools-mysql` container:
 
 
 ```
-docker exec gluetools-mysql installGlueProject.sh dengue_glue
+docker exec gluetools-mysql installGlueProject.sh chikv_glue
 ```
 
 ### 4\. Start a GLUE Shell Session
@@ -100,10 +100,10 @@ The working directory for the `gluetools` container defaults to the example proj
 --workdir /opt/gluetools/projects/my_glue_project
 ```
 
-For example, to create a working directory for a dengue project:
+For example, to create a working directory for a chikv project:
 
 ```
-docker run --rm -it --name gluetools --volume /path/to/file/:/opt/dengue --workdir /opt/dengue --link gluetools-mysql cvrbioinformatics/gluetools:latest
+docker run --rm -it --name gluetools --volume /path/to/file/:/opt/chikv --workdir /opt/chikv --link gluetools-mysql cvrbioinformatics/gluetools:latest
 ```
 
 When using this setup, the GLUE shell will use the specified working directory:
@@ -117,7 +117,7 @@ are welcome to redistribute it under certain conditions. For details see
 GNU Affero General Public License v3: http://www.gnu.org/licenses/
 
 Mode path: /
-Option load-save-path: /opt/dengue
+Option load-save-path: /opt/chikv
 ```
 
 * * * * * 
