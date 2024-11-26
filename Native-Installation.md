@@ -1,4 +1,4 @@
-1. **Install GLUE Software Framework**  If you haven't installed GLUE yet, follow the native installation instructions on the **<a href="http://glue-tools.cvr.gla.ac.uk/#/installation" target="_blank">GLUE website</a>**.
+1. **Install GLUE Software Framework**  If you haven't installed GLUE yet, follow the native installation instructions in the **<a href="https://github.com/giffordlabcvr/gluetools/wiki" target="_blank">GLUE User Guide</a>**.
 
 2. **Download the Dengue-GLUE Repository** Clone or download the Dengue-GLUE repository.
 
