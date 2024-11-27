@@ -34,3 +34,5 @@ i.e. `import source /path/to/directory/ncbi-nuccore-short`
 For the longer sequences update [this file](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE/blob/main/glue/dengueImportSources.glue).
 
 For the shorter sequences update [this file](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE/blob/main/glue/dengueImportSourcesShort.glue).
+
+* * * * * 
