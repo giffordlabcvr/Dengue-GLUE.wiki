@@ -44,7 +44,7 @@ The 'sources' directory contains the following sequence sets:
 
 ## Alignment Tree
 
-Dengue-GLUE makes use of GLUE's [[Alignment Tree]] data structure.
+Dengue-GLUE makes use of GLUE's [Alignment Tree](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees) data structure.
 
 The alignment tree declaration statements for the project build are **[here](https://github.com/giffordlabcvr/Dengue-GLUE/tree/main/glue/alignmentTree)**.
 
