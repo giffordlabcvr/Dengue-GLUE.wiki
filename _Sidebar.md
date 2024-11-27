@@ -15,7 +15,7 @@
 ## Dengue NCBI Extension
 
 1. **[[Install Options]]**
-2. **[[NCBI-Sequence Data]]**
+2. **[[NCBI Project Data]]**
 
 ## Usage
 
