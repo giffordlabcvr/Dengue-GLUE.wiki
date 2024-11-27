@@ -21,3 +21,23 @@ A brief overview of the biological functions and properties of the DENV genome f
 5.  **3' UTR (3' Untranslated Region)**: Similar to the 5' UTR, the 3' UTR plays a significant role in RNA stability, translation efficiency, and the regulation of viral replication. It often contains elements that interact with host factors to enhance viral propagation.
 
 * * * * *
+
+## Sequence Data
+
+Sequences contained within the project repository.
+
+The 'sources' directory contains the following sequence sets:
+
+* **ncbi-master-refseqs**: The 'master' references for each DENV serotype, in GenBank XML format
+
+* **fasta-refseqs-yale-denv1**: Reference sequences for DENV1 lineages, in FASTA format.
+* **fasta-refseqs-yale-denv2**: Reference sequences for DENV2 lineages, in FASTA format.
+* **fasta-refseqs-yale-denv3**: Reference sequences for DENV3 lineages, in FASTA format.
+* **fasta-refseqs-yale-denv4**: Reference sequences for DENV4 lineages, in FASTA format.
+
+* **fasta-testseqs-denv1**: Test sequences for DENV1 lineages, in FASTA format.
+* **fasta-testseqs-denv2**: Test sequences for DENV2 lineages, in FASTA format.
+* **fasta-testseqs-denv3**: Test sequences for DENV3 lineages, in FASTA format.
+* **fasta-testseqs-denv4**: Test sequences for DENV4 lineages, in FASTA format.
+
+* * * * *
