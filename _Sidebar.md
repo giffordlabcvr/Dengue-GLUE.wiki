@@ -10,7 +10,7 @@
 ## Dengue Core Project
 
 1. **[Database Schema](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Schema-Extensions)**
-2. **[[Project Data]**
+2. **[[Project Data]]**
 3. **[[Sequence Data]]**
 4. **[Alignment Tree](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Alignment-Tree-in-Dengue-GLUE)**
 5. **[[Phylogenetic Trees]]**
