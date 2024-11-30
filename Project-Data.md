@@ -68,7 +68,7 @@ GLUE> project dengue list alignment
 
 ## Phylogenetic Trees
 
-Phylogenetic trees of DENV reference sequences were constructed by running **[this](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/glue/dengueComputeRefPhylogenies.glue)** GLUE command file.
+Phylogenetic trees of DENV reference sequences were constructed by running **[this](https://github.com/giffordlabcvr/Dengue-GLUE/blob/main/glue/denvComputeRefPhylogenies.glue)** GLUE command file.
 
 Separate phylogenetic trees of reference sequences were constructed for each DENV serotype.
 
