@@ -1,3 +1,5 @@
+# Dengue GLUE
+
 ## Overview & Installation
 
 1. **[Home](https://github.com/giffordlabcvr/Dengue-GLUE/wiki)**
@@ -26,27 +28,29 @@
 5. **[[Genotyping Tools]]**
 6. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
 
+## External Reference
+
+1. **[Dengue Lineages Project](https://dengue-lineages.org/)**
 
 * * * * *
 
-## GLUE User Guide
+# The GLUE Framework
 
-1. **[[Project Data Model]]**
-2. **[[Command Layer]]**
-3. **[Schema Extensions](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Schema-Extensions)**
-4. **[[Modules]]**
-5. **[[Alignments]]**
-6. **[[Variations]]**
-7. **[[Scripting Layer]]**
+## User Guide
 
-## GLUE Command Reference
+1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/gluetools/wiki/Schema-Extensions)**
+3. **[Modules](https://github.com/giffordlabcvr/gluetools/wiki/Modules)**
+4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees)**
+5. **[Variations](https://github.com/giffordlabcvr/gluetools/wiki/Variations)**
+6. **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**
+7. **[Freemarker Templates](https://github.com/giffordlabcvr/gluetools/wiki/Freemarker-Templates)**
+
+## Command Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
 3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
 
-## External Reference
-
-1. **[Dengue Lineages Project](https://dengue-lineages.org/)**
 
 * * * * *
