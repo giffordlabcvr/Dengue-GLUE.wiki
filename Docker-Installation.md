@@ -32,7 +32,7 @@ Create and start the `gluetools-mysql` container:
 docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
 ```
 > [!NOTE]
-> The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage inbetween GLUE sessions.
+> The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage between GLUE sessions.
 
 ### 3\. Install the Dengue-GLUE Project
 
@@ -40,7 +40,7 @@ Install the pre-built Dengue-GLUE dataset into the `gluetools-mysql` container:
 
 
 ```
-docker exec gluetools-mysql installGlueProject.sh denv_glue
+docker exec gluetools-mysql installGlueProject.sh dengue_glue
 ```
 
 ### 4\. Start a GLUE Shell Session
