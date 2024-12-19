@@ -10,7 +10,7 @@
    /usr/local/mysql/bin/mysql  --user=gluetools --password=glue12345 GLUE_TOOLS < dengue_glue.sql
 ```
 
-Once you have done this, start the GLUE **[command line interpreter](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Navigating-and-Querying)** and check to see if the project is there.
+Once you have done this, start the GLUE command line interpreter and check to see if the project is there.
 
 ```
 Mode path: /
