@@ -21,8 +21,6 @@ GLUE> list project
 | dengue       | A GLUE project for Dengue virus (DENV)                  |
 +==============+=========================================================+
 Projects found: 1
-Mode path: /
-GLUE> 
 ```
 
 Alternatively, if you prefer to build the project locally from scratch, follow these steps:
