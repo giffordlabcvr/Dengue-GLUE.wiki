@@ -34,6 +34,9 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 > [!NOTE]
 > The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage between GLUE sessions.
 
+> [!WARNING] 
+> Apple Silicon (M1/M2/M3/M4) users: If Docker reports “no matching manifest for linux/arm64/v8”, add the `--platform linux/amd64` option to docker pull / docker run commands.
+
 ### 3\. Install the Dengue-GLUE Project
 
 Install the pre-built Dengue-GLUE dataset into the `gluetools-mysql` container:
