@@ -37,6 +37,9 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 > [!WARNING] 
 > Apple Silicon (M1/M2/M3/M4) users: If Docker reports “no matching manifest for linux/arm64/v8”, add the `--platform linux/amd64` option to docker pull / docker run commands.
 
+> [!TIP]
+> If you encounter Docker-related issues at this stage, the resulting error messages are usually straightforward to diagnose. Tools such as ChatGPT, Claude, or other AI assistants can be very effective at helping interpret errors and suggest fixes, especially for platform-specific quirks.
+
 ### 3\. Install the Dengue-GLUE Project
 
 Install the pre-built Dengue-GLUE dataset into the `gluetools-mysql` container:
